@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "generated": "2026-11-24T23:40:54.971968+00:00",
+ "generated": "2026-12-01T01:35:25.894115+00:00",
  "leagues": {
   "zimmer": {
    "league_key": "670427",
@@ -19429,6 +19429,61 @@
     }
    },
    "trades": [
+    {
+     "transaction_id": null,
+     "status": "successful",
+     "date": "2026-11-25T13:03:32.258000+00:00",
+     "moves": [
+      {
+       "player": "Tucker Kraft",
+       "pos": "TE",
+       "from_team_id": "19",
+       "from_team": "Maryland Menace",
+       "to_team_id": "10",
+       "to_team": "The Fe-Brees Brothers"
+      },
+      {
+       "player": "Chris Olave",
+       "pos": "WR",
+       "from_team_id": "19",
+       "from_team": "Maryland Menace",
+       "to_team_id": "10",
+       "to_team": "The Fe-Brees Brothers"
+      },
+      {
+       "player": "Brock Bowers",
+       "pos": "TE",
+       "from_team_id": "10",
+       "from_team": "The Fe-Brees Brothers",
+       "to_team_id": "19",
+       "to_team": "Maryland Menace"
+      },
+      {
+       "player": "Tre Tucker",
+       "pos": "WR",
+       "from_team_id": "10",
+       "from_team": "The Fe-Brees Brothers",
+       "to_team_id": "19",
+       "to_team": "Maryland Menace"
+      },
+      {
+       "player": "Stefon Diggs",
+       "pos": "WR",
+       "from_team_id": "19",
+       "from_team": "Maryland Menace",
+       "to_team_id": "10",
+       "to_team": "The Fe-Brees Brothers"
+      },
+      {
+       "player": "Josh Jacobs",
+       "pos": "RB",
+       "from_team_id": "10",
+       "from_team": "The Fe-Brees Brothers",
+       "to_team_id": "19",
+       "to_team": "Maryland Menace"
+      }
+     ]
+    },
     {
      "transaction_id": null,
      "status": "successful",
