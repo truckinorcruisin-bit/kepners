@@ -4,8 +4,8 @@
  "season": 2026,
  "scoring": "STD",
  "type": "ROS",
- "generated": "2026-12-01T01:35:31.839356+00:00",
- "last_updated": "11/30",
+ "generated": "2026-12-01T13:03:57.923612+00:00",
+ "last_updated": "12/01",
  "api_tier": "free",
  "complete": false,
  "stale_positions": [],
@@ -15,8 +15,8 @@
    "returned": 10,
    "limit": 10,
    "api_tier": "free",
-   "last_updated": "11/30",
-   "total_experts": 6,
+   "last_updated": "12/01",
+   "total_experts": 7,
    "complete": false
   },
   "RB": {
@@ -24,8 +24,8 @@
    "returned": 10,
    "limit": 10,
    "api_tier": "free",
-   "last_updated": "11/30",
-   "total_experts": 4,
+   "last_updated": "12/01",
+   "total_experts": 6,
    "complete": false
   },
   "WR": {
@@ -33,8 +33,8 @@
    "returned": 10,
    "limit": 10,
    "api_tier": "free",
-   "last_updated": "11/30",
-   "total_experts": 4,
+   "last_updated": "12/01",
+   "total_experts": 6,
    "complete": false
   },
   "TE": {
@@ -42,8 +42,8 @@
    "returned": 10,
    "limit": 10,
    "api_tier": "free",
-   "last_updated": "11/30",
-   "total_experts": 4,
+   "last_updated": "12/01",
+   "total_experts": 6,
    "complete": false
   },
   "K": {
@@ -52,7 +52,7 @@
    "limit": 10,
    "api_tier": "free",
    "last_updated": "11/30",
-   "total_experts": 13,
+   "total_experts": 15,
    "complete": false
   },
   "DST": {
@@ -61,7 +61,7 @@
    "limit": 10,
    "api_tier": "free",
    "last_updated": "11/30",
-   "total_experts": 14,
+   "total_experts": 6,
    "complete": false
   }
  },
@@ -97,34 +97,34 @@
    "std": 0.0
   },
   {
-   "fp_id": 19797,
-   "name": "Brock Purdy",
-   "team": "SF",
-   "pos": "QB",
-   "yahoo_id": "34218",
-   "bye": 8,
-   "ecr": 3,
-   "pos_rank": "QB3",
-   "tier": null,
-   "best": 3.0,
-   "worst": 6.0,
-   "avg": 4.83,
-   "std": 1.07
-  },
-  {
    "fp_id": 23084,
    "name": "Caleb Williams",
    "team": "CHI",
    "pos": "QB",
    "yahoo_id": "40900",
    "bye": 10,
+   "ecr": 3,
+   "pos_rank": "QB3",
+   "tier": null,
+   "best": 3.0,
+   "worst": 6.0,
+   "avg": 4.4,
+   "std": 1.02
+  },
+  {
+   "fp_id": 19797,
+   "name": "Brock Purdy",
+   "team": "SF",
+   "pos": "QB",
+   "yahoo_id": "34218",
+   "bye": 8,
    "ecr": 4,
    "pos_rank": "QB4",
    "tier": null,
    "best": 3.0,
-   "worst": 10.0,
-   "avg": 5.17,
-   "std": 2.41
+   "worst": 6.0,
+   "avg": 4.6,
+   "std": 1.02
   },
   {
    "fp_id": 19780,
@@ -136,40 +136,10 @@
    "ecr": 5,
    "pos_rank": "QB5",
    "tier": null,
-   "best": 3.0,
-   "worst": 9.0,
-   "avg": 5.33,
-   "std": 1.89
-  },
-  {
-   "fp_id": 15600,
-   "name": "Dak Prescott",
-   "team": "DAL",
-   "pos": "QB",
-   "yahoo_id": "29369",
-   "bye": 14,
-   "ecr": 6,
-   "pos_rank": "QB6",
-   "tier": null,
-   "best": 3.0,
-   "worst": 10.0,
-   "avg": 6.5,
-   "std": 2.36
-  },
-  {
-   "fp_id": 15501,
-   "name": "Jared Goff",
-   "team": "DET",
-   "pos": "QB",
-   "yahoo_id": "29235",
-   "bye": 6,
-   "ecr": 7,
-   "pos_rank": "QB7",
-   "tier": null,
-   "best": 3.0,
-   "worst": 8.0,
-   "avg": 6.5,
-   "std": 2.14
+   "best": 4.0,
+   "worst": 6.0,
+   "avg": 5.0,
+   "std": 0.63
   },
   {
    "fp_id": 16413,
@@ -178,13 +148,43 @@
    "pos": "QB",
    "yahoo_id": "30123",
    "bye": 5,
+   "ecr": 6,
+   "pos_rank": "QB6",
+   "tier": null,
+   "best": 6.0,
+   "worst": 7.0,
+   "avg": 6.4,
+   "std": 0.49
+  },
+  {
+   "fp_id": 15600,
+   "name": "Dak Prescott",
+   "team": "DAL",
+   "pos": "QB",
+   "yahoo_id": "29369",
+   "bye": 14,
+   "ecr": 7,
+   "pos_rank": "QB7",
+   "tier": null,
+   "best": 4.0,
+   "worst": 10.0,
+   "avg": 7.2,
+   "std": 1.94
+  },
+  {
+   "fp_id": 15501,
+   "name": "Jared Goff",
+   "team": "DET",
+   "pos": "QB",
+   "yahoo_id": "29235",
+   "bye": 6,
    "ecr": 8,
    "pos_rank": "QB8",
    "tier": null,
    "best": 4.0,
-   "worst": 10.0,
-   "avg": 6.67,
-   "std": 1.8
+   "worst": 8.0,
+   "avg": 7.2,
+   "std": 1.6
   },
   {
    "fp_id": 19246,
@@ -196,10 +196,10 @@
    "ecr": 9,
    "pos_rank": "QB9",
    "tier": null,
-   "best": 5.0,
-   "worst": 10.0,
-   "avg": 7.83,
-   "std": 1.67
+   "best": 7.0,
+   "worst": 9.0,
+   "avg": 7.8,
+   "std": 0.98
   },
   {
    "fp_id": 23071,
@@ -211,10 +211,10 @@
    "ecr": 10,
    "pos_rank": "QB10",
    "tier": null,
-   "best": 8.0,
+   "best": 9.0,
    "worst": 11.0,
    "avg": 10.0,
-   "std": 1.15
+   "std": 0.89
   },
   {
    "fp_id": 22968,
@@ -243,8 +243,8 @@
    "tier": null,
    "best": 2.0,
    "worst": 4.0,
-   "avg": 2.75,
-   "std": 0.83
+   "avg": 2.67,
+   "std": 0.75
   },
   {
    "fp_id": 22958,
@@ -257,9 +257,9 @@
    "pos_rank": "RB3",
    "tier": null,
    "best": 3.0,
-   "worst": 4.0,
-   "avg": 3.25,
-   "std": 0.43
+   "worst": 5.0,
+   "avg": 3.5,
+   "std": 0.76
   },
   {
    "fp_id": 16393,
@@ -273,8 +273,8 @@
    "tier": null,
    "best": 2.0,
    "worst": 9.0,
-   "avg": 4.25,
-   "std": 2.86
+   "avg": 4.17,
+   "std": 2.34
   },
   {
    "fp_id": 23021,
@@ -286,10 +286,10 @@
    "ecr": 5,
    "pos_rank": "RB5",
    "tier": null,
-   "best": 4.0,
-   "worst": 6.0,
-   "avg": 5.25,
-   "std": 0.83
+   "best": 2.0,
+   "worst": 7.0,
+   "avg": 4.83,
+   "std": 1.57
   },
   {
    "fp_id": 19792,
@@ -302,9 +302,9 @@
    "pos_rank": "RB6",
    "tier": null,
    "best": 5.0,
-   "worst": 7.0,
-   "avg": 5.75,
-   "std": 0.83
+   "worst": 9.0,
+   "avg": 6.33,
+   "std": 1.37
   },
   {
    "fp_id": 22739,
@@ -317,9 +317,9 @@
    "pos_rank": "RB7",
    "tier": null,
    "best": 5.0,
-   "worst": 8.0,
-   "avg": 6.5,
-   "std": 1.12
+   "worst": 10.0,
+   "avg": 7.17,
+   "std": 1.57
   },
   {
    "fp_id": 25981,
@@ -331,25 +331,10 @@
    "ecr": 8,
    "pos_rank": "RB8",
    "tier": null,
-   "best": 7.0,
+   "best": 6.0,
    "worst": 12.0,
-   "avg": 8.75,
-   "std": 1.92
-  },
-  {
-   "fp_id": 19210,
-   "name": "D'Andre Swift",
-   "team": "CHI",
-   "pos": "RB",
-   "yahoo_id": "32705",
-   "bye": 10,
-   "ecr": 9,
-   "pos_rank": "RB9",
-   "tier": null,
-   "best": 9.0,
-   "worst": 11.0,
-   "avg": 10.0,
-   "std": 0.71
+   "avg": 7.83,
+   "std": 2.03
   },
   {
    "fp_id": 27320,
@@ -358,13 +343,28 @@
    "pos": "RB",
    "yahoo_id": "42730",
    "bye": 10,
+   "ecr": 9,
+   "pos_rank": "RB9",
+   "tier": null,
+   "best": 8.0,
+   "worst": 15.0,
+   "avg": 9.83,
+   "std": 2.41
+  },
+  {
+   "fp_id": 19210,
+   "name": "D'Andre Swift",
+   "team": "CHI",
+   "pos": "RB",
+   "yahoo_id": "32705",
+   "bye": 10,
    "ecr": 10,
    "pos_rank": "RB10",
    "tier": null,
    "best": 9.0,
-   "worst": 15.0,
-   "avg": 10.75,
-   "std": 2.49
+   "worst": 13.0,
+   "avg": 11.0,
+   "std": 1.53
   },
   {
    "fp_id": 23070,
@@ -378,8 +378,8 @@
    "tier": null,
    "best": 1.0,
    "worst": 2.0,
-   "avg": 1.25,
-   "std": 0.43
+   "avg": 1.17,
+   "std": 0.37
   },
   {
    "fp_id": 19788,
@@ -393,8 +393,8 @@
    "tier": null,
    "best": 1.0,
    "worst": 2.0,
-   "avg": 1.75,
-   "std": 0.43
+   "avg": 1.83,
+   "std": 0.37
   },
   {
    "fp_id": 19202,
@@ -408,8 +408,8 @@
    "tier": null,
    "best": 3.0,
    "worst": 4.0,
-   "avg": 3.25,
-   "std": 0.43
+   "avg": 3.17,
+   "std": 0.37
   },
   {
    "fp_id": 19799,
@@ -423,8 +423,8 @@
    "tier": null,
    "best": 3.0,
    "worst": 4.0,
-   "avg": 3.75,
-   "std": 0.43
+   "avg": 3.83,
+   "std": 0.37
   },
   {
    "fp_id": 23886,
@@ -438,8 +438,8 @@
    "tier": null,
    "best": 5.0,
    "worst": 6.0,
-   "avg": 5.25,
-   "std": 0.43
+   "avg": 5.33,
+   "std": 0.47
   },
   {
    "fp_id": 25409,
@@ -452,9 +452,9 @@
    "pos_rank": "WR6",
    "tier": null,
    "best": 5.0,
-   "worst": 8.0,
-   "avg": 6.75,
-   "std": 1.09
+   "worst": 9.0,
+   "avg": 6.83,
+   "std": 1.46
   },
   {
    "fp_id": 19211,
@@ -468,8 +468,8 @@
    "tier": null,
    "best": 6.0,
    "worst": 13.0,
-   "avg": 8.0,
-   "std": 2.92
+   "avg": 8.17,
+   "std": 2.54
   },
   {
    "fp_id": 19236,
@@ -483,8 +483,8 @@
    "tier": null,
    "best": 6.0,
    "worst": 13.0,
-   "avg": 9.0,
-   "std": 2.55
+   "avg": 8.33,
+   "std": 2.36
   },
   {
    "fp_id": 26024,
@@ -498,8 +498,8 @@
    "tier": null,
    "best": 8.0,
    "worst": 11.0,
-   "avg": 9.25,
-   "std": 1.09
+   "avg": 9.0,
+   "std": 1.0
   },
   {
    "fp_id": 22963,
@@ -512,9 +512,9 @@
    "pos_rank": "WR10",
    "tier": null,
    "best": 7.0,
-   "worst": 12.0,
-   "avg": 10.0,
-   "std": 1.87
+   "worst": 20.0,
+   "avg": 11.67,
+   "std": 4.03
   },
   {
    "fp_id": 22955,
@@ -557,9 +557,9 @@
    "pos_rank": "TE3",
    "tier": null,
    "best": 2.0,
-   "worst": 3.0,
-   "avg": 2.5,
-   "std": 0.5
+   "worst": 4.0,
+   "avg": 2.67,
+   "std": 0.75
   },
   {
    "fp_id": 23781,
@@ -571,10 +571,10 @@
    "ecr": 4,
    "pos_rank": "TE4",
    "tier": null,
-   "best": 4.0,
+   "best": 3.0,
    "worst": 7.0,
-   "avg": 4.75,
-   "std": 1.3
+   "avg": 4.5,
+   "std": 1.26
   },
   {
    "fp_id": 22978,
@@ -587,39 +587,9 @@
    "pos_rank": "TE5",
    "tier": null,
    "best": 5.0,
-   "worst": 7.0,
-   "avg": 6.0,
-   "std": 0.71
-  },
-  {
-   "fp_id": 11594,
-   "name": "Travis Kelce",
-   "team": "KC",
-   "pos": "TE",
-   "yahoo_id": "26686",
-   "bye": 5,
-   "ecr": 6,
-   "pos_rank": "TE6",
-   "tier": null,
-   "best": 5.0,
-   "worst": 9.0,
-   "avg": 6.75,
-   "std": 1.79
-  },
-  {
-   "fp_id": 25298,
-   "name": "Tucker Kraft",
-   "team": "GB",
-   "pos": "TE",
-   "yahoo_id": "40102",
-   "bye": 11,
-   "ecr": 7,
-   "pos_rank": "TE7",
-   "tier": null,
-   "best": 4.0,
-   "worst": 13.0,
-   "avg": 7.0,
-   "std": 3.54
+   "worst": 8.0,
+   "avg": 6.33,
+   "std": 0.94
   },
   {
    "fp_id": 27050,
@@ -628,28 +598,43 @@
    "pos": "TE",
    "yahoo_id": "41877",
    "bye": 11,
+   "ecr": 6,
+   "pos_rank": "TE6",
+   "tier": null,
+   "best": 5.0,
+   "worst": 9.0,
+   "avg": 6.83,
+   "std": 1.21
+  },
+  {
+   "fp_id": 11594,
+   "name": "Travis Kelce",
+   "team": "KC",
+   "pos": "TE",
+   "yahoo_id": "26686",
+   "bye": 5,
+   "ecr": 7,
+   "pos_rank": "TE7",
+   "tier": null,
+   "best": 5.0,
+   "worst": 12.0,
+   "avg": 7.83,
+   "std": 2.41
+  },
+  {
+   "fp_id": 25298,
+   "name": "Tucker Kraft",
+   "team": "GB",
+   "pos": "TE",
+   "yahoo_id": "40102",
+   "bye": 11,
    "ecr": 8,
    "pos_rank": "TE8",
    "tier": null,
-   "best": 6.0,
-   "worst": 9.0,
-   "avg": 7.25,
-   "std": 1.09
-  },
-  {
-   "fp_id": 26434,
-   "name": "Tyler Warren",
-   "team": "IND",
-   "pos": "TE",
-   "yahoo_id": "41799",
-   "bye": 13,
-   "ecr": 9,
-   "pos_rank": "TE9",
-   "tier": null,
-   "best": 9.0,
-   "worst": 10.0,
-   "avg": 9.75,
-   "std": 0.43
+   "best": 4.0,
+   "worst": 13.0,
+   "avg": 8.17,
+   "std": 3.44
   },
   {
    "fp_id": 25247,
@@ -658,13 +643,28 @@
    "pos": "TE",
    "yahoo_id": "40048",
    "bye": 7,
+   "ecr": 9,
+   "pos_rank": "TE9",
+   "tier": null,
+   "best": 7.0,
+   "worst": 13.0,
+   "avg": 9.67,
+   "std": 2.13
+  },
+  {
+   "fp_id": 26434,
+   "name": "Tyler Warren",
+   "team": "IND",
+   "pos": "TE",
+   "yahoo_id": "41799",
+   "bye": 13,
    "ecr": 10,
    "pos_rank": "TE10",
    "tier": null,
-   "best": 8.0,
-   "worst": 13.0,
-   "avg": 10.5,
-   "std": 2.06
+   "best": 6.0,
+   "worst": 14.0,
+   "avg": 9.83,
+   "std": 2.34
   },
   {
    "fp_id": 15756,
@@ -678,8 +678,8 @@
    "tier": null,
    "best": 1.0,
    "worst": 4.0,
-   "avg": 2.36,
-   "std": 1.15
+   "avg": 2.31,
+   "std": 1.07
   },
   {
    "fp_id": 26475,
@@ -693,8 +693,8 @@
    "tier": null,
    "best": 1.0,
    "worst": 5.0,
-   "avg": 2.73,
-   "std": 1.35
+   "avg": 2.77,
+   "std": 1.25
   },
   {
    "fp_id": 26341,
@@ -708,8 +708,8 @@
    "tier": null,
    "best": 1.0,
    "worst": 9.0,
-   "avg": 4.36,
-   "std": 2.31
+   "avg": 4.08,
+   "std": 2.3
   },
   {
    "fp_id": 26068,
@@ -723,8 +723,8 @@
    "tier": null,
    "best": 1.0,
    "worst": 13.0,
-   "avg": 4.45,
-   "std": 3.14
+   "avg": 4.15,
+   "std": 3.03
   },
   {
    "fp_id": 23297,
@@ -738,53 +738,8 @@
    "tier": null,
    "best": 4.0,
    "worst": 10.0,
-   "avg": 6.09,
-   "std": 2.02
-  },
-  {
-   "fp_id": 13731,
-   "name": "Cairo Santos",
-   "team": "CHI",
-   "pos": "K",
-   "yahoo_id": "28227",
-   "bye": 10,
-   "ecr": 6,
-   "pos_rank": "K6",
-   "tier": null,
-   "best": 7.0,
-   "worst": 18.0,
-   "avg": 9.64,
-   "std": 2.87
-  },
-  {
-   "fp_id": 19760,
-   "name": "Tyler Bass",
-   "team": "BUF",
-   "pos": "K",
-   "yahoo_id": "32858",
-   "bye": 7,
-   "ecr": 7,
-   "pos_rank": "K7",
-   "tier": null,
-   "best": 5.0,
-   "worst": 18.0,
-   "avg": 9.91,
-   "std": 3.96
-  },
-  {
-   "fp_id": 19058,
-   "name": "Chase McLaughlin",
-   "team": "TB",
-   "pos": "K",
-   "yahoo_id": "32417",
-   "bye": 10,
-   "ecr": 8,
-   "pos_rank": "K8",
-   "tier": null,
-   "best": 6.0,
-   "worst": 16.0,
-   "avg": 9.91,
-   "std": 3.26
+   "avg": 6.0,
+   "std": 1.88
   },
   {
    "fp_id": 14003,
@@ -793,13 +748,58 @@
    "pos": "K",
    "yahoo_id": "28378",
    "bye": 11,
-   "ecr": 9,
-   "pos_rank": "K9",
+   "ecr": 6,
+   "pos_rank": "K6",
    "tier": null,
    "best": 5.0,
    "worst": 21.0,
-   "avg": 10.09,
-   "std": 5.04
+   "avg": 9.38,
+   "std": 4.92
+  },
+  {
+   "fp_id": 13731,
+   "name": "Cairo Santos",
+   "team": "CHI",
+   "pos": "K",
+   "yahoo_id": "28227",
+   "bye": 10,
+   "ecr": 7,
+   "pos_rank": "K7",
+   "tier": null,
+   "best": 7.0,
+   "worst": 18.0,
+   "avg": 9.54,
+   "std": 2.65
+  },
+  {
+   "fp_id": 19760,
+   "name": "Tyler Bass",
+   "team": "BUF",
+   "pos": "K",
+   "yahoo_id": "32858",
+   "bye": 7,
+   "ecr": 8,
+   "pos_rank": "K8",
+   "tier": null,
+   "best": 5.0,
+   "worst": 18.0,
+   "avg": 9.92,
+   "std": 3.65
+  },
+  {
+   "fp_id": 19058,
+   "name": "Chase McLaughlin",
+   "team": "TB",
+   "pos": "K",
+   "yahoo_id": "32417",
+   "bye": 10,
+   "ecr": 9,
+   "pos_rank": "K9",
+   "tier": null,
+   "best": 6.0,
+   "worst": 16.0,
+   "avg": 10.38,
+   "std": 3.2
   },
   {
    "fp_id": 26075,
@@ -813,8 +813,8 @@
    "tier": null,
    "best": 8.0,
    "worst": 16.0,
-   "avg": 11.0,
-   "std": 2.13
+   "avg": 10.77,
+   "std": 2.12
   },
   {
    "fp_id": 8170,
@@ -832,19 +832,34 @@
    "std": 0.47
   },
   {
+   "fp_id": 8240,
+   "name": "Pittsburgh Steelers",
+   "team": "PIT",
+   "pos": "DST",
+   "yahoo_id": "100023",
+   "bye": 9,
+   "ecr": 2,
+   "pos_rank": "DST2",
+   "tier": null,
+   "best": 2.0,
+   "worst": 8.0,
+   "avg": 4.0,
+   "std": 2.24
+  },
+  {
    "fp_id": 8090,
    "name": "Denver Broncos",
    "team": "DEN",
    "pos": "DST",
    "yahoo_id": "100007",
    "bye": 10,
-   "ecr": 2,
-   "pos_rank": "DST2",
+   "ecr": 3,
+   "pos_rank": "DST3",
    "tier": null,
    "best": 2.0,
    "worst": 9.0,
-   "avg": 4.25,
-   "std": 2.01
+   "avg": 4.5,
+   "std": 2.5
   },
   {
    "fp_id": 8260,
@@ -853,43 +868,13 @@
    "pos": "DST",
    "yahoo_id": "100026",
    "bye": 11,
-   "ecr": 3,
-   "pos_rank": "DST3",
-   "tier": null,
-   "best": 2.0,
-   "worst": 8.0,
-   "avg": 4.25,
-   "std": 1.74
-  },
-  {
-   "fp_id": 8240,
-   "name": "Pittsburgh Steelers",
-   "team": "PIT",
-   "pos": "DST",
-   "yahoo_id": "100023",
-   "bye": 9,
    "ecr": 4,
    "pos_rank": "DST4",
    "tier": null,
-   "best": 2.0,
-   "worst": 10.0,
-   "avg": 6.0,
+   "best": 1.0,
+   "worst": 8.0,
+   "avg": 4.83,
    "std": 2.27
-  },
-  {
-   "fp_id": 8140,
-   "name": "Jacksonville Jaguars",
-   "team": "JAC",
-   "pos": "DST",
-   "yahoo_id": "100030",
-   "bye": 7,
-   "ecr": 5,
-   "pos_rank": "DST5",
-   "tier": null,
-   "best": 3.0,
-   "worst": 11.0,
-   "avg": 6.5,
-   "std": 2.4
   },
   {
    "fp_id": 8290,
@@ -898,13 +883,13 @@
    "pos": "DST",
    "yahoo_id": "100027",
    "bye": 10,
-   "ecr": 6,
-   "pos_rank": "DST6",
+   "ecr": 5,
+   "pos_rank": "DST5",
    "tier": null,
-   "best": 3.0,
+   "best": 1.0,
    "worst": 21.0,
-   "avg": 8.0,
-   "std": 5.6
+   "avg": 6.17,
+   "std": 6.74
   },
   {
    "fp_id": 8270,
@@ -913,28 +898,28 @@
    "pos": "DST",
    "yahoo_id": "100025",
    "bye": 8,
+   "ecr": 6,
+   "pos_rank": "DST6",
+   "tier": null,
+   "best": 3.0,
+   "worst": 12.0,
+   "avg": 7.17,
+   "std": 3.02
+  },
+  {
+   "fp_id": 8140,
+   "name": "Jacksonville Jaguars",
+   "team": "JAC",
+   "pos": "DST",
+   "yahoo_id": "100030",
+   "bye": 7,
    "ecr": 7,
    "pos_rank": "DST7",
    "tier": null,
-   "best": 3.0,
-   "worst": 15.0,
-   "avg": 8.33,
-   "std": 3.06
-  },
-  {
-   "fp_id": 8150,
-   "name": "Kansas City Chiefs",
-   "team": "KC",
-   "pos": "DST",
-   "yahoo_id": "100012",
-   "bye": 5,
-   "ecr": 8,
-   "pos_rank": "DST8",
-   "tier": null,
    "best": 6.0,
-   "worst": 17.0,
-   "avg": 9.33,
-   "std": 3.25
+   "worst": 14.0,
+   "avg": 8.33,
+   "std": 3.09
   },
   {
    "fp_id": 8060,
@@ -943,28 +928,43 @@
    "pos": "DST",
    "yahoo_id": "100004",
    "bye": 6,
+   "ecr": 8,
+   "pos_rank": "DST8",
+   "tier": null,
+   "best": 6.0,
+   "worst": 14.0,
+   "avg": 10.5,
+   "std": 2.81
+  },
+  {
+   "fp_id": 8150,
+   "name": "Kansas City Chiefs",
+   "team": "KC",
+   "pos": "DST",
+   "yahoo_id": "100012",
+   "bye": 5,
    "ecr": 9,
    "pos_rank": "DST9",
    "tier": null,
-   "best": 5.0,
-   "worst": 14.0,
-   "avg": 10.0,
-   "std": 2.52
+   "best": 7.0,
+   "worst": 17.0,
+   "avg": 10.5,
+   "std": 3.5
   },
   {
-   "fp_id": 8120,
-   "name": "Houston Texans",
-   "team": "HOU",
+   "fp_id": 8110,
+   "name": "Green Bay Packers",
+   "team": "GB",
    "pos": "DST",
-   "yahoo_id": "100034",
-   "bye": 8,
+   "yahoo_id": "100009",
+   "bye": 11,
    "ecr": 10,
    "pos_rank": "DST10",
    "tier": null,
-   "best": 2.0,
-   "worst": 25.0,
-   "avg": 10.75,
-   "std": 5.89
+   "best": 5.0,
+   "worst": 17.0,
+   "avg": 11.0,
+   "std": 3.51
   }
  ]
 }

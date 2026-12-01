@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "generated": "2026-12-01T01:35:21.316024+00:00",
+ "generated": "2026-12-01T13:03:47.574709+00:00",
  "source": "ESPN fantasy API, kona_playercard (player.injuryDetails.expectedReturnDate)",
  "pool_size": 1006,
  "injuries": [
@@ -71,14 +71,14 @@
    "id": 4882093,
    "name": "Bhayshul Tuten",
    "pos": "RB",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
    "id": 4685553,
    "name": "Brenen Thompson",
    "pos": "WR",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
@@ -92,7 +92,7 @@
    "id": 4362504,
    "name": "Brevin Jordan",
    "pos": "TE",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
@@ -106,7 +106,7 @@
    "id": 4361741,
    "name": "Brock Purdy",
    "pos": "QB",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
@@ -141,7 +141,7 @@
    "id": 4430841,
    "name": "Carson Beck",
    "pos": "QB",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
@@ -246,7 +246,7 @@
    "id": 4832800,
    "name": "Denzel Boston",
    "pos": "WR",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
@@ -261,13 +261,6 @@
    "name": "Dez Fitzpatrick",
    "pos": "WR",
    "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 3120590,
-   "name": "Easton Stick",
-   "pos": "QB",
-   "status": "OUT",
    "ret": "2026-12-06"
   },
   {
@@ -289,13 +282,6 @@
    "name": "Harrison Wallace III",
    "pos": "WR",
    "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4428993,
-   "name": "Haynes King",
-   "pos": "QB",
-   "status": "OUT",
    "ret": "2026-12-06"
   },
   {
@@ -323,7 +309,7 @@
    "id": 4361409,
    "name": "Jahan Dotson",
    "pos": "WR",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
@@ -351,7 +337,7 @@
    "id": 4430681,
    "name": "Jared Wayne",
    "pos": "WR",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
@@ -386,21 +372,21 @@
    "id": 4429205,
    "name": "Jordan Addison",
    "pos": "WR",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
    "id": 4431466,
    "name": "Jordan Watkins",
    "pos": "WR",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
    "id": 4047365,
    "name": "Josh Jacobs",
    "pos": "RB",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
@@ -414,28 +400,35 @@
    "id": 4038941,
    "name": "Justin Herbert",
    "pos": "QB",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
    "id": 3929645,
    "name": "Juwan Johnson",
    "pos": "TE",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
    "id": 4429022,
    "name": "Kayshon Boutte",
    "pos": "WR",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
    "id": 4596334,
    "name": "Keaton Mitchell",
    "pos": "RB",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
+   "ret": "2026-12-06"
+  },
+  {
+   "id": 4371733,
+   "name": "Kenny Gainwell",
+   "pos": "RB",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
@@ -491,7 +484,7 @@
    "id": 4432620,
    "name": "Parker Washington",
    "pos": "WR",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
@@ -526,7 +519,7 @@
    "id": 4426386,
    "name": "Roschon Johnson",
    "pos": "RB",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
@@ -554,7 +547,7 @@
    "id": 4239993,
    "name": "Tee Higgins",
    "pos": "WR",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
@@ -617,7 +610,7 @@
    "id": 4870612,
    "name": "Zachariah Branch",
    "pos": "WR",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
@@ -631,14 +624,14 @@
    "id": 4242355,
    "name": "Jake Ferguson",
    "pos": "TE",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-07"
   },
   {
    "id": 4426485,
    "name": "Jonathan Mingo",
    "pos": "WR",
-   "status": "OUT",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-07"
   },
   {
