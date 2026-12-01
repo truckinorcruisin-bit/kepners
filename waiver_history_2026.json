@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "generated": "2026-11-24T22:52:11.354825+00:00",
+ "generated": "2026-12-01T01:35:27.322243+00:00",
  "leagues": {
   "zimmer": {
    "platform": "espn",
@@ -12,24 +12,24 @@
      "team_id": 1,
      "team_name": "EVIL EMPIRE",
      "manager": "Zach Zimmer",
-     "faab_spent": 50,
-     "waiver_rank": 11,
-     "acquisitions": 29
+     "faab_spent": 66,
+     "waiver_rank": 10,
+     "acquisitions": 32
     },
     "5": {
      "team_id": 5,
      "team_name": "Letter of the Day is \"TD\"",
      "manager": "Jim Young",
      "faab_spent": 68,
-     "waiver_rank": 9,
-     "acquisitions": 17
+     "waiver_rank": 12,
+     "acquisitions": 19
     },
     "6": {
      "team_id": 6,
      "team_name": "Ben Jarvis Green Ellis LLP",
      "manager": "Matthew Letten",
      "faab_spent": 65,
-     "waiver_rank": 8,
+     "waiver_rank": 7,
      "acquisitions": 13
     },
     "7": {
@@ -46,15 +46,15 @@
      "manager": "Andrew Piotrowski",
      "faab_spent": 11,
      "waiver_rank": 4,
-     "acquisitions": 14
+     "acquisitions": 16
     },
     "11": {
      "team_id": 11,
      "team_name": "Bake N' Shake",
      "manager": "Dan Beringer",
      "faab_spent": 100,
-     "waiver_rank": 12,
-     "acquisitions": 30
+     "waiver_rank": 9,
+     "acquisitions": 32
     },
     "14": {
      "team_id": 14,
@@ -70,31 +70,31 @@
      "manager": "Michael Violi",
      "faab_spent": 0,
      "waiver_rank": 2,
-     "acquisitions": 8
+     "acquisitions": 9
     },
     "16": {
      "team_id": 16,
      "team_name": "TEXAS CHUPACABRAS",
      "manager": "Pablo De Luna",
      "faab_spent": 42,
-     "waiver_rank": 10,
+     "waiver_rank": 8,
      "acquisitions": 13
     },
     "18": {
      "team_id": 18,
      "team_name": "Elements of  Intrigue",
      "manager": "sean mullins",
-     "faab_spent": 54,
-     "waiver_rank": 6,
-     "acquisitions": 26
+     "faab_spent": 56,
+     "waiver_rank": 11,
+     "acquisitions": 27
     },
     "19": {
      "team_id": 19,
      "team_name": "Maryland Menace",
      "manager": "Matt McKenna",
      "faab_spent": 17,
-     "waiver_rank": 7,
-     "acquisitions": 17
+     "waiver_rank": 6,
+     "acquisitions": 19
     },
     "20": {
      "team_id": 20,
@@ -4045,6 +4045,174 @@
      "drop": {
       "id": -16009,
       "name": "Packers D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795594800994,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 18,
+     "bid": 2,
+     "add": {
+      "id": 4431545,
+      "name": "Will Shipley",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 4723820,
+      "name": "Omar Cooper Jr."
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795594800992,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 1,
+     "bid": 16,
+     "add": {
+      "id": -16027,
+      "name": "Buccaneers D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": 4688380,
+      "name": "Cam Ward"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795576674814,
+     "type": "WAIVER",
+     "status": "CANCELED",
+     "won": false,
+     "team_id": 1,
+     "bid": 0,
+     "add": {
+      "id": -16019,
+      "name": "Giants D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": -16023,
+      "name": "Steelers D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795594800994,
+     "type": "WAIVER",
+     "status": "FAILED_INVALIDPLAYERSOURCE",
+     "won": false,
+     "team_id": 11,
+     "bid": 0,
+     "add": {
+      "id": -16027,
+      "name": "Buccaneers D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": -16008,
+      "name": "Lions D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795579051533,
+     "type": "WAIVER",
+     "status": "PENDING",
+     "won": false,
+     "team_id": 18,
+     "bid": 2,
+     "add": {
+      "id": 4431545,
+      "name": "Will Shipley",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 4723820,
+      "name": "Omar Cooper Jr."
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795594800993,
+     "type": "WAIVER",
+     "status": "FAILED_PLAYERALREADYDROPPED",
+     "won": false,
+     "team_id": 1,
+     "bid": 8,
+     "add": {
+      "id": -16004,
+      "name": "Bengals D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": 4688380,
+      "name": "Cam Ward"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795580587716,
+     "type": "WAIVER",
+     "status": "CANCELED",
+     "won": false,
+     "team_id": 1,
+     "bid": 0,
+     "add": {
+      "id": -16004,
+      "name": "Bengals D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": -16023,
+      "name": "Steelers D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795594800994,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 5,
+     "bid": 0,
+     "add": {
+      "id": 4576297,
+      "name": "AJ Barner",
+      "position": "TE"
+     },
+     "drop": null
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795594800994,
+     "type": "WAIVER",
+     "status": "FAILED_PLAYERALREADYDROPPED",
+     "won": false,
+     "team_id": 1,
+     "bid": 3,
+     "add": {
+      "id": -16025,
+      "name": "49ers D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": 4688380,
+      "name": "Cam Ward"
      }
     },
     {
@@ -10983,7 +11151,7 @@
      "team_name": "Mike D",
      "manager": "Michael Dendinger",
      "faab_spent": 0,
-     "waiver_rank": 10,
+     "waiver_rank": 8,
      "acquisitions": 4
     },
     "2": {
@@ -10992,7 +11160,7 @@
      "manager": "Dayton Paul",
      "faab_spent": 0,
      "waiver_rank": 11,
-     "acquisitions": 10
+     "acquisitions": 11
     },
     "3": {
      "team_id": 3,
@@ -11007,24 +11175,24 @@
      "team_name": "Keith's Team",
      "manager": "Keith Quiring",
      "faab_spent": 0,
-     "waiver_rank": 6,
-     "acquisitions": 14
+     "waiver_rank": 9,
+     "acquisitions": 15
     },
     "5": {
      "team_id": 5,
      "team_name": "Go Pack Go",
      "manager": "Krenar Hazari",
      "faab_spent": 0,
-     "waiver_rank": 9,
-     "acquisitions": 12
+     "waiver_rank": 7,
+     "acquisitions": 13
     },
     "6": {
      "team_id": 6,
      "team_name": "Team Hansen",
      "manager": "Nick Hansen",
      "faab_spent": 0,
-     "waiver_rank": 8,
-     "acquisitions": 15
+     "waiver_rank": 6,
+     "acquisitions": 16
     },
     "7": {
      "team_id": 7,
@@ -11048,15 +11216,15 @@
      "manager": "Jordan Miller",
      "faab_spent": 0,
      "waiver_rank": 12,
-     "acquisitions": 13
+     "acquisitions": 14
     },
     "10": {
      "team_id": 10,
      "team_name": "1st and 11",
      "manager": "sean mullins",
      "faab_spent": 0,
-     "waiver_rank": 7,
-     "acquisitions": 33
+     "waiver_rank": 10,
+     "acquisitions": 34
     },
     "11": {
      "team_id": 11,
@@ -13942,9 +14110,199 @@
     {
      "season": 2026,
      "week": 12,
+     "date": 1795596005379,
+     "type": "WAIVER",
+     "status": "FAILED_INVALIDPLAYERSOURCE",
+     "won": false,
+     "team_id": 10,
+     "bid": 0,
+     "add": {
+      "id": 3122840,
+      "name": "Deshaun Watson",
+      "position": "QB"
+     },
+     "drop": {
+      "id": 4362478,
+      "name": "Emari Demercado"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795580263561,
+     "type": "WAIVER",
+     "status": "PENDING",
+     "won": false,
+     "team_id": 10,
+     "bid": 0,
+     "add": {
+      "id": 5081397,
+      "name": "Dylan Sampson",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 4362478,
+      "name": "Emari Demercado"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795596005380,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 9,
+     "bid": 0,
+     "add": {
+      "id": 4710855,
+      "name": "Konata Mumpfield",
+      "position": "WR"
+     },
+     "drop": {
+      "id": 4697815,
+      "name": "Rachaad White"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795596005380,
+     "type": "WAIVER",
+     "status": "FAILED_PLAYERALREADYDROPPED",
+     "won": false,
+     "team_id": 10,
+     "bid": 0,
+     "add": {
+      "id": 4431545,
+      "name": "Will Shipley",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 4362478,
+      "name": "Emari Demercado"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795596005379,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 2,
+     "bid": 0,
+     "add": {
+      "id": -16019,
+      "name": "Giants D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": -16008,
+      "name": "Lions D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795596005380,
+     "type": "WAIVER",
+     "status": "FAILED_INVALIDPLAYERSOURCE",
+     "won": false,
+     "team_id": 4,
+     "bid": 0,
+     "add": {
+      "id": 5081397,
+      "name": "Dylan Sampson",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 2991662,
+      "name": "Mack Hollins"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795580293240,
+     "type": "WAIVER",
+     "status": "PENDING",
+     "won": false,
+     "team_id": 10,
+     "bid": 0,
+     "add": {
+      "id": 4431545,
+      "name": "Will Shipley",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 4362478,
+      "name": "Emari Demercado"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
      "date": 1795523060484,
      "type": "WAIVER",
      "status": "PENDING",
+     "won": false,
+     "team_id": 10,
+     "bid": 0,
+     "add": {
+      "id": 5081397,
+      "name": "Dylan Sampson",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 4686468,
+      "name": "Seth McGowan"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795596005379,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 10,
+     "bid": 0,
+     "add": {
+      "id": 5081397,
+      "name": "Dylan Sampson",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 4362478,
+      "name": "Emari Demercado"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795596005378,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 4,
+     "bid": 0,
+     "add": {
+      "id": 3122840,
+      "name": "Deshaun Watson",
+      "position": "QB"
+     },
+     "drop": {
+      "id": 15864,
+      "name": "Geno Smith"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "date": 1795593600000,
+     "type": "WAIVER",
+     "status": "CANCELED",
      "won": false,
      "team_id": 10,
      "bid": 0,
