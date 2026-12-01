@@ -1,12 +1,12 @@
 {
  "year": 2026,
- "generated": "2026-12-01T01:35:25.894115+00:00",
+ "generated": "2026-12-01T13:04:10.058061+00:00",
  "leagues": {
   "zimmer": {
    "league_key": "670427",
    "league_name": "Player Hater Ball",
    "settings": {
-    "current_week": 12,
+    "current_week": 13,
     "roster_slots": [
      "QB",
      "RB",
@@ -32,21 +32,21 @@
      "name": "EVIL EMPIRE",
      "manager": "Zach Zimmer",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1093.2,
-      "optimal_points": 1186.82,
-      "points_left": 93.62,
-      "efficiency": 0.921
+      "weeks": 12,
+      "starter_points": 1210.32,
+      "optimal_points": 1331.54,
+      "points_left": 121.22,
+      "efficiency": 0.909
      },
      "derived": {
-      "record": "5-6",
-      "games": 11,
-      "pf": 1093.2,
-      "pa": 1160.04,
-      "avg_pf": 99.38,
-      "all_play": "72-49",
-      "expected_wins": 6.55,
-      "luck": -1.55,
+      "record": "6-6",
+      "games": 12,
+      "pf": 1210.32,
+      "pa": 1262.28,
+      "avg_pf": 100.86,
+      "all_play": "81-51",
+      "expected_wins": 7.36,
+      "luck": -1.36,
       "close_wins": 1,
       "close_losses": 3,
       "high_score": 150.38,
@@ -117,33 +117,32 @@
         "pts": 115.52,
         "opp": "20",
         "opp_pts": 103.36
+       },
+       {
+        "week": 12,
+        "pts": 117.12,
+        "opp": "16",
+        "opp_pts": 102.24
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "16",
-       "opp_name": "TEXAS CHUPACABRAS",
-       "opp_avg_pf": 93.69,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "6",
        "opp_name": "Ben Jarvis Green Ellis LLP",
-       "opp_avg_pf": 73.43,
+       "opp_avg_pf": 75.62,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "15",
        "opp_name": "DA BEARS FORCE ONE",
-       "opp_avg_pf": 75.4,
+       "opp_avg_pf": 74.45,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 80.84
+     "remaining_opp_avg_pf": 75.03
     },
     "5": {
      "team_id": "5",
@@ -151,20 +150,20 @@
      "name": "Letter of the Day is \"TD\"",
      "manager": "Jim Young",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1223.96,
-      "optimal_points": 1326.68,
-      "points_left": 102.72,
-      "efficiency": 0.923
+      "weeks": 12,
+      "starter_points": 1344.9,
+      "optimal_points": 1460.92,
+      "points_left": 116.02,
+      "efficiency": 0.921
      },
      "derived": {
-      "record": "9-2",
-      "games": 11,
-      "pf": 1223.96,
-      "pa": 966.28,
-      "avg_pf": 111.27,
-      "all_play": "89-32",
-      "expected_wins": 8.09,
+      "record": "10-2",
+      "games": 12,
+      "pf": 1344.9,
+      "pa": 1028.28,
+      "avg_pf": 112.08,
+      "all_play": "100-32",
+      "expected_wins": 9.09,
       "luck": 0.91,
       "close_wins": 3,
       "close_losses": 2,
@@ -236,33 +235,32 @@
         "pts": 136.1,
         "opp": "11",
         "opp_pts": 74.1
+       },
+       {
+        "week": 12,
+        "pts": 120.94,
+        "opp": "7",
+        "opp_pts": 62.0
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "7",
-       "opp_name": "D'Quan's Friend",
-       "opp_avg_pf": 86.61,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "20",
        "opp_name": "Dangerous  Nights Crew",
-       "opp_avg_pf": 94.57,
+       "opp_avg_pf": 95.08,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "16",
        "opp_name": "TEXAS CHUPACABRAS",
-       "opp_avg_pf": 93.69,
+       "opp_avg_pf": 94.4,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 91.62
+     "remaining_opp_avg_pf": 94.74
     },
     "6": {
      "team_id": "6",
@@ -270,24 +268,24 @@
      "name": "Ben Jarvis Green Ellis LLP",
      "manager": "Matthew Letten",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 807.78,
-      "optimal_points": 900.0,
-      "points_left": 92.22,
-      "efficiency": 0.898
+      "weeks": 12,
+      "starter_points": 907.48,
+      "optimal_points": 1005.4,
+      "points_left": 97.92,
+      "efficiency": 0.903
      },
      "derived": {
-      "record": "3-8",
-      "games": 11,
-      "pf": 807.78,
-      "pa": 1034.54,
-      "avg_pf": 73.43,
-      "all_play": "27-94",
-      "expected_wins": 2.45,
-      "luck": 0.55,
+      "record": "3-9",
+      "games": 12,
+      "pf": 907.48,
+      "pa": 1153.34,
+      "avg_pf": 75.62,
+      "all_play": "32-100",
+      "expected_wins": 2.91,
+      "luck": 0.09,
       "close_wins": 2,
       "close_losses": 1,
-      "high_score": 89.66,
+      "high_score": 99.7,
       "low_score": 52.5,
       "scores": [
        {
@@ -355,33 +353,32 @@
         "pts": 61.04,
         "opp": "16",
         "opp_pts": 115.66
+       },
+       {
+        "week": 12,
+        "pts": 99.7,
+        "opp": "18",
+        "opp_pts": 118.8
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "18",
-       "opp_name": "Elements of  Intrigue",
-       "opp_avg_pf": 88.78,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "1",
        "opp_name": "EVIL EMPIRE",
-       "opp_avg_pf": 99.38,
+       "opp_avg_pf": 100.86,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "19",
        "opp_name": "Maryland Menace",
-       "opp_avg_pf": 114.28,
+       "opp_avg_pf": 110.5,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 100.81
+     "remaining_opp_avg_pf": 105.68
     },
     "7": {
      "team_id": "7",
@@ -389,21 +386,21 @@
      "name": "D'Quan's Friend",
      "manager": "Oliver Reed",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 952.74,
-      "optimal_points": 1034.84,
-      "points_left": 82.1,
-      "efficiency": 0.921
+      "weeks": 12,
+      "starter_points": 1014.74,
+      "optimal_points": 1106.64,
+      "points_left": 91.9,
+      "efficiency": 0.917
      },
      "derived": {
-      "record": "6-5",
-      "games": 11,
-      "pf": 952.74,
-      "pa": 903.9,
-      "avg_pf": 86.61,
-      "all_play": "55-66",
-      "expected_wins": 5.0,
-      "luck": 1.0,
+      "record": "6-6",
+      "games": 12,
+      "pf": 1014.74,
+      "pa": 1024.84,
+      "avg_pf": 84.56,
+      "all_play": "56-76",
+      "expected_wins": 5.09,
+      "luck": 0.91,
       "close_wins": 1,
       "close_losses": 1,
       "high_score": 109.56,
@@ -474,33 +471,32 @@
         "pts": 90.3,
         "opp": "15",
         "opp_pts": 63.14
+       },
+       {
+        "week": 12,
+        "pts": 62.0,
+        "opp": "5",
+        "opp_pts": 120.94
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "5",
-       "opp_name": "Letter of the Day is \"TD\"",
-       "opp_avg_pf": 111.27,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "14",
        "opp_name": "Spokane Beers",
-       "opp_avg_pf": 76.9,
+       "opp_avg_pf": 74.75,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "10",
        "opp_name": "The Fe-Brees Brothers",
-       "opp_avg_pf": 84.83,
+       "opp_avg_pf": 85.21,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 91.0
+     "remaining_opp_avg_pf": 79.98
     },
     "10": {
      "team_id": "10",
@@ -508,21 +504,21 @@
      "name": "The Fe-Brees Brothers",
      "manager": "Andrew Piotrowski",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 933.18,
-      "optimal_points": 1020.88,
-      "points_left": 87.7,
-      "efficiency": 0.914
+      "weeks": 12,
+      "starter_points": 1022.5,
+      "optimal_points": 1132.9,
+      "points_left": 110.4,
+      "efficiency": 0.903
      },
      "derived": {
-      "record": "7-4",
-      "games": 11,
-      "pf": 933.18,
-      "pa": 891.54,
-      "avg_pf": 84.83,
-      "all_play": "52-69",
-      "expected_wins": 4.73,
-      "luck": 2.27,
+      "record": "8-4",
+      "games": 12,
+      "pf": 1022.5,
+      "pa": 960.38,
+      "avg_pf": 85.21,
+      "all_play": "56-76",
+      "expected_wins": 5.09,
+      "luck": 2.91,
       "close_wins": 1,
       "close_losses": 0,
       "high_score": 119.44,
@@ -593,33 +589,32 @@
         "pts": 44.94,
         "opp": "18",
         "opp_pts": 55.06
+       },
+       {
+        "week": 12,
+        "pts": 89.32,
+        "opp": "19",
+        "opp_pts": 68.84
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "19",
-       "opp_name": "Maryland Menace",
-       "opp_avg_pf": 114.28,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "11",
        "opp_name": "Bake N' Shake",
-       "opp_avg_pf": 91.39,
+       "opp_avg_pf": 93.04,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "7",
        "opp_name": "D'Quan's Friend",
-       "opp_avg_pf": 86.61,
+       "opp_avg_pf": 84.56,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 97.43
+     "remaining_opp_avg_pf": 88.8
     },
     "11": {
      "team_id": "11",
@@ -627,21 +622,21 @@
      "name": "Bake N' Shake",
      "manager": "Dan Beringer",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1005.26,
-      "optimal_points": 1125.0,
-      "points_left": 119.74,
-      "efficiency": 0.894
+      "weeks": 12,
+      "starter_points": 1116.48,
+      "optimal_points": 1241.62,
+      "points_left": 125.14,
+      "efficiency": 0.899
      },
      "derived": {
-      "record": "8-3",
-      "games": 11,
-      "pf": 1005.26,
-      "pa": 982.54,
-      "avg_pf": 91.39,
-      "all_play": "65-56",
-      "expected_wins": 5.91,
-      "luck": 2.09,
+      "record": "9-3",
+      "games": 12,
+      "pf": 1116.48,
+      "pa": 1033.6,
+      "avg_pf": 93.04,
+      "all_play": "73-59",
+      "expected_wins": 6.64,
+      "luck": 2.36,
       "close_wins": 5,
       "close_losses": 0,
       "high_score": 120.36,
@@ -712,33 +707,32 @@
         "pts": 74.1,
         "opp": "5",
         "opp_pts": 136.1
+       },
+       {
+        "week": 12,
+        "pts": 111.22,
+        "opp": "14",
+        "opp_pts": 51.06
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "14",
-       "opp_name": "Spokane Beers",
-       "opp_avg_pf": 76.9,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "10",
        "opp_name": "The Fe-Brees Brothers",
-       "opp_avg_pf": 84.83,
+       "opp_avg_pf": 85.21,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "18",
        "opp_name": "Elements of  Intrigue",
-       "opp_avg_pf": 88.78,
+       "opp_avg_pf": 91.28,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 83.5
+     "remaining_opp_avg_pf": 88.25
     },
     "14": {
      "team_id": "14",
@@ -746,25 +740,25 @@
      "name": "Spokane Beers",
      "manager": "Cole Davis",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 845.92,
-      "optimal_points": 962.94,
-      "points_left": 117.02,
-      "efficiency": 0.878
+      "weeks": 12,
+      "starter_points": 896.98,
+      "optimal_points": 1043.8,
+      "points_left": 146.82,
+      "efficiency": 0.859
      },
      "derived": {
-      "record": "1-10",
-      "games": 11,
-      "pf": 845.92,
-      "pa": 1089.38,
-      "avg_pf": 76.9,
-      "all_play": "35-86",
+      "record": "1-11",
+      "games": 12,
+      "pf": 896.98,
+      "pa": 1200.6,
+      "avg_pf": 74.75,
+      "all_play": "35-97",
       "expected_wins": 3.18,
       "luck": -2.18,
       "close_wins": 0,
       "close_losses": 2,
       "high_score": 121.42,
-      "low_score": 57.98,
+      "low_score": 51.06,
       "scores": [
        {
         "week": 1,
@@ -831,33 +825,32 @@
         "pts": 71.58,
         "opp": "19",
         "opp_pts": 126.6
+       },
+       {
+        "week": 12,
+        "pts": 51.06,
+        "opp": "11",
+        "opp_pts": 111.22
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "11",
-       "opp_name": "Bake N' Shake",
-       "opp_avg_pf": 91.39,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "7",
        "opp_name": "D'Quan's Friend",
-       "opp_avg_pf": 86.61,
+       "opp_avg_pf": 84.56,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "20",
        "opp_name": "Dangerous  Nights Crew",
-       "opp_avg_pf": 94.57,
+       "opp_avg_pf": 95.08,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 90.86
+     "remaining_opp_avg_pf": 89.82
     },
     "15": {
      "team_id": "15",
@@ -865,21 +858,21 @@
      "name": "DA BEARS FORCE ONE",
      "manager": "Michael Violi",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 829.44,
-      "optimal_points": 982.24,
-      "points_left": 152.8,
-      "efficiency": 0.844
+      "weeks": 12,
+      "starter_points": 893.36,
+      "optimal_points": 1052.76,
+      "points_left": 159.4,
+      "efficiency": 0.849
      },
      "derived": {
-      "record": "4-7",
-      "games": 11,
-      "pf": 829.44,
-      "pa": 1047.68,
-      "avg_pf": 75.4,
-      "all_play": "37-84",
-      "expected_wins": 3.36,
-      "luck": 0.64,
+      "record": "4-8",
+      "games": 12,
+      "pf": 893.36,
+      "pa": 1148.44,
+      "avg_pf": 74.45,
+      "all_play": "39-93",
+      "expected_wins": 3.55,
+      "luck": 0.45,
       "close_wins": 3,
       "close_losses": 0,
       "high_score": 110.46,
@@ -950,33 +943,32 @@
         "pts": 63.14,
         "opp": "7",
         "opp_pts": 90.3
+       },
+       {
+        "week": 12,
+        "pts": 63.92,
+        "opp": "20",
+        "opp_pts": 100.76
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "20",
-       "opp_name": "Dangerous  Nights Crew",
-       "opp_avg_pf": 94.57,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "16",
        "opp_name": "TEXAS CHUPACABRAS",
-       "opp_avg_pf": 93.69,
+       "opp_avg_pf": 94.4,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "1",
        "opp_name": "EVIL EMPIRE",
-       "opp_avg_pf": 99.38,
+       "opp_avg_pf": 100.86,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 95.88
+     "remaining_opp_avg_pf": 97.63
     },
     "16": {
      "team_id": "16",
@@ -984,21 +976,21 @@
      "name": "TEXAS CHUPACABRAS",
      "manager": "Pablo De Luna",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1030.58,
-      "optimal_points": 1143.88,
-      "points_left": 113.3,
-      "efficiency": 0.901
+      "weeks": 12,
+      "starter_points": 1132.82,
+      "optimal_points": 1250.12,
+      "points_left": 117.3,
+      "efficiency": 0.906
      },
      "derived": {
-      "record": "4-7",
-      "games": 11,
-      "pf": 1030.58,
-      "pa": 1054.48,
-      "avg_pf": 93.69,
-      "all_play": "66-55",
-      "expected_wins": 6.0,
-      "luck": -2.0,
+      "record": "4-8",
+      "games": 12,
+      "pf": 1132.82,
+      "pa": 1171.6,
+      "avg_pf": 94.4,
+      "all_play": "73-59",
+      "expected_wins": 6.64,
+      "luck": -2.64,
       "close_wins": 1,
       "close_losses": 2,
       "high_score": 115.66,
@@ -1069,33 +1061,32 @@
         "pts": 115.66,
         "opp": "6",
         "opp_pts": 61.04
+       },
+       {
+        "week": 12,
+        "pts": 102.24,
+        "opp": "1",
+        "opp_pts": 117.12
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "1",
-       "opp_name": "EVIL EMPIRE",
-       "opp_avg_pf": 99.38,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "15",
        "opp_name": "DA BEARS FORCE ONE",
-       "opp_avg_pf": 75.4,
+       "opp_avg_pf": 74.45,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "5",
        "opp_name": "Letter of the Day is \"TD\"",
-       "opp_avg_pf": 111.27,
+       "opp_avg_pf": 112.08,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 95.35
+     "remaining_opp_avg_pf": 93.27
     },
     "18": {
      "team_id": "18",
@@ -1103,21 +1094,21 @@
      "name": "Elements of  Intrigue",
      "manager": "sean mullins",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 976.54,
-      "optimal_points": 1128.82,
-      "points_left": 152.28,
-      "efficiency": 0.865
+      "weeks": 12,
+      "starter_points": 1095.34,
+      "optimal_points": 1287.66,
+      "points_left": 192.32,
+      "efficiency": 0.851
      },
      "derived": {
-      "record": "6-5",
-      "games": 11,
-      "pf": 976.54,
-      "pa": 902.7,
-      "avg_pf": 88.78,
-      "all_play": "62-59",
-      "expected_wins": 5.64,
-      "luck": 0.36,
+      "record": "7-5",
+      "games": 12,
+      "pf": 1095.34,
+      "pa": 1002.4,
+      "avg_pf": 91.28,
+      "all_play": "72-60",
+      "expected_wins": 6.55,
+      "luck": 0.45,
       "close_wins": 0,
       "close_losses": 1,
       "high_score": 123.76,
@@ -1188,33 +1179,32 @@
         "pts": 55.06,
         "opp": "10",
         "opp_pts": 44.94
+       },
+       {
+        "week": 12,
+        "pts": 118.8,
+        "opp": "6",
+        "opp_pts": 99.7
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "6",
-       "opp_name": "Ben Jarvis Green Ellis LLP",
-       "opp_avg_pf": 73.43,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "19",
        "opp_name": "Maryland Menace",
-       "opp_avg_pf": 114.28,
+       "opp_avg_pf": 110.5,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "11",
        "opp_name": "Bake N' Shake",
-       "opp_avg_pf": 91.39,
+       "opp_avg_pf": 93.04,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 93.03
+     "remaining_opp_avg_pf": 101.77
     },
     "19": {
      "team_id": "19",
@@ -1222,25 +1212,25 @@
      "name": "Maryland Menace",
      "manager": "Matt McKenna",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1257.12,
-      "optimal_points": 1348.56,
-      "points_left": 91.44,
-      "efficiency": 0.932
+      "weeks": 12,
+      "starter_points": 1325.96,
+      "optimal_points": 1426.4,
+      "points_left": 100.44,
+      "efficiency": 0.93
      },
      "derived": {
-      "record": "8-3",
-      "games": 11,
-      "pf": 1257.12,
-      "pa": 986.6,
-      "avg_pf": 114.28,
-      "all_play": "97-24",
-      "expected_wins": 8.82,
-      "luck": -0.82,
+      "record": "8-4",
+      "games": 12,
+      "pf": 1325.96,
+      "pa": 1075.92,
+      "avg_pf": 110.5,
+      "all_play": "100-32",
+      "expected_wins": 9.09,
+      "luck": -1.09,
       "close_wins": 0,
       "close_losses": 2,
       "high_score": 144.94,
-      "low_score": 83.8,
+      "low_score": 68.84,
       "scores": [
        {
         "week": 1,
@@ -1307,33 +1297,32 @@
         "pts": 126.6,
         "opp": "14",
         "opp_pts": 71.58
+       },
+       {
+        "week": 12,
+        "pts": 68.84,
+        "opp": "10",
+        "opp_pts": 89.32
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "10",
-       "opp_name": "The Fe-Brees Brothers",
-       "opp_avg_pf": 84.83,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "18",
        "opp_name": "Elements of  Intrigue",
-       "opp_avg_pf": 88.78,
+       "opp_avg_pf": 91.28,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "6",
        "opp_name": "Ben Jarvis Green Ellis LLP",
-       "opp_avg_pf": 73.43,
+       "opp_avg_pf": 75.62,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 82.35
+     "remaining_opp_avg_pf": 83.45
     },
     "20": {
      "team_id": "20",
@@ -1341,21 +1330,21 @@
      "name": "Dangerous  Nights Crew",
      "manager": "Sean Wilkinson",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1040.22,
-      "optimal_points": 1202.02,
-      "points_left": 161.8,
-      "efficiency": 0.865
+      "weeks": 12,
+      "starter_points": 1140.98,
+      "optimal_points": 1320.68,
+      "points_left": 179.7,
+      "efficiency": 0.864
      },
      "derived": {
-      "record": "5-6",
-      "games": 11,
-      "pf": 1040.22,
-      "pa": 976.26,
-      "avg_pf": 94.57,
-      "all_play": "69-52",
-      "expected_wins": 6.27,
-      "luck": -1.27,
+      "record": "6-6",
+      "games": 12,
+      "pf": 1140.98,
+      "pa": 1040.18,
+      "avg_pf": 95.08,
+      "all_play": "75-57",
+      "expected_wins": 6.82,
+      "luck": -0.82,
       "close_wins": 0,
       "close_losses": 3,
       "high_score": 127.92,
@@ -1426,33 +1415,32 @@
         "pts": 103.36,
         "opp": "1",
         "opp_pts": 115.52
+       },
+       {
+        "week": 12,
+        "pts": 100.76,
+        "opp": "15",
+        "opp_pts": 63.92
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "15",
-       "opp_name": "DA BEARS FORCE ONE",
-       "opp_avg_pf": 75.4,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "5",
        "opp_name": "Letter of the Day is \"TD\"",
-       "opp_avg_pf": 111.27,
+       "opp_avg_pf": 112.08,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "14",
        "opp_name": "Spokane Beers",
-       "opp_avg_pf": 76.9,
+       "opp_avg_pf": 74.75,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 87.86
+     "remaining_opp_avg_pf": 93.41
     }
    },
    "weeks": {
@@ -2933,133 +2921,133 @@
     "12": [
      {
       "week": 12,
-      "status": "preevent",
+      "status": "postevent",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
-      "winner_team_id": null,
-      "teams": [
-       {
-        "team_id": "1",
-        "name": "EVIL EMPIRE",
-        "points": null,
-        "projected": null
-       },
-       {
-        "team_id": "16",
-        "name": "TEXAS CHUPACABRAS",
-        "points": null,
-        "projected": null
-       }
-      ]
-     },
-     {
-      "week": 12,
-      "status": "preevent",
-      "is_playoffs": false,
-      "is_consolation": false,
-      "is_tied": false,
-      "winner_team_id": null,
-      "teams": [
-       {
-        "team_id": "5",
-        "name": "Letter of the Day is \"TD\"",
-        "points": null,
-        "projected": null
-       },
-       {
-        "team_id": "7",
-        "name": "D'Quan's Friend",
-        "points": null,
-        "projected": null
-       }
-      ]
-     },
-     {
-      "week": 12,
-      "status": "preevent",
-      "is_playoffs": false,
-      "is_consolation": false,
-      "is_tied": false,
-      "winner_team_id": null,
+      "winner_team_id": "18",
       "teams": [
        {
         "team_id": "6",
         "name": "Ben Jarvis Green Ellis LLP",
-        "points": null,
-        "projected": null
+        "points": 99.7,
+        "projected": 97.5
        },
        {
         "team_id": "18",
         "name": "Elements of  Intrigue",
-        "points": null,
-        "projected": null
+        "points": 118.8,
+        "projected": 100.56
        }
       ]
      },
      {
       "week": 12,
-      "status": "preevent",
+      "status": "postevent",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
-      "winner_team_id": null,
+      "winner_team_id": "1",
       "teams": [
        {
-        "team_id": "10",
-        "name": "The Fe-Brees Brothers",
-        "points": null,
-        "projected": null
+        "team_id": "1",
+        "name": "EVIL EMPIRE",
+        "points": 117.12,
+        "projected": 98.43
        },
+       {
+        "team_id": "16",
+        "name": "TEXAS CHUPACABRAS",
+        "points": 102.24,
+        "projected": 91.29
+       }
+      ]
+     },
+     {
+      "week": 12,
+      "status": "postevent",
+      "is_playoffs": false,
+      "is_consolation": false,
+      "is_tied": false,
+      "winner_team_id": "10",
+      "teams": [
        {
         "team_id": "19",
         "name": "Maryland Menace",
-        "points": null,
-        "projected": null
-       }
-      ]
-     },
-     {
-      "week": 12,
-      "status": "preevent",
-      "is_playoffs": false,
-      "is_consolation": false,
-      "is_tied": false,
-      "winner_team_id": null,
-      "teams": [
-       {
-        "team_id": "11",
-        "name": "Bake N' Shake",
-        "points": null,
-        "projected": null
+        "points": 68.84,
+        "projected": 89.91
        },
        {
-        "team_id": "14",
-        "name": "Spokane Beers",
-        "points": null,
-        "projected": null
+        "team_id": "10",
+        "name": "The Fe-Brees Brothers",
+        "points": 89.32,
+        "projected": 87.09
        }
       ]
      },
      {
       "week": 12,
-      "status": "preevent",
+      "status": "postevent",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
-      "winner_team_id": null,
+      "winner_team_id": "20",
       "teams": [
        {
         "team_id": "15",
         "name": "DA BEARS FORCE ONE",
-        "points": null,
-        "projected": null
+        "points": 63.92,
+        "projected": 81.21
        },
        {
         "team_id": "20",
         "name": "Dangerous  Nights Crew",
-        "points": null,
-        "projected": null
+        "points": 100.76,
+        "projected": 97.25
+       }
+      ]
+     },
+     {
+      "week": 12,
+      "status": "postevent",
+      "is_playoffs": false,
+      "is_consolation": false,
+      "is_tied": false,
+      "winner_team_id": "11",
+      "teams": [
+       {
+        "team_id": "11",
+        "name": "Bake N' Shake",
+        "points": 111.22,
+        "projected": 95.9
+       },
+       {
+        "team_id": "14",
+        "name": "Spokane Beers",
+        "points": 51.06,
+        "projected": 75.29
+       }
+      ]
+     },
+     {
+      "week": 12,
+      "status": "postevent",
+      "is_playoffs": false,
+      "is_consolation": false,
+      "is_tied": false,
+      "winner_team_id": "5",
+      "teams": [
+       {
+        "team_id": "5",
+        "name": "Letter of the Day is \"TD\"",
+        "points": 120.94,
+        "projected": 96.97
+       },
+       {
+        "team_id": "7",
+        "name": "D'Quan's Friend",
+        "points": 62.0,
+        "projected": 59.27
        }
       ]
      }
@@ -4676,6 +4664,128 @@
        "pts": 0.0
       },
       "projected_starters": 86.48
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Bijan Robinson",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 24.3,
+        "proj": 14.44
+       },
+       {
+        "name": "Kyren Williams",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 12.5,
+        "proj": 13.8
+       },
+       {
+        "name": "Christian Watson",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 12.5,
+        "proj": 7.96
+       },
+       {
+        "name": "Mike Evans",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 3.9,
+        "proj": 8.43
+       },
+       {
+        "name": "Jacory Croskey-Merritt",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 13.7,
+        "proj": 10.1
+       },
+       {
+        "name": "Isaiah Likely",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 3.0,
+        "proj": 7.56
+       },
+       {
+        "name": "Emmett Johnson",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 15.6,
+        "proj": 14.96
+       },
+       {
+        "name": "Jordan Love",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 8.62,
+        "proj": 12.25
+       },
+       {
+        "name": "Commanders D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 23.0,
+        "proj": 8.93
+       }
+      ],
+      "bench": [
+       {
+        "name": "Ladd McConkey",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 3.8,
+        "proj": 7.53
+       },
+       {
+        "name": "Rhamondre Stevenson",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 38.0,
+        "proj": 10.14
+       },
+       {
+        "name": "Jakobi Meyers",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 6.0,
+        "proj": 10.13
+       },
+       {
+        "name": "Samaje Perine",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 6.4,
+        "proj": 7.35
+       },
+       {
+        "name": "Buccaneers D/ST",
+        "pos": "DEF",
+        "slot": "BEN",
+        "pts": -4.0,
+        "proj": 7.04
+       },
+       {
+        "name": "49ers D/ST",
+        "pos": "DEF",
+        "slot": "BEN",
+        "pts": 17.0,
+        "proj": 8.3
+       }
+      ],
+      "starter_points": 117.12,
+      "bench_points": 67.2,
+      "optimal_points": 144.72,
+      "points_left": 27.6,
+      "efficiency": 0.809,
+      "top_bench": {
+       "name": "Rhamondre Stevenson",
+       "pos": "RB",
+       "pts": 38.0
+      },
+      "projected_starters": 98.43
      }
     },
     "5": {
@@ -6020,6 +6130,128 @@
        "pts": 7.4
       },
       "projected_starters": 104.94
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Jahmyr Gibbs",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 43.2,
+        "proj": 21.72
+       },
+       {
+        "name": "Nico Collins",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 10.2,
+        "proj": 10.49
+       },
+       {
+        "name": "George Pickens",
+        "pos": "WR",
+        "slot": "FLEX",
+        "pts": 6.7,
+        "proj": 10.17
+       },
+       {
+        "name": "David Montgomery",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 4.9,
+        "proj": 9.69
+       },
+       {
+        "name": "Sam LaPorta",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 10.4,
+        "proj": 6.99
+       },
+       {
+        "name": "Dak Prescott",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 25.54,
+        "proj": 19.57
+       },
+       {
+        "name": "Broncos D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 9.0,
+        "proj": 7.34
+       },
+       {
+        "name": "Kenny Gainwell",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 2.3,
+        "proj": 6.83
+       },
+       {
+        "name": "Devaughn Vele",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 8.7,
+        "proj": 4.17
+       }
+      ],
+      "bench": [
+       {
+        "name": "Jadarian Price",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 3.4,
+        "proj": 5.89
+       },
+       {
+        "name": "Parker Washington",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Tyler Allgeier",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 15.6,
+        "proj": 6.4
+       },
+       {
+        "name": "Seahawks D/ST",
+        "pos": "DEF",
+        "slot": "BEN",
+        "pts": 3.0,
+        "proj": 6.14
+       },
+       {
+        "name": "Kirk Cousins",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 9.24,
+        "proj": 17.4
+       },
+       {
+        "name": "Jaydn Ott",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 3.8
+       }
+      ],
+      "starter_points": 120.94,
+      "bench_points": 31.24,
+      "optimal_points": 134.24,
+      "points_left": 13.3,
+      "efficiency": 0.901,
+      "top_bench": {
+       "name": "Tyler Allgeier",
+       "pos": "RB",
+       "pts": 15.6
+      },
+      "projected_starters": 96.97
      }
     },
     "6": {
@@ -7364,6 +7596,128 @@
        "pts": 20.36
       },
       "projected_starters": 87.5
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Justin Jefferson",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 7.4,
+        "proj": 13.49
+       },
+       {
+        "name": "Saquon Barkley",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 0.7,
+        "proj": 12.89
+       },
+       {
+        "name": "DeVonta Smith",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 32.0,
+        "proj": 8.87
+       },
+       {
+        "name": "Quinshon Judkins",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 6.6,
+        "proj": 14.23
+       },
+       {
+        "name": "Caleb Williams",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 25.3,
+        "proj": 15.9
+       },
+       {
+        "name": "Ollie Gordon II",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 11.3,
+        "proj": 12.08
+       },
+       {
+        "name": "Jaguars D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 3.0,
+        "proj": 8.05
+       },
+       {
+        "name": "Adonai Mitchell",
+        "pos": "WR",
+        "slot": "FLEX",
+        "pts": 12.5,
+        "proj": 7.63
+       },
+       {
+        "name": "Dallas Goedert",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 0.9,
+        "proj": 4.36
+       }
+      ],
+      "bench": [
+       {
+        "name": "Kyle Pitts Sr.",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 1.9,
+        "proj": 4.72
+       },
+       {
+        "name": "Rachaad White",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 1.6,
+        "proj": 1.22
+       },
+       {
+        "name": "Josh Downs",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 1.3,
+        "proj": 5.24
+       },
+       {
+        "name": "Kaelon Black",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.6,
+        "proj": 5.63
+       },
+       {
+        "name": "Jared Goff",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 15.82,
+        "proj": 17.02
+       },
+       {
+        "name": "Bam Knight",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 5.4,
+        "proj": 6.65
+       }
+      ],
+      "starter_points": 99.7,
+      "bench_points": 26.62,
+      "optimal_points": 105.4,
+      "points_left": 5.7,
+      "efficiency": 0.946,
+      "top_bench": {
+       "name": "Jared Goff",
+       "pos": "QB",
+       "pts": 15.82
+      },
+      "projected_starters": 97.5
      }
     },
     "7": {
@@ -8708,6 +9062,128 @@
        "pts": 0.0
       },
       "projected_starters": 84.67
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "CeeDee Lamb",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 13.4,
+        "proj": 13.63
+       },
+       {
+        "name": "Zay Flowers",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 17.0,
+        "proj": 8.52
+       },
+       {
+        "name": "George Kittle",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 11.5,
+        "proj": 7.77
+       },
+       {
+        "name": "Michael Pittman Jr.",
+        "pos": "WR",
+        "slot": "FLEX",
+        "pts": 0.7,
+        "proj": 2.48
+       },
+       {
+        "name": "Braelon Allen",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 7.4,
+        "proj": 7.02
+       },
+       {
+        "name": "Bills D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 7.0,
+        "proj": 5.31
+       },
+       {
+        "name": "Kimani Vidal",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 3.9,
+        "proj": 7.61
+       },
+       {
+        "name": "Xavier Hutchinson",
+        "pos": "WR",
+        "slot": "FLEX",
+        "pts": 1.1,
+        "proj": 6.93
+       }
+      ],
+      "bench": [
+       {
+        "name": "Lamar Jackson",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "J.K. Dobbins",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Brock Purdy",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Matthew Stafford",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 3.6,
+        "proj": 14.73
+       },
+       {
+        "name": "Jake Ferguson",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "RJ Harvey",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Konata Mumpfield",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 6.9,
+        "proj": 5.59
+       }
+      ],
+      "starter_points": 62.0,
+      "bench_points": 10.5,
+      "optimal_points": 71.8,
+      "points_left": 9.8,
+      "efficiency": 0.864,
+      "top_bench": {
+       "name": "Konata Mumpfield",
+       "pos": "WR",
+       "pts": 6.9
+      },
+      "projected_starters": 59.27
      }
     },
     "10": {
@@ -10052,6 +10528,128 @@
        "pts": 5.0
       },
       "projected_starters": 85.55
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Chase Brown",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 3.0,
+        "proj": 11.65
+       },
+       {
+        "name": "Rome Odunze",
+        "pos": "WR",
+        "slot": "FLEX",
+        "pts": 20.7,
+        "proj": 7.11
+       },
+       {
+        "name": "Trevor Lawrence",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 16.42,
+        "proj": 23.26
+       },
+       {
+        "name": "Jordan Mason",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 12.5,
+        "proj": 10.47
+       },
+       {
+        "name": "Woody Marks",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 4.8,
+        "proj": 6.79
+       },
+       {
+        "name": "Chiefs D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 12.0,
+        "proj": 6.65
+       },
+       {
+        "name": "Tucker Kraft",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 0.4,
+        "proj": 4.73
+       },
+       {
+        "name": "Stefon Diggs",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 6.6,
+        "proj": 8.53
+       },
+       {
+        "name": "Chris Olave",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 12.9,
+        "proj": 7.9
+       }
+      ],
+      "bench": [
+       {
+        "name": "Bhayshul Tuten",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Marvin Harrison Jr.",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 12.3,
+        "proj": 6.0
+       },
+       {
+        "name": "Caleb Douglas",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 4.9,
+        "proj": 7.47
+       },
+       {
+        "name": "Malachi Fields",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 20.0,
+        "proj": 4.66
+       },
+       {
+        "name": "Austin Ekeler",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 3.9,
+        "proj": 7.0
+       },
+       {
+        "name": "Mike Washington Jr.",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 1.9,
+        "proj": 6.99
+       }
+      ],
+      "starter_points": 89.32,
+      "bench_points": 43.0,
+      "optimal_points": 112.02,
+      "points_left": 22.7,
+      "efficiency": 0.797,
+      "top_bench": {
+       "name": "Malachi Fields",
+       "pos": "WR",
+       "pts": 20.0
+      },
+      "projected_starters": 87.09
      }
     },
     "11": {
@@ -11396,6 +11994,128 @@
        "pts": 15.96
       },
       "projected_starters": 92.87
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Jaxon Smith-Njigba",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 19.8,
+        "proj": 13.21
+       },
+       {
+        "name": "Omarion Hampton",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 17.9,
+        "proj": 11.99
+       },
+       {
+        "name": "Travis Etienne Jr.",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 6.9,
+        "proj": 8.73
+       },
+       {
+        "name": "Colston Loveland",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": -1.5,
+        "proj": 6.09
+       },
+       {
+        "name": "Matthew Golden",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 3.9,
+        "proj": 9.97
+       },
+       {
+        "name": "Chuba Hubbard",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 40.0,
+        "proj": 14.46
+       },
+       {
+        "name": "Zach Charbonnet",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 7.0,
+        "proj": 9.69
+       },
+       {
+        "name": "Tyler Shough",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 13.22,
+        "proj": 13.61
+       },
+       {
+        "name": "Giants D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 4.0,
+        "proj": 8.15
+       }
+      ],
+      "bench": [
+       {
+        "name": "Courtland Sutton",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 0.4,
+        "proj": 4.52
+       },
+       {
+        "name": "Tank Dell",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 6.4,
+        "proj": 7.28
+       },
+       {
+        "name": "Kaleb Johnson",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 3.2,
+        "proj": 4.56
+       },
+       {
+        "name": "Darren Waller",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 1.4,
+        "proj": 4.5
+       },
+       {
+        "name": "Bo Nix",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 1.46,
+        "proj": 12.7
+       },
+       {
+        "name": "Malik Washington",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 1.3,
+        "proj": 5.43
+       }
+      ],
+      "starter_points": 111.22,
+      "bench_points": 14.16,
+      "optimal_points": 116.62,
+      "points_left": 5.4,
+      "efficiency": 0.954,
+      "top_bench": {
+       "name": "Tank Dell",
+       "pos": "WR",
+       "pts": 6.4
+      },
+      "projected_starters": 95.9
      }
     },
     "14": {
@@ -12740,6 +13460,128 @@
        "pts": 4.7
       },
       "projected_starters": 84.72
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Ja'Marr Chase",
+        "pos": "WR",
+        "slot": "FLEX",
+        "pts": 1.5,
+        "proj": 15.69
+       },
+       {
+        "name": "Malik Nabers",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 7.7,
+        "proj": 10.57
+       },
+       {
+        "name": "Tetairoa McMillan",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 7.7,
+        "proj": 8.74
+       },
+       {
+        "name": "Tyler Warren",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 6.3,
+        "proj": 4.14
+       },
+       {
+        "name": "Jaylen Warren",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 4.6,
+        "proj": 11.72
+       },
+       {
+        "name": "Khalil Shakir",
+        "pos": "WR",
+        "slot": "FLEX",
+        "pts": 3.3,
+        "proj": 5.48
+       },
+       {
+        "name": "Ravens D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 8.0,
+        "proj": 3.82
+       },
+       {
+        "name": "Fernando Mendoza",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 11.96,
+        "proj": 15.13
+       }
+      ],
+      "bench": [
+       {
+        "name": "Drake London",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 10.8,
+        "proj": 8.68
+       },
+       {
+        "name": "MarShawn Lloyd",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 1.6,
+        "proj": 3.31
+       },
+       {
+        "name": "Mark Andrews",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 2.0,
+        "proj": 3.36
+       },
+       {
+        "name": "Kenyon Sadiq",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 0.9,
+        "proj": 2.87
+       },
+       {
+        "name": "Jalen Coker",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 22.2,
+        "proj": 5.91
+       },
+       {
+        "name": "Isiah Pacheco",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Keaton Mitchell",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       }
+      ],
+      "starter_points": 51.06,
+      "bench_points": 37.5,
+      "optimal_points": 80.86,
+      "points_left": 29.8,
+      "efficiency": 0.631,
+      "top_bench": {
+       "name": "Jalen Coker",
+       "pos": "WR",
+       "pts": 22.2
+      },
+      "projected_starters": 75.29
      }
     },
     "15": {
@@ -14056,6 +14898,128 @@
        "pts": 10.3
       },
       "projected_starters": 73.51
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Amon-Ra St. Brown",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 14.6,
+        "proj": 11.16
+       },
+       {
+        "name": "Cam Skattebo",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 6.3,
+        "proj": 14.75
+       },
+       {
+        "name": "Rico Dowdle",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 5.4,
+        "proj": 6.37
+       },
+       {
+        "name": "Kyle Monangai",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 14.9,
+        "proj": 6.69
+       },
+       {
+        "name": "Xavier Worthy",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 0.0,
+        "proj": 4.34
+       },
+       {
+        "name": "Aaron Jones Sr.",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 11.0,
+        "proj": 8.51
+       },
+       {
+        "name": "Cowboys D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": -1.0,
+        "proj": 8.46
+       },
+       {
+        "name": "Pat Freiermuth",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 0.1,
+        "proj": 4.42
+       },
+       {
+        "name": "J.J. McCarthy",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 12.62,
+        "proj": 16.51
+       }
+      ],
+      "bench": [
+       {
+        "name": "Jeremiyah Love",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Harold Fannin Jr.",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 4.9,
+        "proj": 7.36
+       },
+       {
+        "name": "Hunter Henry",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 3.8,
+        "proj": 4.03
+       },
+       {
+        "name": "Alvin Kamara",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 1.3,
+        "proj": 3.82
+       },
+       {
+        "name": "Corey Kiner",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 2.8,
+        "proj": 5.64
+       },
+       {
+        "name": "Treylon Burks",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 1.8,
+        "proj": 5.47
+       }
+      ],
+      "starter_points": 63.92,
+      "bench_points": 14.6,
+      "optimal_points": 70.52,
+      "points_left": 6.6,
+      "efficiency": 0.906,
+      "top_bench": {
+       "name": "Harold Fannin Jr.",
+       "pos": "TE",
+       "pts": 4.9
+      },
+      "projected_starters": 81.21
      }
     },
     "16": {
@@ -15400,6 +16364,128 @@
        "pts": 6.1
       },
       "projected_starters": 96.04
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Derrick Henry",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 8.6,
+        "proj": 12.14
+       },
+       {
+        "name": "Ashton Jeanty",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 10.8,
+        "proj": 11.71
+       },
+       {
+        "name": "Josh Allen",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 3.54,
+        "proj": 18.06
+       },
+       {
+        "name": "Emeka Egbuka",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 13.4,
+        "proj": 6.98
+       },
+       {
+        "name": "Jameson Williams",
+        "pos": "WR",
+        "slot": "FLEX",
+        "pts": 8.0,
+        "proj": 8.44
+       },
+       {
+        "name": "T.J. Hockenson",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 13.3,
+        "proj": 6.35
+       },
+       {
+        "name": "Keenan Allen",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 1.3,
+        "proj": 3.29
+       },
+       {
+        "name": "Rams D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 13.0,
+        "proj": 9.54
+       },
+       {
+        "name": "Javonte Williams",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 30.3,
+        "proj": 14.78
+       }
+      ],
+      "bench": [
+       {
+        "name": "Jaylen Waddle",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 5.3,
+        "proj": 5.69
+       },
+       {
+        "name": "Dalton Kincaid",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 1.3,
+        "proj": 4.83
+       },
+       {
+        "name": "Dylan Sampson",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 3.1,
+        "proj": 8.05
+       },
+       {
+        "name": "DeMario Douglas",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 2.0,
+        "proj": 5.53
+       },
+       {
+        "name": "Jordan Watkins",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Bears D/ST",
+        "pos": "DEF",
+        "slot": "BEN",
+        "pts": -1.0,
+        "proj": 5.24
+       }
+      ],
+      "starter_points": 102.24,
+      "bench_points": 10.7,
+      "optimal_points": 106.24,
+      "points_left": 4.0,
+      "efficiency": 0.962,
+      "top_bench": {
+       "name": "Jaylen Waddle",
+       "pos": "WR",
+       "pts": 5.3
+      },
+      "projected_starters": 91.29
      }
     },
     "18": {
@@ -16744,6 +17830,128 @@
        "pts": 17.06
       },
       "projected_starters": 99.75
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Rashee Rice",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 1.9,
+        "proj": 6.28
+       },
+       {
+        "name": "D'Andre Swift",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 22.2,
+        "proj": 11.54
+       },
+       {
+        "name": "Jayden Daniels",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 7.1,
+        "proj": 21.94
+       },
+       {
+        "name": "Blake Corum",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 26.5,
+        "proj": 12.17
+       },
+       {
+        "name": "Vikings D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 21.0,
+        "proj": 8.49
+       },
+       {
+        "name": "Chris Rodriguez Jr.",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 21.8,
+        "proj": 14.91
+       },
+       {
+        "name": "KC Concepcion",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 6.3,
+        "proj": 8.25
+       },
+       {
+        "name": "Chig Okonkwo",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 2.8,
+        "proj": 5.6
+       },
+       {
+        "name": "Tony Pollard",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 9.2,
+        "proj": 11.38
+       }
+      ],
+      "bench": [
+       {
+        "name": "Jonathan Taylor",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 29.9,
+        "proj": 12.01
+       },
+       {
+        "name": "Jordyn Tyson",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 3.8,
+        "proj": 5.15
+       },
+       {
+        "name": "C.J. Stroud",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 24.54,
+        "proj": 21.38
+       },
+       {
+        "name": "Ryan Flournoy",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 5.12
+       },
+       {
+        "name": "Antonio Williams",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 3.2,
+        "proj": 7.47
+       },
+       {
+        "name": "Will Shipley",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 4.6,
+        "proj": 3.6
+       }
+      ],
+      "starter_points": 118.8,
+      "bench_points": 66.04,
+      "optimal_points": 158.84,
+      "points_left": 40.04,
+      "efficiency": 0.748,
+      "top_bench": {
+       "name": "Jonathan Taylor",
+       "pos": "RB",
+       "pts": 29.9
+      },
+      "projected_starters": 100.56
      }
     },
     "19": {
@@ -18081,6 +19289,128 @@
        "pts": 13.6
       },
       "projected_starters": 109.73
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "James Cook III",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 18.5,
+        "proj": 12.9
+       },
+       {
+        "name": "Joe Burrow",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 19.14,
+        "proj": 22.38
+       },
+       {
+        "name": "Luther Burden III",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 4.5,
+        "proj": 7.86
+       },
+       {
+        "name": "Jonah Coleman",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 7.2,
+        "proj": 12.44
+       },
+       {
+        "name": "DJ Moore",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 1.5,
+        "proj": 8.28
+       },
+       {
+        "name": "Texans D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 2.0,
+        "proj": 7.78
+       },
+       {
+        "name": "Justice Hill",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 12.5,
+        "proj": 6.19
+       },
+       {
+        "name": "Mike Gesicki",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 1.1,
+        "proj": 6.42
+       },
+       {
+        "name": "Tre Tucker",
+        "pos": "WR",
+        "slot": "FLEX",
+        "pts": 2.4,
+        "proj": 5.66
+       }
+      ],
+      "bench": [
+       {
+        "name": "Tee Higgins",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Brenton Strange",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 5.8,
+        "proj": 5.74
+       },
+       {
+        "name": "Josh Jacobs",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Brock Bowers",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Deshaun Watson",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 17.4,
+        "proj": 19.04
+       },
+       {
+        "name": "Josh Cameron",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 5.8,
+        "proj": 8.61
+       }
+      ],
+      "starter_points": 68.84,
+      "bench_points": 29.0,
+      "optimal_points": 77.84,
+      "points_left": 9.0,
+      "efficiency": 0.884,
+      "top_bench": {
+       "name": "Deshaun Watson",
+       "pos": "QB",
+       "pts": 17.4
+      },
+      "projected_starters": 89.91
      }
     },
     "20": {
@@ -19425,6 +20755,128 @@
        "pts": 11.8
       },
       "projected_starters": 100.91
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Christian McCaffrey",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 14.1,
+        "proj": 14.1
+       },
+       {
+        "name": "Breece Hall",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 2.3,
+        "proj": 10.68
+       },
+       {
+        "name": "Bucky Irving",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 27.7,
+        "proj": 18.06
+       },
+       {
+        "name": "Garrett Wilson",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 7.4,
+        "proj": 8.91
+       },
+       {
+        "name": "Carnell Tate",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 14.1,
+        "proj": 6.69
+       },
+       {
+        "name": "Patrick Mahomes",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 7.16,
+        "proj": 17.28
+       },
+       {
+        "name": "Travis Kelce",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 7.1,
+        "proj": 7.19
+       },
+       {
+        "name": "Deebo Samuel Sr.",
+        "pos": "WR",
+        "slot": "FLEX",
+        "pts": 10.9,
+        "proj": 6.88
+       },
+       {
+        "name": "Browns D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 10.0,
+        "proj": 7.46
+       }
+      ],
+      "bench": [
+       {
+        "name": "Trey McBride",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 12.7,
+        "proj": 7.79
+       },
+       {
+        "name": "DK Metcalf",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 9.6,
+        "proj": 6.6
+       },
+       {
+        "name": "Jordan Addison",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Denzel Boston",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Devin Singletary",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 2.9,
+        "proj": 2.77
+       },
+       {
+        "name": "Jets D/ST",
+        "pos": "DEF",
+        "slot": "BEN",
+        "pts": 15.0,
+        "proj": 7.15
+       }
+      ],
+      "starter_points": 100.76,
+      "bench_points": 40.2,
+      "optimal_points": 118.66,
+      "points_left": 17.9,
+      "efficiency": 0.849,
+      "top_bench": {
+       "name": "Jets D/ST",
+       "pos": "DEF",
+       "pts": 15.0
+      },
+      "projected_starters": 97.25
      }
     }
    },
@@ -20882,7 +22334,7 @@
    "league_key": "1117534113",
    "league_name": "Inspire League - Chicago vs MSP*",
    "settings": {
-    "current_week": 12,
+    "current_week": 13,
     "roster_slots": [
      "QB",
      "RB",
@@ -20909,21 +22361,21 @@
      "name": "Mike D",
      "manager": "Michael Dendinger",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1444.12,
-      "optimal_points": 1619.34,
-      "points_left": 175.22,
-      "efficiency": 0.892
+      "weeks": 12,
+      "starter_points": 1564.52,
+      "optimal_points": 1755.64,
+      "points_left": 191.12,
+      "efficiency": 0.891
      },
      "derived": {
-      "record": "7-4",
-      "games": 11,
-      "pf": 1444.12,
-      "pa": 1218.26,
-      "avg_pf": 131.28,
-      "all_play": "77-44",
-      "expected_wins": 7.0,
-      "luck": 0.0,
+      "record": "8-4",
+      "games": 12,
+      "pf": 1564.52,
+      "pa": 1303.36,
+      "avg_pf": 130.38,
+      "all_play": "82-50",
+      "expected_wins": 7.45,
+      "luck": 0.55,
       "close_wins": 0,
       "close_losses": 1,
       "high_score": 179.62,
@@ -20994,33 +22446,32 @@
         "pts": 78.26,
         "opp": "2",
         "opp_pts": 95.36
+       },
+       {
+        "week": 12,
+        "pts": 120.4,
+        "opp": "3",
+        "opp_pts": 85.1
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "3",
-       "opp_name": "Kevin's Top-Notch Team",
-       "opp_avg_pf": 105.79,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "7",
        "opp_name": "Bruno's Best Team",
-       "opp_avg_pf": 108.18,
+       "opp_avg_pf": 111.45,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "8",
        "opp_name": "Fantasy Baseball Team",
-       "opp_avg_pf": 98.61,
+       "opp_avg_pf": 102.51,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 104.19
+     "remaining_opp_avg_pf": 106.98
     },
     "2": {
      "team_id": "2",
@@ -21028,22 +22479,22 @@
      "name": "Dayton's Daring Team",
      "manager": "Dayton Paul",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1326.24,
-      "optimal_points": 1542.1,
-      "points_left": 215.86,
-      "efficiency": 0.86
+      "weeks": 12,
+      "starter_points": 1460.36,
+      "optimal_points": 1690.66,
+      "points_left": 230.3,
+      "efficiency": 0.864
      },
      "derived": {
-      "record": "8-3",
-      "games": 11,
-      "pf": 1326.24,
-      "pa": 1145.04,
-      "avg_pf": 120.57,
-      "all_play": "74-47",
-      "expected_wins": 6.73,
-      "luck": 1.27,
-      "close_wins": 0,
+      "record": "9-3",
+      "games": 12,
+      "pf": 1460.36,
+      "pa": 1278.18,
+      "avg_pf": 121.7,
+      "all_play": "81-51",
+      "expected_wins": 7.36,
+      "luck": 1.64,
+      "close_wins": 1,
       "close_losses": 1,
       "high_score": 165.54,
       "low_score": 90.08,
@@ -21113,33 +22564,32 @@
         "pts": 95.36,
         "opp": "1",
         "opp_pts": 78.26
+       },
+       {
+        "week": 12,
+        "pts": 134.12,
+        "opp": "10",
+        "opp_pts": 133.14
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "10",
-       "opp_name": "1st and 11",
-       "opp_avg_pf": 117.73,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "4",
        "opp_name": "Keith's Team",
-       "opp_avg_pf": 113.6,
+       "opp_avg_pf": 115.58,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "5",
        "opp_name": "Go Pack Go",
-       "opp_avg_pf": 113.15,
+       "opp_avg_pf": 110.81,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 114.83
+     "remaining_opp_avg_pf": 113.19
     },
     "3": {
      "team_id": "3",
@@ -21147,21 +22597,21 @@
      "name": "Kevin's Top-Notch Team",
      "manager": "Kevin Zugschwert",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1163.66,
-      "optimal_points": 1342.5,
-      "points_left": 178.84,
-      "efficiency": 0.867
+      "weeks": 12,
+      "starter_points": 1248.76,
+      "optimal_points": 1461.6,
+      "points_left": 212.84,
+      "efficiency": 0.854
      },
      "derived": {
-      "record": "4-7",
-      "games": 11,
-      "pf": 1163.66,
-      "pa": 1326.3,
-      "avg_pf": 105.79,
-      "all_play": "54-67",
-      "expected_wins": 4.91,
-      "luck": -0.91,
+      "record": "4-8",
+      "games": 12,
+      "pf": 1248.76,
+      "pa": 1446.7,
+      "avg_pf": 104.06,
+      "all_play": "55-77",
+      "expected_wins": 5.0,
+      "luck": -1.0,
       "close_wins": 1,
       "close_losses": 0,
       "high_score": 153.9,
@@ -21232,33 +22682,32 @@
         "pts": 104.74,
         "opp": "9",
         "opp_pts": 120.7
+       },
+       {
+        "week": 12,
+        "pts": 85.1,
+        "opp": "1",
+        "opp_pts": 120.4
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "1",
-       "opp_name": "Mike D",
-       "opp_avg_pf": 131.28,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "10",
        "opp_name": "1st and 11",
-       "opp_avg_pf": 117.73,
+       "opp_avg_pf": 119.02,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "4",
        "opp_name": "Keith's Team",
-       "opp_avg_pf": 113.6,
+       "opp_avg_pf": 115.58,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 120.87
+     "remaining_opp_avg_pf": 117.3
     },
     "4": {
      "team_id": "4",
@@ -21266,21 +22715,21 @@
      "name": "Keith's Team",
      "manager": "Keith Quiring",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1249.6,
-      "optimal_points": 1428.48,
-      "points_left": 178.88,
-      "efficiency": 0.875
+      "weeks": 12,
+      "starter_points": 1386.9,
+      "optimal_points": 1572.18,
+      "points_left": 185.28,
+      "efficiency": 0.882
      },
      "derived": {
-      "record": "5-6",
-      "games": 11,
-      "pf": 1249.6,
-      "pa": 1180.34,
-      "avg_pf": 113.6,
-      "all_play": "53-68",
-      "expected_wins": 4.82,
-      "luck": 0.18,
+      "record": "6-6",
+      "games": 12,
+      "pf": 1386.9,
+      "pa": 1295.16,
+      "avg_pf": 115.58,
+      "all_play": "61-71",
+      "expected_wins": 5.55,
+      "luck": 0.45,
       "close_wins": 0,
       "close_losses": 0,
       "high_score": 151.06,
@@ -21351,33 +22800,32 @@
         "pts": 142.4,
         "opp": "12",
         "opp_pts": 94.9
+       },
+       {
+        "week": 12,
+        "pts": 137.3,
+        "opp": "11",
+        "opp_pts": 114.82
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "11",
-       "opp_name": "34=GOAT (Bonnet\u2019s Team)",
-       "opp_avg_pf": 106.21,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "2",
        "opp_name": "Dayton's Daring Team",
-       "opp_avg_pf": 120.57,
+       "opp_avg_pf": 121.7,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "3",
        "opp_name": "Kevin's Top-Notch Team",
-       "opp_avg_pf": 105.79,
+       "opp_avg_pf": 104.06,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 110.86
+     "remaining_opp_avg_pf": 112.88
     },
     "5": {
      "team_id": "5",
@@ -21385,23 +22833,23 @@
      "name": "Go Pack Go",
      "manager": "Krenar Hazari",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1244.7,
-      "optimal_points": 1377.32,
-      "points_left": 132.62,
-      "efficiency": 0.904
+      "weeks": 12,
+      "starter_points": 1329.74,
+      "optimal_points": 1487.24,
+      "points_left": 157.5,
+      "efficiency": 0.894
      },
      "derived": {
-      "record": "7-4",
-      "games": 11,
-      "pf": 1244.7,
-      "pa": 1167.84,
-      "avg_pf": 113.15,
-      "all_play": "55-66",
+      "record": "7-5",
+      "games": 12,
+      "pf": 1329.74,
+      "pa": 1259.44,
+      "avg_pf": 110.81,
+      "all_play": "55-77",
       "expected_wins": 5.0,
       "luck": 2.0,
       "close_wins": 2,
-      "close_losses": 1,
+      "close_losses": 2,
       "high_score": 148.8,
       "low_score": 79.26,
       "scores": [
@@ -21470,33 +22918,32 @@
         "pts": 79.46,
         "opp": "6",
         "opp_pts": 86.86
+       },
+       {
+        "week": 12,
+        "pts": 85.04,
+        "opp": "12",
+        "opp_pts": 91.6
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "12",
-       "opp_name": "Nate's Nifty Team",
-       "opp_avg_pf": 106.29,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "11",
        "opp_name": "34=GOAT (Bonnet\u2019s Team)",
-       "opp_avg_pf": 106.21,
+       "opp_avg_pf": 106.92,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "2",
        "opp_name": "Dayton's Daring Team",
-       "opp_avg_pf": 120.57,
+       "opp_avg_pf": 121.7,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 111.02
+     "remaining_opp_avg_pf": 114.31
     },
     "6": {
      "team_id": "6",
@@ -21504,21 +22951,21 @@
      "name": "Team Hansen",
      "manager": "Nick Hansen",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1256.14,
-      "optimal_points": 1422.08,
-      "points_left": 165.94,
+      "weeks": 12,
+      "starter_points": 1370.4,
+      "optimal_points": 1551.34,
+      "points_left": 180.94,
       "efficiency": 0.883
      },
      "derived": {
-      "record": "6-5",
-      "games": 11,
-      "pf": 1256.14,
-      "pa": 1250.9,
-      "avg_pf": 114.19,
-      "all_play": "67-54",
-      "expected_wins": 6.09,
-      "luck": -0.09,
+      "record": "6-6",
+      "games": 12,
+      "pf": 1370.4,
+      "pa": 1396.32,
+      "avg_pf": 114.2,
+      "all_play": "70-62",
+      "expected_wins": 6.36,
+      "luck": -0.36,
       "close_wins": 1,
       "close_losses": 0,
       "high_score": 150.22,
@@ -21589,33 +23036,32 @@
         "pts": 86.86,
         "opp": "5",
         "opp_pts": 79.46
+       },
+       {
+        "week": 12,
+        "pts": 114.26,
+        "opp": "8",
+        "opp_pts": 145.42
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "8",
-       "opp_name": "Fantasy Baseball Team",
-       "opp_avg_pf": 98.61,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "12",
        "opp_name": "Nate's Nifty Team",
-       "opp_avg_pf": 106.29,
+       "opp_avg_pf": 105.06,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "9",
        "opp_name": "Jordan's Scary Team",
-       "opp_avg_pf": 131.6,
+       "opp_avg_pf": 132.18,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 112.17
+     "remaining_opp_avg_pf": 118.62
     },
     "7": {
      "team_id": "7",
@@ -21623,24 +23069,24 @@
      "name": "Bruno's Best Team",
      "manager": "Bruno Prentice",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1190.0,
-      "optimal_points": 1470.7,
-      "points_left": 280.7,
-      "efficiency": 0.809
+      "weeks": 12,
+      "starter_points": 1337.44,
+      "optimal_points": 1635.04,
+      "points_left": 297.6,
+      "efficiency": 0.818
      },
      "derived": {
-      "record": "4-7",
-      "games": 11,
-      "pf": 1190.0,
-      "pa": 1326.82,
-      "avg_pf": 108.18,
-      "all_play": "56-65",
-      "expected_wins": 5.09,
+      "record": "5-7",
+      "games": 12,
+      "pf": 1337.44,
+      "pa": 1465.46,
+      "avg_pf": 111.45,
+      "all_play": "67-65",
+      "expected_wins": 6.09,
       "luck": -1.09,
-      "close_wins": 0,
+      "close_wins": 1,
       "close_losses": 1,
-      "high_score": 137.42,
+      "high_score": 147.44,
       "low_score": 67.14,
       "scores": [
        {
@@ -21708,33 +23154,32 @@
         "pts": 103.66,
         "opp": "8",
         "opp_pts": 119.12
+       },
+       {
+        "week": 12,
+        "pts": 147.44,
+        "opp": "9",
+        "opp_pts": 138.64
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "9",
-       "opp_name": "Jordan's Scary Team",
-       "opp_avg_pf": 131.6,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "1",
        "opp_name": "Mike D",
-       "opp_avg_pf": 131.28,
+       "opp_avg_pf": 130.38,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "10",
        "opp_name": "1st and 11",
-       "opp_avg_pf": 117.73,
+       "opp_avg_pf": 119.02,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 126.87
+     "remaining_opp_avg_pf": 124.7
     },
     "8": {
      "team_id": "8",
@@ -21742,24 +23187,24 @@
      "name": "Fantasy Baseball Team",
      "manager": "Eric Mathis",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1084.72,
-      "optimal_points": 1322.2,
-      "points_left": 237.48,
-      "efficiency": 0.82
+      "weeks": 12,
+      "starter_points": 1230.14,
+      "optimal_points": 1494.22,
+      "points_left": 264.08,
+      "efficiency": 0.823
      },
      "derived": {
-      "record": "5-6",
-      "games": 11,
-      "pf": 1084.72,
-      "pa": 1245.12,
-      "avg_pf": 98.61,
-      "all_play": "43-78",
-      "expected_wins": 3.91,
-      "luck": 1.09,
+      "record": "6-6",
+      "games": 12,
+      "pf": 1230.14,
+      "pa": 1359.38,
+      "avg_pf": 102.51,
+      "all_play": "53-79",
+      "expected_wins": 4.82,
+      "luck": 1.18,
       "close_wins": 1,
       "close_losses": 1,
-      "high_score": 132.76,
+      "high_score": 145.42,
       "low_score": 65.4,
       "scores": [
        {
@@ -21827,33 +23272,32 @@
         "pts": 119.12,
         "opp": "7",
         "opp_pts": 103.66
+       },
+       {
+        "week": 12,
+        "pts": 145.42,
+        "opp": "6",
+        "opp_pts": 114.26
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "6",
-       "opp_name": "Team Hansen",
-       "opp_avg_pf": 114.19,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "9",
        "opp_name": "Jordan's Scary Team",
-       "opp_avg_pf": 131.6,
+       "opp_avg_pf": 132.18,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "1",
        "opp_name": "Mike D",
-       "opp_avg_pf": 131.28,
+       "opp_avg_pf": 130.38,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 125.69
+     "remaining_opp_avg_pf": 131.28
     },
     "9": {
      "team_id": "9",
@@ -21861,23 +23305,23 @@
      "name": "Jordan's Scary Team",
      "manager": "Jordan Miller",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1447.58,
-      "optimal_points": 1619.62,
-      "points_left": 172.04,
-      "efficiency": 0.894
+      "weeks": 12,
+      "starter_points": 1586.22,
+      "optimal_points": 1769.36,
+      "points_left": 183.14,
+      "efficiency": 0.896
      },
      "derived": {
-      "record": "9-2",
-      "games": 11,
-      "pf": 1447.58,
-      "pa": 1142.84,
-      "avg_pf": 131.6,
-      "all_play": "84-37",
-      "expected_wins": 7.64,
-      "luck": 1.36,
+      "record": "9-3",
+      "games": 12,
+      "pf": 1586.22,
+      "pa": 1290.28,
+      "avg_pf": 132.18,
+      "all_play": "93-39",
+      "expected_wins": 8.45,
+      "luck": 0.55,
       "close_wins": 0,
-      "close_losses": 1,
+      "close_losses": 2,
       "high_score": 171.44,
       "low_score": 97.32,
       "scores": [
@@ -21946,33 +23390,32 @@
         "pts": 120.7,
         "opp": "3",
         "opp_pts": 104.74
+       },
+       {
+        "week": 12,
+        "pts": 138.64,
+        "opp": "7",
+        "opp_pts": 147.44
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "7",
-       "opp_name": "Bruno's Best Team",
-       "opp_avg_pf": 108.18,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "8",
        "opp_name": "Fantasy Baseball Team",
-       "opp_avg_pf": 98.61,
+       "opp_avg_pf": 102.51,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "6",
        "opp_name": "Team Hansen",
-       "opp_avg_pf": 114.19,
+       "opp_avg_pf": 114.2,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 106.99
+     "remaining_opp_avg_pf": 108.36
     },
     "10": {
      "team_id": "10",
@@ -21980,23 +23423,23 @@
      "name": "1st and 11",
      "manager": "sean mullins",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1295.04,
-      "optimal_points": 1489.56,
-      "points_left": 194.52,
-      "efficiency": 0.869
+      "weeks": 12,
+      "starter_points": 1428.18,
+      "optimal_points": 1642.3,
+      "points_left": 214.12,
+      "efficiency": 0.87
      },
      "derived": {
-      "record": "5-6",
-      "games": 11,
-      "pf": 1295.04,
-      "pa": 1284.22,
-      "avg_pf": 117.73,
-      "all_play": "63-58",
-      "expected_wins": 5.73,
-      "luck": -0.73,
+      "record": "5-7",
+      "games": 12,
+      "pf": 1428.18,
+      "pa": 1418.34,
+      "avg_pf": 119.02,
+      "all_play": "69-63",
+      "expected_wins": 6.27,
+      "luck": -1.27,
       "close_wins": 1,
-      "close_losses": 0,
+      "close_losses": 1,
       "high_score": 138.0,
       "low_score": 90.36,
       "scores": [
@@ -22065,33 +23508,32 @@
         "pts": 138.0,
         "opp": "11",
         "opp_pts": 95.84
+       },
+       {
+        "week": 12,
+        "pts": 133.14,
+        "opp": "2",
+        "opp_pts": 134.12
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "2",
-       "opp_name": "Dayton's Daring Team",
-       "opp_avg_pf": 120.57,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "3",
        "opp_name": "Kevin's Top-Notch Team",
-       "opp_avg_pf": 105.79,
+       "opp_avg_pf": 104.06,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "7",
        "opp_name": "Bruno's Best Team",
-       "opp_avg_pf": 108.18,
+       "opp_avg_pf": 111.45,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 111.51
+     "remaining_opp_avg_pf": 107.75
     },
     "11": {
      "team_id": "11",
@@ -22099,21 +23541,21 @@
      "name": "34=GOAT (Bonnet\u2019s Team)",
      "manager": "Jason Bonnet",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1168.28,
-      "optimal_points": 1346.4,
-      "points_left": 178.12,
-      "efficiency": 0.868
+      "weeks": 12,
+      "starter_points": 1283.1,
+      "optimal_points": 1508.42,
+      "points_left": 225.32,
+      "efficiency": 0.851
      },
      "derived": {
-      "record": "2-9",
-      "games": 11,
-      "pf": 1168.28,
-      "pa": 1428.96,
-      "avg_pf": 106.21,
-      "all_play": "55-66",
-      "expected_wins": 5.0,
-      "luck": -3.0,
+      "record": "2-10",
+      "games": 12,
+      "pf": 1283.1,
+      "pa": 1566.26,
+      "avg_pf": 106.92,
+      "all_play": "59-73",
+      "expected_wins": 5.36,
+      "luck": -3.36,
       "close_wins": 1,
       "close_losses": 1,
       "high_score": 134.88,
@@ -22184,33 +23626,32 @@
         "pts": 95.84,
         "opp": "10",
         "opp_pts": 138.0
+       },
+       {
+        "week": 12,
+        "pts": 114.82,
+        "opp": "4",
+        "opp_pts": 137.3
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "4",
-       "opp_name": "Keith's Team",
-       "opp_avg_pf": 113.6,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "5",
        "opp_name": "Go Pack Go",
-       "opp_avg_pf": 113.15,
+       "opp_avg_pf": 110.81,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "12",
        "opp_name": "Nate's Nifty Team",
-       "opp_avg_pf": 106.29,
+       "opp_avg_pf": 105.06,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 111.01
+     "remaining_opp_avg_pf": 107.94
     },
     "12": {
      "team_id": "12",
@@ -22218,22 +23659,22 @@
      "name": "Nate's Nifty Team",
      "manager": "Nate Stephenson",
      "lineup_season": {
-      "weeks": 11,
-      "starter_points": 1169.18,
-      "optimal_points": 1318.54,
-      "points_left": 149.36,
-      "efficiency": 0.887
+      "weeks": 12,
+      "starter_points": 1260.78,
+      "optimal_points": 1431.74,
+      "points_left": 170.96,
+      "efficiency": 0.881
      },
      "derived": {
-      "record": "4-7",
-      "games": 11,
-      "pf": 1169.18,
-      "pa": 1322.62,
-      "avg_pf": 106.29,
-      "all_play": "45-76",
-      "expected_wins": 4.09,
-      "luck": -0.09,
-      "close_wins": 0,
+      "record": "5-7",
+      "games": 12,
+      "pf": 1260.78,
+      "pa": 1407.66,
+      "avg_pf": 105.06,
+      "all_play": "47-85",
+      "expected_wins": 4.27,
+      "luck": 0.73,
+      "close_wins": 1,
       "close_losses": 0,
       "high_score": 134.26,
       "low_score": 68.22,
@@ -22303,33 +23744,32 @@
         "pts": 94.9,
         "opp": "4",
         "opp_pts": 142.4
+       },
+       {
+        "week": 12,
+        "pts": 91.6,
+        "opp": "5",
+        "opp_pts": 85.04
        }
       ]
      },
      "remaining_schedule": [
       {
-       "week": 12,
-       "opp_team_id": "5",
-       "opp_name": "Go Pack Go",
-       "opp_avg_pf": 113.15,
-       "is_playoffs": false
-      },
-      {
        "week": 13,
        "opp_team_id": "6",
        "opp_name": "Team Hansen",
-       "opp_avg_pf": 114.19,
+       "opp_avg_pf": 114.2,
        "is_playoffs": false
       },
       {
        "week": 14,
        "opp_team_id": "11",
        "opp_name": "34=GOAT (Bonnet\u2019s Team)",
-       "opp_avg_pf": 106.21,
+       "opp_avg_pf": 106.92,
        "is_playoffs": false
       }
      ],
-     "remaining_opp_avg_pf": 111.18
+     "remaining_opp_avg_pf": 110.56
     }
    },
    "weeks": {
@@ -23810,133 +25250,133 @@
     "12": [
      {
       "week": 12,
-      "status": "preevent",
+      "status": "postevent",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
-      "winner_team_id": null,
-      "teams": [
-       {
-        "team_id": "1",
-        "name": "Mike D",
-        "points": null,
-        "projected": null
-       },
-       {
-        "team_id": "3",
-        "name": "Kevin's Top-Notch Team",
-        "points": null,
-        "projected": null
-       }
-      ]
-     },
-     {
-      "week": 12,
-      "status": "preevent",
-      "is_playoffs": false,
-      "is_consolation": false,
-      "is_tied": false,
-      "winner_team_id": null,
-      "teams": [
-       {
-        "team_id": "2",
-        "name": "Dayton's Daring Team",
-        "points": null,
-        "projected": null
-       },
-       {
-        "team_id": "10",
-        "name": "1st and 11",
-        "points": null,
-        "projected": null
-       }
-      ]
-     },
-     {
-      "week": 12,
-      "status": "preevent",
-      "is_playoffs": false,
-      "is_consolation": false,
-      "is_tied": false,
-      "winner_team_id": null,
-      "teams": [
-       {
-        "team_id": "4",
-        "name": "Keith's Team",
-        "points": null,
-        "projected": null
-       },
-       {
-        "team_id": "11",
-        "name": "34=GOAT (Bonnet\u2019s Team)",
-        "points": null,
-        "projected": null
-       }
-      ]
-     },
-     {
-      "week": 12,
-      "status": "preevent",
-      "is_playoffs": false,
-      "is_consolation": false,
-      "is_tied": false,
-      "winner_team_id": null,
-      "teams": [
-       {
-        "team_id": "5",
-        "name": "Go Pack Go",
-        "points": null,
-        "projected": null
-       },
-       {
-        "team_id": "12",
-        "name": "Nate's Nifty Team",
-        "points": null,
-        "projected": null
-       }
-      ]
-     },
-     {
-      "week": 12,
-      "status": "preevent",
-      "is_playoffs": false,
-      "is_consolation": false,
-      "is_tied": false,
-      "winner_team_id": null,
+      "winner_team_id": "8",
       "teams": [
        {
         "team_id": "6",
         "name": "Team Hansen",
-        "points": null,
-        "projected": null
+        "points": 114.26,
+        "projected": 104.63
        },
        {
         "team_id": "8",
         "name": "Fantasy Baseball Team",
-        "points": null,
-        "projected": null
+        "points": 145.42,
+        "projected": 117.16
        }
       ]
      },
      {
       "week": 12,
-      "status": "preevent",
+      "status": "postevent",
       "is_playoffs": false,
       "is_consolation": false,
       "is_tied": false,
-      "winner_team_id": null,
+      "winner_team_id": "12",
       "teams": [
        {
-        "team_id": "7",
-        "name": "Bruno's Best Team",
-        "points": null,
-        "projected": null
+        "team_id": "12",
+        "name": "Nate's Nifty Team",
+        "points": 91.6,
+        "projected": 87.78
        },
+       {
+        "team_id": "5",
+        "name": "Go Pack Go",
+        "points": 85.04,
+        "projected": 97.39
+       }
+      ]
+     },
+     {
+      "week": 12,
+      "status": "postevent",
+      "is_playoffs": false,
+      "is_consolation": false,
+      "is_tied": false,
+      "winner_team_id": "7",
+      "teams": [
        {
         "team_id": "9",
         "name": "Jordan's Scary Team",
-        "points": null,
-        "projected": null
+        "points": 138.64,
+        "projected": 131.33
+       },
+       {
+        "team_id": "7",
+        "name": "Bruno's Best Team",
+        "points": 147.44,
+        "projected": 102.29
+       }
+      ]
+     },
+     {
+      "week": 12,
+      "status": "postevent",
+      "is_playoffs": false,
+      "is_consolation": false,
+      "is_tied": false,
+      "winner_team_id": "4",
+      "teams": [
+       {
+        "team_id": "11",
+        "name": "34=GOAT (Bonnet\u2019s Team)",
+        "points": 114.82,
+        "projected": 121.16
+       },
+       {
+        "team_id": "4",
+        "name": "Keith's Team",
+        "points": 137.3,
+        "projected": 125.72
+       }
+      ]
+     },
+     {
+      "week": 12,
+      "status": "postevent",
+      "is_playoffs": false,
+      "is_consolation": false,
+      "is_tied": false,
+      "winner_team_id": "1",
+      "teams": [
+       {
+        "team_id": "1",
+        "name": "Mike D",
+        "points": 120.4,
+        "projected": 113.37
+       },
+       {
+        "team_id": "3",
+        "name": "Kevin's Top-Notch Team",
+        "points": 85.1,
+        "projected": 118.7
+       }
+      ]
+     },
+     {
+      "week": 12,
+      "status": "postevent",
+      "is_playoffs": false,
+      "is_consolation": false,
+      "is_tied": false,
+      "winner_team_id": "2",
+      "teams": [
+       {
+        "team_id": "2",
+        "name": "Dayton's Daring Team",
+        "points": 134.12,
+        "projected": 109.89
+       },
+       {
+        "team_id": "10",
+        "name": "1st and 11",
+        "points": 133.14,
+        "projected": 126.38
        }
       ]
      }
@@ -25630,6 +27070,135 @@
        "pts": 17.6
       },
       "projected_starters": 98.52
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Christian McCaffrey",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 19.1,
+        "proj": 18.1
+       },
+       {
+        "name": "Trey McBride",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 18.7,
+        "proj": 14.38
+       },
+       {
+        "name": "Tee Higgins",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Jayden Daniels",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 7.1,
+        "proj": 21.94
+       },
+       {
+        "name": "Rhamondre Stevenson",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 42.0,
+        "proj": 13.1
+       },
+       {
+        "name": "Jaylen Warren",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 5.6,
+        "proj": 14.48
+       },
+       {
+        "name": "Matthew Golden",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 4.9,
+        "proj": 16.02
+       },
+       {
+        "name": "Harrison Butker",
+        "pos": "K",
+        "slot": "K",
+        "pts": 3.0,
+        "proj": 7.34
+       },
+       {
+        "name": "Commanders D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 20.0,
+        "proj": 8.01
+       }
+      ],
+      "bench": [
+       {
+        "name": "Wan'Dale Robinson",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Matthew Stafford",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 3.6,
+        "proj": 14.73
+       },
+       {
+        "name": "Tyjae Spears",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Dalton Kincaid",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 3.3,
+        "proj": 8.19
+       },
+       {
+        "name": "Justice Hill",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 14.5,
+        "proj": 9.39
+       },
+       {
+        "name": "49ers D/ST",
+        "pos": "DEF",
+        "slot": "BEN",
+        "pts": 16.0,
+        "proj": 7.39
+       },
+       {
+        "name": "Jake Bates",
+        "pos": "K",
+        "slot": "BEN",
+        "pts": 10.0,
+        "proj": 8.72
+       }
+      ],
+      "starter_points": 120.4,
+      "bench_points": 47.4,
+      "optimal_points": 136.3,
+      "points_left": 15.9,
+      "efficiency": 0.883,
+      "top_bench": {
+       "name": "49ers D/ST",
+       "pos": "DEF",
+       "pts": 16.0
+      },
+      "projected_starters": 113.37
      }
     },
     "2": {
@@ -27044,6 +28613,135 @@
        "pts": 20.36
       },
       "projected_starters": 106.61
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Jaxon Smith-Njigba",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 26.8,
+        "proj": 21.1
+       },
+       {
+        "name": "Malik Nabers",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 11.7,
+        "proj": 16.44
+       },
+       {
+        "name": "D'Andre Swift",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 29.2,
+        "proj": 14.15
+       },
+       {
+        "name": "David Montgomery",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 6.9,
+        "proj": 11.26
+       },
+       {
+        "name": "Rico Dowdle",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 6.4,
+        "proj": 8.52
+       },
+       {
+        "name": "Jared Goff",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 15.82,
+        "proj": 17.02
+       },
+       {
+        "name": "Matt Gay",
+        "pos": "K",
+        "slot": "K",
+        "pts": 13.0,
+        "proj": 7.14
+       },
+       {
+        "name": "Michael Mayer",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 18.3,
+        "proj": 7.53
+       },
+       {
+        "name": "Giants D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 6.0,
+        "proj": 6.73
+       }
+      ],
+      "bench": [
+       {
+        "name": "Brock Bowers",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Christian Watson",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 16.5,
+        "proj": 13.56
+       },
+       {
+        "name": "Parker Washington",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Josh Downs",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 2.3,
+        "proj": 8.14
+       },
+       {
+        "name": "Kaelon Black",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.6,
+        "proj": 6.29
+       },
+       {
+        "name": "Bryce Young",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 20.16,
+        "proj": 14.17
+       },
+       {
+        "name": "Kimani Vidal",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 6.9,
+        "proj": 9.99
+       }
+      ],
+      "starter_points": 134.12,
+      "bench_points": 46.46,
+      "optimal_points": 148.56,
+      "points_left": 14.44,
+      "efficiency": 0.903,
+      "top_bench": {
+       "name": "Bryce Young",
+       "pos": "QB",
+       "pts": 20.16
+      },
+      "projected_starters": 109.89
      }
     },
     "3": {
@@ -28465,6 +30163,135 @@
        "pts": 22.9
       },
       "projected_starters": 120.76
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Justin Jefferson",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 15.4,
+        "proj": 20.1
+       },
+       {
+        "name": "Saquon Barkley",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 0.7,
+        "proj": 14.19
+       },
+       {
+        "name": "DJ Moore",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 3.5,
+        "proj": 12.35
+       },
+       {
+        "name": "Mike Evans",
+        "pos": "WR",
+        "slot": "FLEX",
+        "pts": 5.9,
+        "proj": 13.26
+       },
+       {
+        "name": "Caleb Williams",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 25.3,
+        "proj": 15.9
+       },
+       {
+        "name": "Isaiah Likely",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 4.0,
+        "proj": 12.2
+       },
+       {
+        "name": "Will Reichard",
+        "pos": "K",
+        "slot": "K",
+        "pts": 4.0,
+        "proj": 10.98
+       },
+       {
+        "name": "Ollie Gordon II",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 18.3,
+        "proj": 13.95
+       },
+       {
+        "name": "Broncos D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 8.0,
+        "proj": 5.77
+       }
+      ],
+      "bench": [
+       {
+        "name": "Colston Loveland",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": -0.5,
+        "proj": 10.48
+       },
+       {
+        "name": "Blake Corum",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 28.5,
+        "proj": 14.14
+       },
+       {
+        "name": "Braelon Allen",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 8.4,
+        "proj": 8.25
+       },
+       {
+        "name": "Malik Washington",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 3.3,
+        "proj": 8.54
+       },
+       {
+        "name": "Antonio Williams",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 7.2,
+        "proj": 11.53
+       },
+       {
+        "name": "Bengals D/ST",
+        "pos": "DEF",
+        "slot": "BEN",
+        "pts": 7.0,
+        "proj": 6.5
+       },
+       {
+        "name": "Kirk Cousins",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 9.24,
+        "proj": 17.4
+       }
+      ],
+      "starter_points": 85.1,
+      "bench_points": 63.14,
+      "optimal_points": 119.1,
+      "points_left": 34.0,
+      "efficiency": 0.715,
+      "top_bench": {
+       "name": "Blake Corum",
+       "pos": "RB",
+       "pts": 28.5
+      },
+      "projected_starters": 118.7
      }
     },
     "4": {
@@ -29879,6 +31706,135 @@
        "pts": 19.44
       },
       "projected_starters": 115.61
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Jahmyr Gibbs",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 48.2,
+        "proj": 26.18
+       },
+       {
+        "name": "Ashton Jeanty",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 13.8,
+        "proj": 15.66
+       },
+       {
+        "name": "George Pickens",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 11.7,
+        "proj": 14.98
+       },
+       {
+        "name": "Ladd McConkey",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 5.8,
+        "proj": 11.76
+       },
+       {
+        "name": "Kyle Pitts Sr.",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 4.9,
+        "proj": 8.38
+       },
+       {
+        "name": "Jordan Mason",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 13.5,
+        "proj": 11.46
+       },
+       {
+        "name": "Rams D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 12.0,
+        "proj": 7.76
+       },
+       {
+        "name": "Dominic Zvada",
+        "pos": "K",
+        "slot": "K",
+        "pts": 10.0,
+        "proj": 10.5
+       },
+       {
+        "name": "Deshaun Watson",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 17.4,
+        "proj": 19.04
+       }
+      ],
+      "bench": [
+       {
+        "name": "Michael Pittman Jr.",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 1.7,
+        "proj": 4.53
+       },
+       {
+        "name": "Xavier Worthy",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 6.48
+       },
+       {
+        "name": "Tank Dell",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 10.4,
+        "proj": 10.22
+       },
+       {
+        "name": "Pat Freiermuth",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 1.1,
+        "proj": 7.37
+       },
+       {
+        "name": "Bo Nix",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 1.46,
+        "proj": 12.7
+       },
+       {
+        "name": "Mack Hollins",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 12.2,
+        "proj": 8.29
+       },
+       {
+        "name": "Chargers D/ST",
+        "pos": "DEF",
+        "slot": "BEN",
+        "pts": 1.0,
+        "proj": 6.94
+       }
+      ],
+      "starter_points": 137.3,
+      "bench_points": 27.86,
+      "optimal_points": 143.7,
+      "points_left": 6.4,
+      "efficiency": 0.955,
+      "top_bench": {
+       "name": "Mack Hollins",
+       "pos": "WR",
+       "pts": 12.2
+      },
+      "projected_starters": 125.72
      }
     },
     "5": {
@@ -31300,6 +33256,135 @@
        "pts": 8.0
       },
       "projected_starters": 103.97
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Josh Allen",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 3.54,
+        "proj": 18.06
+       },
+       {
+        "name": "Bucky Irving",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 29.7,
+        "proj": 20.97
+       },
+       {
+        "name": "Jaylen Waddle",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 10.3,
+        "proj": 9.77
+       },
+       {
+        "name": "Aaron Jones Sr.",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 14.0,
+        "proj": 10.29
+       },
+       {
+        "name": "Ryan Flournoy",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 0.0,
+        "proj": 8.0
+       },
+       {
+        "name": "Packers D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 2.0,
+        "proj": 4.16
+       },
+       {
+        "name": "Cairo Santos",
+        "pos": "K",
+        "slot": "K",
+        "pts": 8.0,
+        "proj": 8.81
+       },
+       {
+        "name": "Dalton Schultz",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 11.6,
+        "proj": 8.31
+       },
+       {
+        "name": "Austin Ekeler",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 5.9,
+        "proj": 9.02
+       }
+      ],
+      "bench": [
+       {
+        "name": "Kenneth Walker III",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Jordan Love",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 8.62,
+        "proj": 12.25
+       },
+       {
+        "name": "Chiefs D/ST",
+        "pos": "DEF",
+        "slot": "BEN",
+        "pts": 11.0,
+        "proj": 5.1
+       },
+       {
+        "name": "Charlie Smyth",
+        "pos": "K",
+        "slot": "BEN",
+        "pts": 3.0,
+        "proj": 6.94
+       },
+       {
+        "name": "Darren Waller",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 2.4,
+        "proj": 7.22
+       },
+       {
+        "name": "Courtland Sutton",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 1.4,
+        "proj": 7.15
+       },
+       {
+        "name": "Elic Ayomanor",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 10.8,
+        "proj": 6.8
+       }
+      ],
+      "starter_points": 85.04,
+      "bench_points": 37.22,
+      "optimal_points": 109.92,
+      "points_left": 24.88,
+      "efficiency": 0.774,
+      "top_bench": {
+       "name": "Chiefs D/ST",
+       "pos": "DEF",
+       "pts": 11.0
+      },
+      "projected_starters": 97.39
      }
     },
     "6": {
@@ -32714,6 +34799,135 @@
        "pts": 14.6
       },
       "projected_starters": 104.79
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Jonathan Taylor",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 32.9,
+        "proj": 14.03
+       },
+       {
+        "name": "Nico Collins",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 16.2,
+        "proj": 15.24
+       },
+       {
+        "name": "Rashee Rice",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 3.9,
+        "proj": 10.88
+       },
+       {
+        "name": "Emeka Egbuka",
+        "pos": "WR",
+        "slot": "FLEX",
+        "pts": 20.4,
+        "proj": 10.35
+       },
+       {
+        "name": "Harold Fannin Jr.",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 10.9,
+        "proj": 11.46
+       },
+       {
+        "name": "Patrick Mahomes",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 7.16,
+        "proj": 17.28
+       },
+       {
+        "name": "Woody Marks",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 8.8,
+        "proj": 8.41
+       },
+       {
+        "name": "Tyler Bass",
+        "pos": "K",
+        "slot": "K",
+        "pts": 11.0,
+        "proj": 10.1
+       },
+       {
+        "name": "Cowboys D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 3.0,
+        "proj": 6.88
+       }
+      ],
+      "bench": [
+       {
+        "name": "Bhayshul Tuten",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Kyle Monangai",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 15.9,
+        "proj": 7.85
+       },
+       {
+        "name": "Alvin Kamara",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 2.3,
+        "proj": 6.54
+       },
+       {
+        "name": "Devaughn Vele",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 11.7,
+        "proj": 7.92
+       },
+       {
+        "name": "Chris Godwin Jr.",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 8.9,
+        "proj": 6.0
+       },
+       {
+        "name": "Caleb Douglas",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 7.9,
+        "proj": 10.58
+       },
+       {
+        "name": "Cade Otton",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 11.0,
+        "proj": 7.34
+       }
+      ],
+      "starter_points": 114.26,
+      "bench_points": 57.7,
+      "optimal_points": 129.26,
+      "points_left": 15.0,
+      "efficiency": 0.884,
+      "top_bench": {
+       "name": "Kyle Monangai",
+       "pos": "RB",
+       "pts": 15.9
+      },
+      "projected_starters": 104.63
      }
     },
     "7": {
@@ -34135,6 +36349,135 @@
        "pts": 15.3
       },
       "projected_starters": 85.16
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Bijan Robinson",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 26.3,
+        "proj": 17.78
+       },
+       {
+        "name": "Chris Olave",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 19.9,
+        "proj": 13.82
+       },
+       {
+        "name": "Jameson Williams",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 14.0,
+        "proj": 12.34
+       },
+       {
+        "name": "Travis Kelce",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 11.1,
+        "proj": 11.31
+       },
+       {
+        "name": "Brandon Aubrey",
+        "pos": "K",
+        "slot": "K",
+        "pts": 9.0,
+        "proj": 10.64
+       },
+       {
+        "name": "Steelers D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 26.0,
+        "proj": 6.7
+       },
+       {
+        "name": "Tyler Allgeier",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 16.6,
+        "proj": 8.32
+       },
+       {
+        "name": "Denzel Boston",
+        "pos": "WR",
+        "slot": "FLEX",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "C.J. Stroud",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 24.54,
+        "proj": 21.38
+       }
+      ],
+      "bench": [
+       {
+        "name": "Jeremiyah Love",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Drake Maye",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Stefon Diggs",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 13.6,
+        "proj": 12.61
+       },
+       {
+        "name": "J.K. Dobbins",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Khalil Shakir",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 6.3,
+        "proj": 8.92
+       },
+       {
+        "name": "Deebo Samuel Sr.",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 16.9,
+        "proj": 9.91
+       },
+       {
+        "name": "Juwan Johnson",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       }
+      ],
+      "starter_points": 147.44,
+      "bench_points": 36.8,
+      "optimal_points": 164.34,
+      "points_left": 16.9,
+      "efficiency": 0.897,
+      "top_bench": {
+       "name": "Deebo Samuel Sr.",
+       "pos": "WR",
+       "pts": 16.9
+      },
+      "projected_starters": 102.29
      }
     },
     "8": {
@@ -35556,6 +37899,135 @@
        "pts": 14.22
       },
       "projected_starters": 126.67
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Amon-Ra St. Brown",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 21.6,
+        "proj": 17.89
+       },
+       {
+        "name": "Javonte Williams",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 33.3,
+        "proj": 17.03
+       },
+       {
+        "name": "Cam Skattebo",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 7.3,
+        "proj": 17.4
+       },
+       {
+        "name": "Tony Pollard",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 14.2,
+        "proj": 14.23
+       },
+       {
+        "name": "Rome Odunze",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 26.7,
+        "proj": 10.89
+       },
+       {
+        "name": "Texans D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 1.0,
+        "proj": 6.95
+       },
+       {
+        "name": "Dallas Goedert",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 1.9,
+        "proj": 8.24
+       },
+       {
+        "name": "Cam Little",
+        "pos": "K",
+        "slot": "K",
+        "pts": 15.0,
+        "proj": 12.55
+       },
+       {
+        "name": "Cam Ward",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 24.42,
+        "proj": 11.98
+       }
+      ],
+      "bench": [
+       {
+        "name": "A.J. Brown",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Seahawks D/ST",
+        "pos": "DEF",
+        "slot": "BEN",
+        "pts": 3.0,
+        "proj": 6.45
+       },
+       {
+        "name": "Chris Brooks",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 6.6,
+        "proj": 4.6
+       },
+       {
+        "name": "J.J. McCarthy",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 12.62,
+        "proj": 16.51
+       },
+       {
+        "name": "Adonai Mitchell",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 15.5,
+        "proj": 10.92
+       },
+       {
+        "name": "Jordan Addison",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "AJ Barner",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 5.6,
+        "proj": 7.49
+       }
+      ],
+      "starter_points": 145.42,
+      "bench_points": 43.32,
+      "optimal_points": 172.02,
+      "points_left": 26.6,
+      "efficiency": 0.845,
+      "top_bench": {
+       "name": "Adonai Mitchell",
+       "pos": "WR",
+       "pts": 15.5
+      },
+      "projected_starters": 117.16
      }
     },
     "9": {
@@ -36977,6 +39449,135 @@
        "pts": 15.0
       },
       "projected_starters": 132.12
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Ja'Marr Chase",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 2.5,
+        "proj": 23.54
+       },
+       {
+        "name": "Derrick Henry",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 9.6,
+        "proj": 14.61
+       },
+       {
+        "name": "Kyren Williams",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 16.5,
+        "proj": 17.09
+       },
+       {
+        "name": "Tetairoa McMillan",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 13.7,
+        "proj": 13.38
+       },
+       {
+        "name": "Dak Prescott",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 25.54,
+        "proj": 19.57
+       },
+       {
+        "name": "Chuba Hubbard",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 44.0,
+        "proj": 17.55
+       },
+       {
+        "name": "Spencer Shrader",
+        "pos": "K",
+        "slot": "K",
+        "pts": 14.0,
+        "proj": 9.56
+       },
+       {
+        "name": "Brenton Strange",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 10.8,
+        "proj": 9.33
+       },
+       {
+        "name": "Jaguars D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 2.0,
+        "proj": 6.7
+       }
+      ],
+      "bench": [
+       {
+        "name": "Tyler Warren",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 12.3,
+        "proj": 7.49
+       },
+       {
+        "name": "Zach Charbonnet",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 10.0,
+        "proj": 11.56
+       },
+       {
+        "name": "Keenan Allen",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 3.3,
+        "proj": 5.91
+       },
+       {
+        "name": "Bears D/ST",
+        "pos": "DEF",
+        "slot": "BEN",
+        "pts": -4.0,
+        "proj": 3.71
+       },
+       {
+        "name": "Tyler Shough",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 13.22,
+        "proj": 13.61
+       },
+       {
+        "name": "Xavier Hutchinson",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 2.1,
+        "proj": 9.48
+       },
+       {
+        "name": "Konata Mumpfield",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 10.9,
+        "proj": 8.23
+       }
+      ],
+      "starter_points": 138.64,
+      "bench_points": 47.82,
+      "optimal_points": 149.74,
+      "points_left": 11.1,
+      "efficiency": 0.926,
+      "top_bench": {
+       "name": "Tyler Shough",
+       "pos": "QB",
+       "pts": 13.22
+      },
+      "projected_starters": 131.33
      }
     },
     "10": {
@@ -38398,6 +40999,128 @@
        "pts": 5.1
       },
       "projected_starters": 129.56
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "CeeDee Lamb",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 20.4,
+        "proj": 20.35
+       },
+       {
+        "name": "Breece Hall",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 2.3,
+        "proj": 13.84
+       },
+       {
+        "name": "Joe Burrow",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 19.14,
+        "proj": 22.38
+       },
+       {
+        "name": "George Kittle",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 13.5,
+        "proj": 12.28
+       },
+       {
+        "name": "Jonah Coleman",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 15.2,
+        "proj": 15.95
+       },
+       {
+        "name": "Vikings D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 17.0,
+        "proj": 6.29
+       },
+       {
+        "name": "Jordyn Tyson",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 6.8,
+        "proj": 9.93
+       },
+       {
+        "name": "Ka'imi Fairbairn",
+        "pos": "K",
+        "slot": "K",
+        "pts": 17.0,
+        "proj": 9.76
+       },
+       {
+        "name": "Chris Rodriguez Jr.",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 21.8,
+        "proj": 15.6
+       }
+      ],
+      "bench": [
+       {
+        "name": "Travis Etienne Jr.",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 11.9,
+        "proj": 11.02
+       },
+       {
+        "name": "DK Metcalf",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 12.6,
+        "proj": 9.53
+       },
+       {
+        "name": "Josh Jacobs",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Makai Lemon",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 16.1,
+        "proj": 7.25
+       },
+       {
+        "name": "Buccaneers D/ST",
+        "pos": "DEF",
+        "slot": "BEN",
+        "pts": -4.0,
+        "proj": 6.07
+       },
+       {
+        "name": "Dylan Sampson",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 6.1,
+        "proj": 11.5
+       }
+      ],
+      "starter_points": 133.14,
+      "bench_points": 42.7,
+      "optimal_points": 152.74,
+      "points_left": 19.6,
+      "efficiency": 0.872,
+      "top_bench": {
+       "name": "Makai Lemon",
+       "pos": "WR",
+       "pts": 16.1
+      },
+      "projected_starters": 126.38
      }
     },
     "11": {
@@ -39819,6 +42542,135 @@
        "pts": 15.98
       },
       "projected_starters": 121.67
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "Chase Brown",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 4.0,
+        "proj": 16.43
+       },
+       {
+        "name": "Omarion Hampton",
+        "pos": "RB",
+        "slot": "FLEX",
+        "pts": 19.9,
+        "proj": 13.97
+       },
+       {
+        "name": "Zay Flowers",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 22.0,
+        "proj": 14.64
+       },
+       {
+        "name": "Luther Burden III",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 7.5,
+        "proj": 13.05
+       },
+       {
+        "name": "Sam LaPorta",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 14.4,
+        "proj": 10.86
+       },
+       {
+        "name": "Trevor Lawrence",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 16.42,
+        "proj": 23.26
+       },
+       {
+        "name": "Emmett Johnson",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 19.6,
+        "proj": 17.74
+       },
+       {
+        "name": "Chad Ryland",
+        "pos": "K",
+        "slot": "K",
+        "pts": 5.0,
+        "proj": 7.2
+       },
+       {
+        "name": "Bills D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 6.0,
+        "proj": 4.01
+       }
+      ],
+      "bench": [
+       {
+        "name": "DeVonta Smith",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 43.0,
+        "proj": 14.28
+       },
+       {
+        "name": "KC Concepcion",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 11.3,
+        "proj": 12.37
+       },
+       {
+        "name": "Mike Washington Jr.",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 1.9,
+        "proj": 7.42
+       },
+       {
+        "name": "Germie Bernard",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 6.8,
+        "proj": 6.38
+       },
+       {
+        "name": "Aaron Rodgers",
+        "pos": "QB",
+        "slot": "BEN",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Chig Okonkwo",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 6.8,
+        "proj": 9.37
+       },
+       {
+        "name": "Audric Estime",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 2.1,
+        "proj": 5.0
+       }
+      ],
+      "starter_points": 114.82,
+      "bench_points": 71.9,
+      "optimal_points": 162.02,
+      "points_left": 47.2,
+      "efficiency": 0.709,
+      "top_bench": {
+       "name": "DeVonta Smith",
+       "pos": "WR",
+       "pts": 43.0
+      },
+      "projected_starters": 121.16
      }
     },
     "12": {
@@ -41240,6 +44092,135 @@
        "pts": 13.7
       },
       "projected_starters": 105.86
+     },
+     "12": {
+      "starters": [
+       {
+        "name": "James Cook III",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 19.5,
+        "proj": 14.17
+       },
+       {
+        "name": "Garrett Wilson",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 11.4,
+        "proj": 14.27
+       },
+       {
+        "name": "Quinshon Judkins",
+        "pos": "RB",
+        "slot": "RB",
+        "pts": 8.6,
+        "proj": 15.68
+       },
+       {
+        "name": "Carnell Tate",
+        "pos": "WR",
+        "slot": "WR",
+        "pts": 22.1,
+        "proj": 11.73
+       },
+       {
+        "name": "Jakobi Meyers",
+        "pos": "WR",
+        "slot": "FLEX",
+        "pts": 12.0,
+        "proj": 14.05
+       },
+       {
+        "name": "Brock Purdy",
+        "pos": "QB",
+        "slot": "QB",
+        "pts": 0.0,
+        "proj": 0.0
+       },
+       {
+        "name": "Eddy Pineiro",
+        "pos": "K",
+        "slot": "K",
+        "pts": 7.0,
+        "proj": 6.29
+       },
+       {
+        "name": "Panthers D/ST",
+        "pos": "DEF",
+        "slot": "DEF",
+        "pts": 7.0,
+        "proj": 4.77
+       },
+       {
+        "name": "Mark Andrews",
+        "pos": "TE",
+        "slot": "TE",
+        "pts": 4.0,
+        "proj": 6.82
+       }
+      ],
+      "bench": [
+       {
+        "name": "Drake London",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 16.8,
+        "proj": 14.18
+       },
+       {
+        "name": "Jadarian Price",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 4.4,
+        "proj": 7.92
+       },
+       {
+        "name": "Kenny Gainwell",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 6.3,
+        "proj": 9.23
+       },
+       {
+        "name": "Tucker Kraft",
+        "pos": "TE",
+        "slot": "BEN",
+        "pts": 3.4,
+        "proj": 8.88
+       },
+       {
+        "name": "Jalen Coker",
+        "pos": "WR",
+        "slot": "BEN",
+        "pts": 28.2,
+        "proj": 9.02
+       },
+       {
+        "name": "Samaje Perine",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 6.4,
+        "proj": 8.83
+       },
+       {
+        "name": "Bam Knight",
+        "pos": "RB",
+        "slot": "BEN",
+        "pts": 5.4,
+        "proj": 8.16
+       }
+      ],
+      "starter_points": 91.6,
+      "bench_points": 70.9,
+      "optimal_points": 113.2,
+      "points_left": 21.6,
+      "efficiency": 0.809,
+      "top_bench": {
+       "name": "Jalen Coker",
+       "pos": "WR",
+       "pts": 28.2
+      },
+      "projected_starters": 87.78
      }
     }
    },
