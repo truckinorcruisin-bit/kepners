@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "generated": "2026-12-02T11:31:11.870204+00:00",
+  "generated": "2026-12-02T12:44:21.066590+00:00",
   "leagues": {
     "kepners": {
       "platform": "yahoo",
@@ -5043,11 +5043,11 @@
               "percent_owned": null
             },
             {
-              "player_id": "28592",
-              "player_key": "470.p.28592",
-              "name": "Darren Waller",
+              "player_id": "33392",
+              "player_key": "470.p.33392",
+              "name": "Kyle Pitts Sr.",
               "position": "TE",
-              "pro_team": "Car",
+              "pro_team": "Atl",
               "lineup_slot": "TE",
               "injury_status": null,
               "injured": false,
@@ -5065,25 +5065,25 @@
               "percent_owned": null
             },
             {
-              "player_id": "28534",
-              "player_key": "470.p.28534",
-              "name": "Stefon Diggs",
-              "position": "WR",
-              "pro_team": "Was",
-              "lineup_slot": "W/R/T",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
               "player_id": "31856",
               "player_key": "470.p.31856",
               "name": "Josh Jacobs",
               "position": "RB",
               "pro_team": "GB",
-              "lineup_slot": "BN",
+              "lineup_slot": "W/R/T",
               "injury_status": "Q",
               "injured": true,
+              "percent_owned": null
+            },
+            {
+              "player_id": "28534",
+              "player_key": "470.p.28534",
+              "name": "Stefon Diggs",
+              "position": "WR",
+              "pro_team": "Was",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
               "percent_owned": null
             },
             {
@@ -5114,17 +5114,6 @@
               "name": "Emeka Egbuka",
               "position": "WR",
               "pro_team": "TB",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
-              "player_id": "33392",
-              "player_key": "470.p.33392",
-              "name": "Kyle Pitts Sr.",
-              "position": "TE",
-              "pro_team": "Atl",
               "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
@@ -5355,11 +5344,11 @@
               "percent_owned": null
             },
             {
-              "player_id": "100019",
-              "player_key": "470.p.100019",
-              "name": "Giants",
+              "player_id": "100001",
+              "player_key": "470.p.100001",
+              "name": "Falcons",
               "position": "DEF",
-              "pro_team": "NYG",
+              "pro_team": "Atl",
               "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
@@ -6404,6 +6393,17 @@
           "percent_owned": null
         },
         {
+          "player_id": "100019",
+          "player_key": "470.p.100019",
+          "name": "Giants",
+          "position": "DEF",
+          "pro_team": "NYG",
+          "lineup_slot": null,
+          "injury_status": null,
+          "injured": false,
+          "percent_owned": null
+        },
+        {
           "player_id": "100029",
           "player_key": "470.p.100029",
           "name": "Panthers",
@@ -6613,17 +6613,6 @@
           "percent_owned": null
         },
         {
-          "player_id": "100001",
-          "player_key": "470.p.100001",
-          "name": "Falcons",
-          "position": "DEF",
-          "pro_team": "Atl",
-          "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
-          "percent_owned": null
-        },
-        {
           "player_id": "100021",
           "player_key": "470.p.100021",
           "name": "Eagles",
@@ -6717,6 +6706,17 @@
           "name": "Chargers",
           "position": "DEF",
           "pro_team": "LAC",
+          "lineup_slot": null,
+          "injury_status": null,
+          "injured": false,
+          "percent_owned": null
+        },
+        {
+          "player_id": "28592",
+          "player_key": "470.p.28592",
+          "name": "Darren Waller",
+          "position": "TE",
+          "pro_team": "Car",
           "lineup_slot": null,
           "injury_status": null,
           "injured": false,
@@ -8356,17 +8356,6 @@
           "name": "Jalen Tolbert",
           "position": "WR",
           "pro_team": "Mia",
-          "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
-          "percent_owned": null
-        },
-        {
-          "player_id": "41994",
-          "player_key": "470.p.41994",
-          "name": "Gavin Bartholomew",
-          "position": "TE",
-          "pro_team": "Min",
           "lineup_slot": null,
           "injury_status": null,
           "injured": false,

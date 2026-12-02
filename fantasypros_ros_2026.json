@@ -4,7 +4,7 @@
  "season": 2026,
  "scoring": "STD",
  "type": "ROS",
- "generated": "2026-12-02T11:31:05.674437+00:00",
+ "generated": "2026-12-02T12:44:10.734594+00:00",
  "last_updated": "12/01",
  "api_tier": "free",
  "complete": false,
@@ -51,8 +51,8 @@
    "returned": 10,
    "limit": 10,
    "api_tier": "free",
-   "last_updated": "12/01",
-   "total_experts": 9,
+   "last_updated": "12/02",
+   "total_experts": 10,
    "complete": false
   },
   "DST": {
@@ -60,8 +60,8 @@
    "returned": 10,
    "limit": 10,
    "api_tier": "free",
-   "last_updated": "12/01",
-   "total_experts": 10,
+   "last_updated": "12/02",
+   "total_experts": 11,
    "complete": false
   }
  },
@@ -678,8 +678,8 @@
    "tier": null,
    "best": 1.0,
    "worst": 4.0,
-   "avg": 2.14,
-   "std": 0.83
+   "avg": 2.0,
+   "std": 0.87
   },
   {
    "fp_id": 26068,
@@ -693,8 +693,8 @@
    "tier": null,
    "best": 1.0,
    "worst": 4.0,
-   "avg": 2.29,
-   "std": 1.16
+   "avg": 2.25,
+   "std": 1.09
   },
   {
    "fp_id": 26475,
@@ -709,7 +709,7 @@
    "best": 1.0,
    "worst": 5.0,
    "avg": 3.0,
-   "std": 1.2
+   "std": 1.12
   },
   {
    "fp_id": 26341,
@@ -723,8 +723,8 @@
    "tier": null,
    "best": 3.0,
    "worst": 9.0,
-   "avg": 5.14,
-   "std": 1.96
+   "avg": 5.0,
+   "std": 1.87
   },
   {
    "fp_id": 23297,
@@ -738,8 +738,8 @@
    "tier": null,
    "best": 4.0,
    "worst": 8.0,
-   "avg": 5.86,
-   "std": 1.55
+   "avg": 5.75,
+   "std": 1.48
   },
   {
    "fp_id": 14003,
@@ -753,8 +753,8 @@
    "tier": null,
    "best": 3.0,
    "worst": 11.0,
-   "avg": 6.14,
-   "std": 2.42
+   "avg": 6.13,
+   "std": 2.26
   },
   {
    "fp_id": 13731,
@@ -768,8 +768,8 @@
    "tier": null,
    "best": 7.0,
    "worst": 10.0,
-   "avg": 8.29,
-   "std": 1.03
+   "avg": 8.13,
+   "std": 1.05
   },
   {
    "fp_id": 19058,
@@ -783,8 +783,8 @@
    "tier": null,
    "best": 7.0,
    "worst": 13.0,
-   "avg": 10.29,
-   "std": 1.83
+   "avg": 10.0,
+   "std": 1.87
   },
   {
    "fp_id": 26075,
@@ -798,8 +798,8 @@
    "tier": null,
    "best": 8.0,
    "worst": 13.0,
-   "avg": 10.43,
-   "std": 1.99
+   "avg": 10.25,
+   "std": 1.92
   },
   {
    "fp_id": 19760,
@@ -813,8 +813,8 @@
    "tier": null,
    "best": 7.0,
    "worst": 15.0,
-   "avg": 10.57,
-   "std": 2.5
+   "avg": 10.5,
+   "std": 2.35
   },
   {
    "fp_id": 8170,
@@ -828,8 +828,8 @@
    "tier": null,
    "best": 1.0,
    "worst": 2.0,
-   "avg": 1.38,
-   "std": 0.48
+   "avg": 1.33,
+   "std": 0.47
   },
   {
    "fp_id": 8260,
@@ -843,8 +843,8 @@
    "tier": null,
    "best": 2.0,
    "worst": 7.0,
-   "avg": 3.75,
-   "std": 1.56
+   "avg": 3.56,
+   "std": 1.57
   },
   {
    "fp_id": 8090,
@@ -858,8 +858,8 @@
    "tier": null,
    "best": 2.0,
    "worst": 6.0,
-   "avg": 3.88,
-   "std": 1.36
+   "avg": 3.78,
+   "std": 1.31
   },
   {
    "fp_id": 8240,
@@ -873,8 +873,8 @@
    "tier": null,
    "best": 2.0,
    "worst": 8.0,
-   "avg": 5.25,
-   "std": 2.11
+   "avg": 5.11,
+   "std": 2.02
   },
   {
    "fp_id": 8290,
@@ -888,8 +888,8 @@
    "tier": null,
    "best": 3.0,
    "worst": 21.0,
-   "avg": 6.63,
-   "std": 5.74
+   "avg": 6.44,
+   "std": 5.44
   },
   {
    "fp_id": 8270,
@@ -903,8 +903,8 @@
    "tier": null,
    "best": 4.0,
    "worst": 12.0,
-   "avg": 7.38,
-   "std": 2.45
+   "avg": 7.22,
+   "std": 2.35
   },
   {
    "fp_id": 8140,
@@ -918,8 +918,8 @@
    "tier": null,
    "best": 6.0,
    "worst": 12.0,
-   "avg": 7.88,
-   "std": 2.32
+   "avg": 7.78,
+   "std": 2.2
   },
   {
    "fp_id": 8120,
@@ -933,8 +933,8 @@
    "tier": null,
    "best": 1.0,
    "worst": 17.0,
-   "avg": 9.5,
-   "std": 4.69
+   "avg": 9.33,
+   "std": 4.45
   },
   {
    "fp_id": 8150,
@@ -948,8 +948,8 @@
    "tier": null,
    "best": 7.0,
    "worst": 14.0,
-   "avg": 9.88,
-   "std": 2.42
+   "avg": 9.78,
+   "std": 2.3
   },
   {
    "fp_id": 8110,
@@ -963,8 +963,8 @@
    "tier": null,
    "best": 7.0,
    "worst": 17.0,
-   "avg": 11.63,
-   "std": 2.64
+   "avg": 11.44,
+   "std": 2.54
   }
  ]
 }
