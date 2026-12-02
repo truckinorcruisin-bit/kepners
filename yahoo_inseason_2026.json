@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "generated": "2026-12-01T13:04:05.969826+00:00",
+  "generated": "2026-12-02T11:31:11.870204+00:00",
   "leagues": {
     "kepners": {
       "platform": "yahoo",
@@ -15,17 +15,6 @@
           "manager": "Shark",
           "is_me": false,
           "roster": [
-            {
-              "player_id": "26662",
-              "player_key": "470.p.26662",
-              "name": "Geno Smith",
-              "position": "QB",
-              "pro_team": "NYJ",
-              "lineup_slot": "QB",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
             {
               "player_id": "33514",
               "player_key": "470.p.33514",
@@ -104,17 +93,6 @@
               "percent_owned": null
             },
             {
-              "player_id": "29325",
-              "player_key": "470.p.29325",
-              "name": "Jacoby Brissett",
-              "position": "QB",
-              "pro_team": "Bal",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
               "player_id": "41902",
               "player_key": "470.p.41902",
               "name": "Woody Marks",
@@ -164,6 +142,28 @@
               "name": "Elic Ayomanor",
               "position": "WR",
               "pro_team": "Ten",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "30973",
+              "player_key": "470.p.30973",
+              "name": "Sam Darnold",
+              "position": "QB",
+              "pro_team": "Sea",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "40029",
+              "player_key": "470.p.40029",
+              "name": "Bryce Young",
+              "position": "QB",
+              "pro_team": "Car",
               "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
@@ -558,7 +558,7 @@
               "position": "WR",
               "pro_team": "Mia",
               "lineup_slot": "BN",
-              "injury_status": "O",
+              "injury_status": "IR",
               "injured": true,
               "percent_owned": null
             },
@@ -633,23 +633,12 @@
               "percent_owned": null
             },
             {
-              "player_id": "40196",
-              "player_key": "470.p.40196",
-              "name": "Chase Brown",
+              "player_id": "42025",
+              "player_key": "470.p.42025",
+              "name": "Kyle Monangai",
               "position": "RB",
-              "pro_team": "Cin",
+              "pro_team": "Chi",
               "lineup_slot": "RB",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
-              "player_id": "40039",
-              "player_key": "470.p.40039",
-              "name": "Zay Flowers",
-              "position": "WR",
-              "pro_team": "Bal",
-              "lineup_slot": "WR",
               "injury_status": null,
               "injured": false,
               "percent_owned": null
@@ -677,12 +666,45 @@
               "percent_owned": null
             },
             {
+              "player_id": "40042",
+              "player_key": "470.p.40042",
+              "name": "Jordan Addison",
+              "position": "WR",
+              "pro_team": "Min",
+              "lineup_slot": "WR",
+              "injury_status": "Q",
+              "injured": true,
+              "percent_owned": null
+            },
+            {
               "player_id": "41877",
               "player_key": "470.p.41877",
               "name": "Harold Fannin Jr.",
               "position": "TE",
               "pro_team": "Cle",
               "lineup_slot": "TE",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "40039",
+              "player_key": "470.p.40039",
+              "name": "Zay Flowers",
+              "position": "WR",
+              "pro_team": "Bal",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "40196",
+              "player_key": "470.p.40196",
+              "name": "Chase Brown",
+              "position": "RB",
+              "pro_team": "Cin",
+              "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
               "percent_owned": null
@@ -696,17 +718,6 @@
               "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
-              "percent_owned": null
-            },
-            {
-              "player_id": "31019",
-              "player_key": "470.p.31019",
-              "name": "Dallas Goedert",
-              "position": "TE",
-              "pro_team": "Phi",
-              "lineup_slot": "BN",
-              "injury_status": "Q",
-              "injured": true,
               "percent_owned": null
             },
             {
@@ -732,28 +743,6 @@
               "percent_owned": null
             },
             {
-              "player_id": "40042",
-              "player_key": "470.p.40042",
-              "name": "Jordan Addison",
-              "position": "WR",
-              "pro_team": "Min",
-              "lineup_slot": "BN",
-              "injury_status": "Q",
-              "injured": true,
-              "percent_owned": null
-            },
-            {
-              "player_id": "42025",
-              "player_key": "470.p.42025",
-              "name": "Kyle Monangai",
-              "position": "RB",
-              "pro_team": "Chi",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
               "player_id": "32695",
               "player_key": "470.p.32695",
               "name": "Brandon Aiyuk",
@@ -762,6 +751,17 @@
               "lineup_slot": "BN",
               "injury_status": "NA",
               "injured": true,
+              "percent_owned": null
+            },
+            {
+              "player_id": "41903",
+              "player_key": "470.p.41903",
+              "name": "Chimere Dike",
+              "position": "WR",
+              "pro_team": "Ten",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
               "percent_owned": null
             },
             {
@@ -1098,7 +1098,7 @@
               "position": "QB",
               "pro_team": "Cle",
               "lineup_slot": "BN",
-              "injury_status": "O",
+              "injury_status": "IR",
               "injured": true,
               "percent_owned": null
             },
@@ -1430,11 +1430,11 @@
               "percent_owned": null
             },
             {
-              "player_id": "41922",
-              "player_key": "470.p.41922",
-              "name": "Cam Skattebo",
+              "player_id": "41900",
+              "player_key": "470.p.41900",
+              "name": "Bhayshul Tuten",
               "position": "RB",
-              "pro_team": "NYG",
+              "pro_team": "Jax",
               "lineup_slot": "RB",
               "injury_status": "Q",
               "injured": true,
@@ -1474,14 +1474,36 @@
               "percent_owned": null
             },
             {
+              "player_id": "40048",
+              "player_key": "470.p.40048",
+              "name": "Dalton Kincaid",
+              "position": "TE",
+              "pro_team": "Buf",
+              "lineup_slot": "TE",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
               "player_id": "31012",
               "player_key": "470.p.31012",
               "name": "Mike Gesicki",
               "position": "TE",
               "pro_team": "Cin",
-              "lineup_slot": "TE",
+              "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "41922",
+              "player_key": "470.p.41922",
+              "name": "Cam Skattebo",
+              "position": "RB",
+              "pro_team": "NYG",
+              "lineup_slot": "BN",
+              "injury_status": "Q",
+              "injured": true,
               "percent_owned": null
             },
             {
@@ -1490,17 +1512,6 @@
               "name": "Denzel Boston",
               "position": "WR",
               "pro_team": "Cle",
-              "lineup_slot": "BN",
-              "injury_status": "Q",
-              "injured": true,
-              "percent_owned": null
-            },
-            {
-              "player_id": "41900",
-              "player_key": "470.p.41900",
-              "name": "Bhayshul Tuten",
-              "position": "RB",
-              "pro_team": "Jax",
               "lineup_slot": "BN",
               "injury_status": "Q",
               "injured": true,
@@ -1534,17 +1545,6 @@
               "name": "Tank Dell",
               "position": "WR",
               "pro_team": "Hou",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
-              "player_id": "40048",
-              "player_key": "470.p.40048",
-              "name": "Dalton Kincaid",
-              "position": "TE",
-              "pro_team": "Buf",
               "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
@@ -1621,11 +1621,11 @@
               "percent_owned": null
             },
             {
-              "player_id": "41821",
-              "player_key": "470.p.41821",
-              "name": "Quinshon Judkins",
+              "player_id": "40075",
+              "player_key": "470.p.40075",
+              "name": "Zach Charbonnet",
               "position": "RB",
-              "pro_team": "Cle",
+              "pro_team": "Sea",
               "lineup_slot": "RB",
               "injury_status": null,
               "injured": false,
@@ -1643,17 +1643,6 @@
               "percent_owned": null
             },
             {
-              "player_id": "42693",
-              "player_key": "470.p.42693",
-              "name": "Antonio Williams",
-              "position": "WR",
-              "pro_team": "Was",
-              "lineup_slot": "WR",
-              "injury_status": "D",
-              "injured": true,
-              "percent_owned": null
-            },
-            {
               "player_id": "40041",
               "player_key": "470.p.40041",
               "name": "Jaxon Smith-Njigba",
@@ -1665,12 +1654,56 @@
               "percent_owned": null
             },
             {
+              "player_id": "33973",
+              "player_key": "470.p.33973",
+              "name": "Treylon Burks",
+              "position": "WR",
+              "pro_team": "Was",
+              "lineup_slot": "WR",
+              "injury_status": "Q",
+              "injured": true,
+              "percent_owned": null
+            },
+            {
               "player_id": "40102",
               "player_key": "470.p.40102",
               "name": "Tucker Kraft",
               "position": "TE",
               "pro_team": "GB",
               "lineup_slot": "TE",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "42669",
+              "player_key": "470.p.42669",
+              "name": "Germie Bernard",
+              "position": "WR",
+              "pro_team": "Pit",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "42693",
+              "player_key": "470.p.42693",
+              "name": "Antonio Williams",
+              "position": "WR",
+              "pro_team": "Was",
+              "lineup_slot": "BN",
+              "injury_status": "D",
+              "injured": true,
+              "percent_owned": null
+            },
+            {
+              "player_id": "41821",
+              "player_key": "470.p.41821",
+              "name": "Quinshon Judkins",
+              "position": "RB",
+              "pro_team": "Cle",
+              "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
               "percent_owned": null
@@ -1698,28 +1731,6 @@
               "percent_owned": null
             },
             {
-              "player_id": "42669",
-              "player_key": "470.p.42669",
-              "name": "Germie Bernard",
-              "position": "WR",
-              "pro_team": "Pit",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
-              "player_id": "34047",
-              "player_key": "470.p.34047",
-              "name": "Rachaad White",
-              "position": "RB",
-              "pro_team": "Was",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
               "player_id": "34218",
               "player_key": "470.p.34218",
               "name": "Brock Purdy",
@@ -1728,17 +1739,6 @@
               "lineup_slot": "BN",
               "injury_status": "Q",
               "injured": true,
-              "percent_owned": null
-            },
-            {
-              "player_id": "40075",
-              "player_key": "470.p.40075",
-              "name": "Zach Charbonnet",
-              "position": "RB",
-              "pro_team": "Sea",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
               "percent_owned": null
             },
             {
@@ -1764,11 +1764,11 @@
               "percent_owned": null
             },
             {
-              "player_id": "100019",
-              "player_key": "470.p.100019",
-              "name": "Giants",
+              "player_id": "100025",
+              "player_key": "470.p.100025",
+              "name": "49ers",
               "position": "DEF",
-              "pro_team": "NYG",
+              "pro_team": "SF",
               "lineup_slot": "DEF",
               "injury_status": null,
               "injured": false,
@@ -1906,7 +1906,7 @@
               "position": "QB",
               "pro_team": "NO",
               "lineup_slot": "BN",
-              "injury_status": "Q",
+              "injury_status": "O",
               "injured": true,
               "percent_owned": null
             },
@@ -1992,11 +1992,11 @@
           "is_me": false,
           "roster": [
             {
-              "player_id": "40030",
-              "player_key": "470.p.40030",
-              "name": "C.J. Stroud",
+              "player_id": "32696",
+              "player_key": "470.p.32696",
+              "name": "Jordan Love",
               "position": "QB",
-              "pro_team": "Hou",
+              "pro_team": "GB",
               "lineup_slot": "QB",
               "injury_status": null,
               "injured": false,
@@ -2069,6 +2069,17 @@
               "percent_owned": null
             },
             {
+              "player_id": "40030",
+              "player_key": "470.p.40030",
+              "name": "C.J. Stroud",
+              "position": "QB",
+              "pro_team": "Hou",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
               "player_id": "31010",
               "player_key": "470.p.31010",
               "name": "Courtland Sutton",
@@ -2085,17 +2096,6 @@
               "name": "Tyler Allgeier",
               "position": "RB",
               "pro_team": "Ari",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
-              "player_id": "32696",
-              "player_key": "470.p.32696",
-              "name": "Jordan Love",
-              "position": "QB",
-              "pro_team": "GB",
               "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
@@ -2124,11 +2124,11 @@
               "percent_owned": null
             },
             {
-              "player_id": "41840",
-              "player_key": "470.p.41840",
-              "name": "Tre' Harris",
-              "position": "WR",
-              "pro_team": "LAC",
+              "player_id": "34099",
+              "player_key": "470.p.34099",
+              "name": "Chig Okonkwo",
+              "position": "TE",
+              "pro_team": "Was",
               "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
@@ -2326,6 +2326,17 @@
               "percent_owned": null
             },
             {
+              "player_id": "42813",
+              "player_key": "470.p.42813",
+              "name": "Josh Cameron",
+              "position": "WR",
+              "pro_team": "Jax",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
               "player_id": "43171",
               "player_key": "470.p.43171",
               "name": "Dominic Zvada",
@@ -2337,23 +2348,12 @@
               "percent_owned": null
             },
             {
-              "player_id": "100028",
-              "player_key": "470.p.100028",
-              "name": "Commanders",
-              "position": "DEF",
-              "pro_team": "Was",
-              "lineup_slot": "DEF",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
               "player_id": "100009",
               "player_key": "470.p.100009",
               "name": "Packers",
               "position": "DEF",
               "pro_team": "GB",
-              "lineup_slot": "BN",
+              "lineup_slot": "DEF",
               "injury_status": null,
               "injured": false,
               "percent_owned": null
@@ -2380,11 +2380,22 @@
       ],
       "free_agents": [
         {
-          "player_id": "40029",
-          "player_key": "470.p.40029",
-          "name": "Bryce Young",
+          "player_id": "26662",
+          "player_key": "470.p.26662",
+          "name": "Geno Smith",
           "position": "QB",
-          "pro_team": "Car",
+          "pro_team": "NYJ",
+          "lineup_slot": null,
+          "injury_status": null,
+          "injured": false,
+          "percent_owned": null
+        },
+        {
+          "player_id": "29325",
+          "player_key": "470.p.29325",
+          "name": "Jacoby Brissett",
+          "position": "QB",
+          "pro_team": "Bal",
           "lineup_slot": null,
           "injury_status": null,
           "injured": false,
@@ -2429,17 +2440,6 @@
           "name": "Michael Penix Jr.",
           "position": "QB",
           "pro_team": "Atl",
-          "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
-          "percent_owned": null
-        },
-        {
-          "player_id": "30973",
-          "player_key": "470.p.30973",
-          "name": "Sam Darnold",
-          "position": "QB",
-          "pro_team": "Sea",
           "lineup_slot": null,
           "injury_status": null,
           "injured": false,
@@ -2539,17 +2539,6 @@
           "name": "Ryan Fitzgerald",
           "position": "K",
           "pro_team": "Car",
-          "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
-          "percent_owned": null
-        },
-        {
-          "player_id": "100025",
-          "player_key": "470.p.100025",
-          "name": "49ers",
-          "position": "DEF",
-          "pro_team": "SF",
           "lineup_slot": null,
           "injury_status": null,
           "injured": false,
@@ -2666,6 +2655,17 @@
           "percent_owned": null
         },
         {
+          "player_id": "100028",
+          "player_key": "470.p.100028",
+          "name": "Commanders",
+          "position": "DEF",
+          "pro_team": "Was",
+          "lineup_slot": null,
+          "injury_status": null,
+          "injured": false,
+          "percent_owned": null
+        },
+        {
           "player_id": "31833",
           "player_key": "470.p.31833",
           "name": "Kyler Murray",
@@ -2682,6 +2682,17 @@
           "name": "Texans",
           "position": "DEF",
           "pro_team": "Hou",
+          "lineup_slot": null,
+          "injury_status": null,
+          "injured": false,
+          "percent_owned": null
+        },
+        {
+          "player_id": "100019",
+          "player_key": "470.p.100019",
+          "name": "Giants",
+          "position": "DEF",
+          "pro_team": "NYG",
           "lineup_slot": null,
           "injury_status": null,
           "injured": false,
@@ -2804,8 +2815,8 @@
           "position": "QB",
           "pro_team": "Sea",
           "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
+          "injury_status": "IR",
+          "injured": true,
           "percent_owned": null
         },
         {
@@ -2817,6 +2828,17 @@
           "lineup_slot": null,
           "injury_status": "NA",
           "injured": true,
+          "percent_owned": null
+        },
+        {
+          "player_id": "34047",
+          "player_key": "470.p.34047",
+          "name": "Rachaad White",
+          "position": "RB",
+          "pro_team": "Was",
+          "lineup_slot": null,
+          "injury_status": null,
+          "injured": false,
           "percent_owned": null
         },
         {
@@ -2974,6 +2996,17 @@
           "percent_owned": null
         },
         {
+          "player_id": "31019",
+          "player_key": "470.p.31019",
+          "name": "Dallas Goedert",
+          "position": "TE",
+          "pro_team": "Phi",
+          "lineup_slot": null,
+          "injury_status": "Q",
+          "injured": true,
+          "percent_owned": null
+        },
+        {
           "player_id": "41885",
           "player_key": "470.p.41885",
           "name": "Jaylin Noel",
@@ -2982,17 +3015,6 @@
           "lineup_slot": null,
           "injury_status": "IR",
           "injured": true,
-          "percent_owned": null
-        },
-        {
-          "player_id": "42813",
-          "player_key": "470.p.42813",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "pro_team": "Jax",
-          "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
           "percent_owned": null
         },
         {
@@ -3095,6 +3117,17 @@
           "percent_owned": null
         },
         {
+          "player_id": "41840",
+          "player_key": "470.p.41840",
+          "name": "Tre' Harris",
+          "position": "WR",
+          "pro_team": "LAC",
+          "lineup_slot": null,
+          "injury_status": null,
+          "injured": false,
+          "percent_owned": null
+        },
+        {
           "player_id": "33471",
           "player_key": "470.p.33471",
           "name": "Tommy Tremble",
@@ -3111,17 +3144,6 @@
           "name": "Titans",
           "position": "DEF",
           "pro_team": "Ten",
-          "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
-          "percent_owned": null
-        },
-        {
-          "player_id": "33973",
-          "player_key": "470.p.33973",
-          "name": "Treylon Burks",
-          "position": "WR",
-          "pro_team": "Was",
           "lineup_slot": null,
           "injury_status": null,
           "injured": false,
@@ -3389,17 +3411,6 @@
           "lineup_slot": null,
           "injury_status": "IR",
           "injured": true,
-          "percent_owned": null
-        },
-        {
-          "player_id": "34099",
-          "player_key": "470.p.34099",
-          "name": "Chig Okonkwo",
-          "position": "TE",
-          "pro_team": "Was",
-          "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
           "percent_owned": null
         },
         {
@@ -3708,17 +3719,6 @@
           "lineup_slot": null,
           "injury_status": "IR",
           "injured": true,
-          "percent_owned": null
-        },
-        {
-          "player_id": "41903",
-          "player_key": "470.p.41903",
-          "name": "Chimere Dike",
-          "position": "WR",
-          "pro_team": "Ten",
-          "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
           "percent_owned": null
         },
         {
@@ -4595,45 +4595,34 @@
           "is_me": false,
           "roster": [
             {
-              "player_id": "41786",
-              "player_key": "470.p.41786",
-              "name": "Cam Ward",
+              "player_id": "34218",
+              "player_key": "470.p.34218",
+              "name": "Brock Purdy",
               "position": "QB",
-              "pro_team": "Ten",
+              "pro_team": "SF",
               "lineup_slot": "QB",
-              "injury_status": null,
-              "injured": false,
+              "injury_status": "Q",
+              "injured": true,
               "percent_owned": null
             },
             {
-              "player_id": "32711",
-              "player_key": "470.p.32711",
-              "name": "Jonathan Taylor",
+              "player_id": "40075",
+              "player_key": "470.p.40075",
+              "name": "Zach Charbonnet",
               "position": "RB",
-              "pro_team": "Ind",
+              "pro_team": "Sea",
               "lineup_slot": "RB",
               "injury_status": null,
               "injured": false,
               "percent_owned": null
             },
             {
-              "player_id": "29279",
-              "player_key": "470.p.29279",
-              "name": "Derrick Henry",
+              "player_id": "42010",
+              "player_key": "470.p.42010",
+              "name": "Jacory Croskey-Merritt",
               "position": "RB",
-              "pro_team": "Bal",
+              "pro_team": "Was",
               "lineup_slot": "RB",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
-              "player_id": "40039",
-              "player_key": "470.p.40039",
-              "name": "Zay Flowers",
-              "position": "WR",
-              "pro_team": "Bal",
-              "lineup_slot": "WR",
               "injury_status": null,
               "injured": false,
               "percent_owned": null
@@ -4644,6 +4633,17 @@
               "name": "Matthew Golden",
               "position": "WR",
               "pro_team": "GB",
+              "lineup_slot": "WR",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "40908",
+              "player_key": "470.p.40908",
+              "name": "Ladd McConkey",
+              "position": "WR",
+              "pro_team": "LAC",
               "lineup_slot": "WR",
               "injury_status": null,
               "injured": false,
@@ -4672,25 +4672,58 @@
               "percent_owned": null
             },
             {
-              "player_id": "40075",
-              "player_key": "470.p.40075",
-              "name": "Zach Charbonnet",
-              "position": "RB",
-              "pro_team": "Sea",
+              "player_id": "42661",
+              "player_key": "470.p.42661",
+              "name": "Denzel Boston",
+              "position": "WR",
+              "pro_team": "Cle",
               "lineup_slot": "W/R/T",
+              "injury_status": "Q",
+              "injured": true,
+              "percent_owned": null
+            },
+            {
+              "player_id": "41786",
+              "player_key": "470.p.41786",
+              "name": "Cam Ward",
+              "position": "QB",
+              "pro_team": "Ten",
+              "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
               "percent_owned": null
             },
             {
-              "player_id": "34218",
-              "player_key": "470.p.34218",
-              "name": "Brock Purdy",
-              "position": "QB",
-              "pro_team": "SF",
+              "player_id": "32711",
+              "player_key": "470.p.32711",
+              "name": "Jonathan Taylor",
+              "position": "RB",
+              "pro_team": "Ind",
               "lineup_slot": "BN",
-              "injury_status": "Q",
-              "injured": true,
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "40039",
+              "player_key": "470.p.40039",
+              "name": "Zay Flowers",
+              "position": "WR",
+              "pro_team": "Bal",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "29279",
+              "player_key": "470.p.29279",
+              "name": "Derrick Henry",
+              "position": "RB",
+              "pro_team": "Bal",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
               "percent_owned": null
             },
             {
@@ -4699,39 +4732,6 @@
               "name": "Kaelon Black",
               "position": "RB",
               "pro_team": "SF",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
-              "player_id": "42661",
-              "player_key": "470.p.42661",
-              "name": "Denzel Boston",
-              "position": "WR",
-              "pro_team": "Cle",
-              "lineup_slot": "BN",
-              "injury_status": "Q",
-              "injured": true,
-              "percent_owned": null
-            },
-            {
-              "player_id": "42010",
-              "player_key": "470.p.42010",
-              "name": "Jacory Croskey-Merritt",
-              "position": "RB",
-              "pro_team": "Was",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
-              "player_id": "40908",
-              "player_key": "470.p.40908",
-              "name": "Ladd McConkey",
-              "position": "WR",
-              "pro_team": "LAC",
               "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
@@ -5120,6 +5120,28 @@
               "percent_owned": null
             },
             {
+              "player_id": "33392",
+              "player_key": "470.p.33392",
+              "name": "Kyle Pitts Sr.",
+              "position": "TE",
+              "pro_team": "Atl",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "41060",
+              "player_key": "470.p.41060",
+              "name": "Joe Milton",
+              "position": "QB",
+              "pro_team": "Phi",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
               "player_id": "40878",
               "player_key": "470.p.40878",
               "name": "Brock Bowers",
@@ -5179,9 +5201,9 @@
               "percent_owned": null
             },
             {
-              "player_id": "42796",
-              "player_key": "470.p.42796",
-              "name": "Emmett Johnson",
+              "player_id": "33996",
+              "player_key": "470.p.33996",
+              "name": "Kenneth Walker III",
               "position": "RB",
               "pro_team": "KC",
               "lineup_slot": "RB",
@@ -5190,11 +5212,11 @@
               "percent_owned": null
             },
             {
-              "player_id": "33991",
-              "player_key": "470.p.33991",
-              "name": "Breece Hall",
+              "player_id": "30121",
+              "player_key": "470.p.30121",
+              "name": "Christian McCaffrey",
               "position": "RB",
-              "pro_team": "NYJ",
+              "pro_team": "SF",
               "lineup_slot": "RB",
               "injury_status": null,
               "injured": false,
@@ -5212,11 +5234,11 @@
               "percent_owned": null
             },
             {
-              "player_id": "42646",
-              "player_key": "470.p.42646",
-              "name": "KC Concepcion Jr.",
+              "player_id": "40084",
+              "player_key": "470.p.40084",
+              "name": "Rashee Rice",
               "position": "WR",
-              "pro_team": "Cle",
+              "pro_team": "KC",
               "lineup_slot": "WR",
               "injury_status": null,
               "injured": false,
@@ -5245,12 +5267,45 @@
               "percent_owned": null
             },
             {
-              "player_id": "30121",
-              "player_key": "470.p.30121",
-              "name": "Christian McCaffrey",
+              "player_id": "34320",
+              "player_key": "470.p.34320",
+              "name": "Jordan Mason",
               "position": "RB",
-              "pro_team": "SF",
+              "pro_team": "Min",
               "lineup_slot": "W/R/T",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "42646",
+              "player_key": "470.p.42646",
+              "name": "KC Concepcion Jr.",
+              "position": "WR",
+              "pro_team": "Cle",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "33991",
+              "player_key": "470.p.33991",
+              "name": "Breece Hall",
+              "position": "RB",
+              "pro_team": "NYJ",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "42796",
+              "player_key": "470.p.42796",
+              "name": "Emmett Johnson",
+              "position": "RB",
+              "pro_team": "KC",
+              "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
               "percent_owned": null
@@ -5261,28 +5316,6 @@
               "name": "Garrett Wilson",
               "position": "WR",
               "pro_team": "NYJ",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
-              "player_id": "40084",
-              "player_key": "470.p.40084",
-              "name": "Rashee Rice",
-              "position": "WR",
-              "pro_team": "KC",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
-              "player_id": "34320",
-              "player_key": "470.p.34320",
-              "name": "Jordan Mason",
-              "position": "RB",
-              "pro_team": "Min",
               "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
@@ -5311,23 +5344,12 @@
               "percent_owned": null
             },
             {
-              "player_id": "41903",
-              "player_key": "470.p.41903",
-              "name": "Chimere Dike",
-              "position": "WR",
-              "pro_team": "Ten",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
-              "player_id": "33996",
-              "player_key": "470.p.33996",
-              "name": "Kenneth Walker III",
-              "position": "RB",
-              "pro_team": "KC",
-              "lineup_slot": "IR",
+              "player_id": "100027",
+              "player_key": "470.p.100027",
+              "name": "Buccaneers",
+              "position": "DEF",
+              "pro_team": "TB",
+              "lineup_slot": "DEF",
               "injury_status": null,
               "injured": false,
               "percent_owned": null
@@ -5338,17 +5360,6 @@
               "name": "Giants",
               "position": "DEF",
               "pro_team": "NYG",
-              "lineup_slot": "DEF",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
-              "player_id": "100027",
-              "player_key": "470.p.100027",
-              "name": "Buccaneers",
-              "position": "DEF",
-              "pro_team": "TB",
               "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
@@ -5447,17 +5458,6 @@
               "percent_owned": null
             },
             {
-              "player_id": "41087",
-              "player_key": "470.p.41087",
-              "name": "Ryan Flournoy",
-              "position": "WR",
-              "pro_team": "Dal",
-              "lineup_slot": "W/R/T",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
               "player_id": "34047",
               "player_key": "470.p.34047",
               "name": "Rachaad White",
@@ -5497,7 +5497,7 @@
               "position": "QB",
               "pro_team": "NO",
               "lineup_slot": "BN",
-              "injury_status": "Q",
+              "injury_status": "O",
               "injured": true,
               "percent_owned": null
             },
@@ -5518,6 +5518,17 @@
               "name": "Samaje Perine",
               "position": "RB",
               "pro_team": "Cin",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "42035",
+              "player_key": "470.p.42035",
+              "name": "Konata Mumpfield",
+              "position": "WR",
+              "pro_team": "LAR",
               "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
@@ -5785,14 +5796,14 @@
               "percent_owned": null
             },
             {
-              "player_id": "30972",
-              "player_key": "470.p.30972",
-              "name": "Saquon Barkley",
+              "player_id": "40962",
+              "player_key": "470.p.40962",
+              "name": "Blake Corum",
               "position": "RB",
-              "pro_team": "Phi",
+              "pro_team": "LAR",
               "lineup_slot": "RB",
-              "injury_status": "Q",
-              "injured": true,
+              "injury_status": null,
+              "injured": false,
               "percent_owned": null
             },
             {
@@ -5829,17 +5840,6 @@
               "percent_owned": null
             },
             {
-              "player_id": "40962",
-              "player_key": "470.p.40962",
-              "name": "Blake Corum",
-              "position": "RB",
-              "pro_team": "LAR",
-              "lineup_slot": "W/R/T",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
               "player_id": "41824",
               "player_key": "470.p.41824",
               "name": "Luther Burden III",
@@ -5851,33 +5851,33 @@
               "percent_owned": null
             },
             {
-              "player_id": "31905",
-              "player_key": "470.p.31905",
-              "name": "David Montgomery",
-              "position": "RB",
-              "pro_team": "Hou",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
-              "player_id": "31056",
-              "player_key": "470.p.31056",
-              "name": "Mark Andrews",
-              "position": "TE",
-              "pro_team": "Bal",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
               "player_id": "33967",
               "player_key": "470.p.33967",
               "name": "Jameson Williams",
               "position": "WR",
               "pro_team": "Det",
+              "lineup_slot": "W/R/T",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "30972",
+              "player_key": "470.p.30972",
+              "name": "Saquon Barkley",
+              "position": "RB",
+              "pro_team": "Phi",
+              "lineup_slot": "BN",
+              "injury_status": "Q",
+              "injured": true,
+              "percent_owned": null
+            },
+            {
+              "player_id": "31905",
+              "player_key": "470.p.31905",
+              "name": "David Montgomery",
+              "position": "RB",
+              "pro_team": "Hou",
               "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
@@ -5906,22 +5906,33 @@
               "percent_owned": null
             },
             {
-              "player_id": "41902",
-              "player_key": "470.p.41902",
-              "name": "Woody Marks",
-              "position": "RB",
-              "pro_team": "Hou",
+              "player_id": "40126",
+              "player_key": "470.p.40126",
+              "name": "Josh Downs",
+              "position": "WR",
+              "pro_team": "KC",
               "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
               "percent_owned": null
             },
             {
-              "player_id": "40126",
-              "player_key": "470.p.40126",
-              "name": "Josh Downs",
-              "position": "WR",
-              "pro_team": "KC",
+              "player_id": "42654",
+              "player_key": "470.p.42654",
+              "name": "Jadarian Price",
+              "position": "RB",
+              "pro_team": "Sea",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "40048",
+              "player_key": "470.p.40048",
+              "name": "Dalton Kincaid",
+              "position": "TE",
+              "pro_team": "Buf",
               "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
@@ -5939,11 +5950,11 @@
               "percent_owned": null
             },
             {
-              "player_id": "100030",
-              "player_key": "470.p.100030",
-              "name": "Jaguars",
+              "player_id": "100004",
+              "player_key": "470.p.100004",
+              "name": "Bengals",
               "position": "DEF",
-              "pro_team": "Jax",
+              "pro_team": "Cin",
               "lineup_slot": "DEF",
               "injury_status": null,
               "injured": false,
@@ -5965,11 +5976,11 @@
           "is_me": false,
           "roster": [
             {
-              "player_id": "40030",
-              "player_key": "470.p.40030",
-              "name": "C.J. Stroud",
+              "player_id": "30123",
+              "player_key": "470.p.30123",
+              "name": "Patrick Mahomes",
               "position": "QB",
-              "pro_team": "Hou",
+              "pro_team": "KC",
               "lineup_slot": "QB",
               "injury_status": null,
               "injured": false,
@@ -5987,14 +5998,14 @@
               "percent_owned": null
             },
             {
-              "player_id": "34107",
-              "player_key": "470.p.34107",
-              "name": "Tyler Allgeier",
+              "player_id": "41900",
+              "player_key": "470.p.41900",
+              "name": "Bhayshul Tuten",
               "position": "RB",
-              "pro_team": "Ari",
+              "pro_team": "Jax",
               "lineup_slot": "RB",
-              "injury_status": null,
-              "injured": false,
+              "injury_status": "Q",
+              "injured": true,
               "percent_owned": null
             },
             {
@@ -6053,14 +6064,25 @@
               "percent_owned": null
             },
             {
-              "player_id": "41900",
-              "player_key": "470.p.41900",
-              "name": "Bhayshul Tuten",
+              "player_id": "34107",
+              "player_key": "470.p.34107",
+              "name": "Tyler Allgeier",
               "position": "RB",
-              "pro_team": "Jax",
+              "pro_team": "Ari",
               "lineup_slot": "BN",
-              "injury_status": "Q",
-              "injured": true,
+              "injury_status": null,
+              "injured": false,
+              "percent_owned": null
+            },
+            {
+              "player_id": "40030",
+              "player_key": "470.p.40030",
+              "name": "C.J. Stroud",
+              "position": "QB",
+              "pro_team": "Hou",
+              "lineup_slot": "BN",
+              "injury_status": null,
+              "injured": false,
               "percent_owned": null
             },
             {
@@ -6069,17 +6091,6 @@
               "name": "Kyle Monangai",
               "position": "RB",
               "pro_team": "Chi",
-              "lineup_slot": "BN",
-              "injury_status": null,
-              "injured": false,
-              "percent_owned": null
-            },
-            {
-              "player_id": "30123",
-              "player_key": "470.p.30123",
-              "name": "Patrick Mahomes",
-              "position": "QB",
-              "pro_team": "KC",
               "lineup_slot": "BN",
               "injury_status": null,
               "injured": false,
@@ -6234,7 +6245,7 @@
           "position": "QB",
           "pro_team": "Cle",
           "lineup_slot": null,
-          "injury_status": "O",
+          "injury_status": "IR",
           "injured": true,
           "percent_owned": null
         },
@@ -6327,6 +6338,17 @@
           "percent_owned": null
         },
         {
+          "player_id": "100030",
+          "player_key": "470.p.100030",
+          "name": "Jaguars",
+          "position": "DEF",
+          "pro_team": "Jax",
+          "lineup_slot": null,
+          "injury_status": null,
+          "injured": false,
+          "percent_owned": null
+        },
+        {
           "player_id": "31838",
           "player_key": "470.p.31838",
           "name": "Daniel Jones",
@@ -6343,17 +6365,6 @@
           "name": "Packers",
           "position": "DEF",
           "pro_team": "GB",
-          "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
-          "percent_owned": null
-        },
-        {
-          "player_id": "100004",
-          "player_key": "470.p.100004",
-          "name": "Bengals",
-          "position": "DEF",
-          "pro_team": "Cin",
           "lineup_slot": null,
           "injury_status": null,
           "injured": false,
@@ -6635,6 +6646,28 @@
           "percent_owned": null
         },
         {
+          "player_id": "41902",
+          "player_key": "470.p.41902",
+          "name": "Woody Marks",
+          "position": "RB",
+          "pro_team": "Hou",
+          "lineup_slot": null,
+          "injury_status": null,
+          "injured": false,
+          "percent_owned": null
+        },
+        {
+          "player_id": "41087",
+          "player_key": "470.p.41087",
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "pro_team": "Dal",
+          "lineup_slot": null,
+          "injury_status": null,
+          "injured": false,
+          "percent_owned": null
+        },
+        {
           "player_id": "100010",
           "player_key": "470.p.100010",
           "name": "Titans",
@@ -6663,8 +6696,8 @@
           "position": "QB",
           "pro_team": "Sea",
           "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
+          "injury_status": "IR",
+          "injured": true,
           "percent_owned": null
         },
         {
@@ -6673,17 +6706,6 @@
           "name": "Malachi Fields",
           "position": "WR",
           "pro_team": "NYG",
-          "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
-          "percent_owned": null
-        },
-        {
-          "player_id": "40048",
-          "player_key": "470.p.40048",
-          "name": "Dalton Kincaid",
-          "position": "TE",
-          "pro_team": "Buf",
           "lineup_slot": null,
           "injury_status": null,
           "injured": false,
@@ -6707,7 +6729,7 @@
           "position": "WR",
           "pro_team": "Mia",
           "lineup_slot": null,
-          "injury_status": "O",
+          "injury_status": "IR",
           "injured": true,
           "percent_owned": null
         },
@@ -6888,33 +6910,11 @@
           "percent_owned": null
         },
         {
-          "player_id": "41060",
-          "player_key": "470.p.41060",
-          "name": "Joe Milton",
-          "position": "QB",
-          "pro_team": "Phi",
-          "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
-          "percent_owned": null
-        },
-        {
           "player_id": "42623",
           "player_key": "470.p.42623",
           "name": "Fernando Mendoza",
           "position": "QB",
           "pro_team": "LV",
-          "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
-          "percent_owned": null
-        },
-        {
-          "player_id": "33392",
-          "player_key": "470.p.33392",
-          "name": "Kyle Pitts Sr.",
-          "position": "TE",
-          "pro_team": "Atl",
           "lineup_slot": null,
           "injury_status": null,
           "injured": false,
@@ -7158,8 +7158,8 @@
           "position": "WR",
           "pro_team": "Was",
           "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
+          "injury_status": "Q",
+          "injured": true,
           "percent_owned": null
         },
         {
@@ -7262,6 +7262,17 @@
           "percent_owned": null
         },
         {
+          "player_id": "31056",
+          "player_key": "470.p.31056",
+          "name": "Mark Andrews",
+          "position": "TE",
+          "pro_team": "Bal",
+          "lineup_slot": null,
+          "injury_status": null,
+          "injured": false,
+          "percent_owned": null
+        },
+        {
           "player_id": "42919",
           "player_key": "470.p.42919",
           "name": "Jalon Daniels",
@@ -7333,28 +7344,6 @@
           "name": "Tez Johnson",
           "position": "WR",
           "pro_team": "TB",
-          "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
-          "percent_owned": null
-        },
-        {
-          "player_id": "42654",
-          "player_key": "470.p.42654",
-          "name": "Jadarian Price",
-          "position": "RB",
-          "pro_team": "Sea",
-          "lineup_slot": null,
-          "injury_status": null,
-          "injured": false,
-          "percent_owned": null
-        },
-        {
-          "player_id": "42035",
-          "player_key": "470.p.42035",
-          "name": "Konata Mumpfield",
-          "position": "WR",
-          "pro_team": "LAR",
           "lineup_slot": null,
           "injury_status": null,
           "injured": false,
@@ -7707,6 +7696,17 @@
           "name": "Myles Price",
           "position": "WR",
           "pro_team": "Min",
+          "lineup_slot": null,
+          "injury_status": null,
+          "injured": false,
+          "percent_owned": null
+        },
+        {
+          "player_id": "41903",
+          "player_key": "470.p.41903",
+          "name": "Chimere Dike",
+          "position": "WR",
+          "pro_team": "Ten",
           "lineup_slot": null,
           "injury_status": null,
           "injured": false,
@@ -8356,6 +8356,17 @@
           "name": "Jalen Tolbert",
           "position": "WR",
           "pro_team": "Mia",
+          "lineup_slot": null,
+          "injury_status": null,
+          "injured": false,
+          "percent_owned": null
+        },
+        {
+          "player_id": "41994",
+          "player_key": "470.p.41994",
+          "name": "Gavin Bartholomew",
+          "position": "TE",
+          "pro_team": "Min",
           "lineup_slot": null,
           "injury_status": null,
           "injured": false,

@@ -1,16 +1,9 @@
 {
  "year": 2026,
- "generated": "2026-12-01T13:03:47.574709+00:00",
+ "generated": "2026-12-02T11:30:55.711953+00:00",
  "source": "ESPN fantasy API, kona_playercard (player.injuryDetails.expectedReturnDate)",
  "pool_size": 1006,
  "injuries": [
-  {
-   "id": 4596602,
-   "name": "Brashard Smith",
-   "pos": "RB",
-   "status": "INJURY_RESERVE",
-   "ret": "2026-12-03"
-  },
   {
    "id": 5082630,
    "name": "Jalen Royals",
@@ -565,16 +558,16 @@
    "ret": "2026-12-06"
   },
   {
-   "id": 3916587,
-   "name": "Tyler Mabry",
-   "pos": "TE",
+   "id": 4567156,
+   "name": "Treylon Burks",
+   "pos": "WR",
    "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
   {
-   "id": 4360689,
-   "name": "Tyler Shough",
-   "pos": "QB",
+   "id": 3916587,
+   "name": "Tyler Mabry",
+   "pos": "TE",
    "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
@@ -633,6 +626,13 @@
    "pos": "WR",
    "status": "QUESTIONABLE",
    "ret": "2026-12-07"
+  },
+  {
+   "id": 4596602,
+   "name": "Brashard Smith",
+   "pos": "RB",
+   "status": "INJURY_RESERVE",
+   "ret": "2026-12-13"
   },
   {
    "id": 4241474,
@@ -901,6 +901,20 @@
    "ret": "2027-01-03"
   },
   {
+   "id": 3924327,
+   "name": "Drew Lock",
+   "pos": "QB",
+   "status": "INJURY_RESERVE",
+   "ret": "2027-01-03"
+  },
+  {
+   "id": 4360689,
+   "name": "Tyler Shough",
+   "pos": "QB",
+   "status": "OUT",
+   "ret": "2027-01-03"
+  },
+  {
    "id": 4360078,
    "name": "Alec Pierce",
    "pos": "WR",
@@ -1009,7 +1023,7 @@
    "id": 3122840,
    "name": "Deshaun Watson",
    "pos": "QB",
-   "status": "OUT",
+   "status": "INJURY_RESERVE",
    "ret": "2027-02-15"
   },
   {
@@ -1184,7 +1198,7 @@
    "id": 4569603,
    "name": "Malik Washington",
    "pos": "WR",
-   "status": "OUT",
+   "status": "INJURY_RESERVE",
    "ret": "2027-02-15"
   },
   {
