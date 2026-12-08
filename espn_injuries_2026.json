@@ -1,37 +1,9 @@
 {
  "year": 2026,
- "generated": "2026-12-02T12:43:55.256427+00:00",
+ "generated": "2026-12-08T12:14:36.566091+00:00",
  "source": "ESPN fantasy API, kona_playercard (player.injuryDetails.expectedReturnDate)",
- "pool_size": 1006,
+ "pool_size": 1009,
  "injuries": [
-  {
-   "id": 5082630,
-   "name": "Jalen Royals",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-03"
-  },
-  {
-   "id": 4430737,
-   "name": "Kyren Williams",
-   "pos": "RB",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-03"
-  },
-  {
-   "id": 2573401,
-   "name": "Tyler Higbee",
-   "pos": "TE",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-03"
-  },
-  {
-   "id": 3917668,
-   "name": "Alec Ingold",
-   "pos": "RB",
-   "status": "INJURY_RESERVE",
-   "ret": "2026-12-06"
-  },
   {
    "id": 3886809,
    "name": "Andre Baccellia",
@@ -47,93 +19,9 @@
    "ret": "2026-12-06"
   },
   {
-   "id": 5081432,
-   "name": "Antonio Williams",
-   "pos": "WR",
-   "status": "DOUBTFUL",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4427728,
-   "name": "Bam Knight",
-   "pos": "RB",
-   "status": "DOUBTFUL",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4882093,
-   "name": "Bhayshul Tuten",
-   "pos": "RB",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4685553,
-   "name": "Brenen Thompson",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4430539,
-   "name": "Brenton Strange",
-   "pos": "TE",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4362504,
-   "name": "Brevin Jordan",
-   "pos": "TE",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4373273,
-   "name": "British Brooks",
-   "pos": "RB",
-   "status": "INJURY_RESERVE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4361741,
-   "name": "Brock Purdy",
-   "pos": "QB",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
    "id": 4362227,
    "name": "Bryce Ford-Wheaton",
    "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4432208,
-   "name": "Caleb Lohner",
-   "pos": "TE",
-   "status": "INJURY_RESERVE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4431611,
-   "name": "Caleb Williams",
-   "pos": "QB",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4696981,
-   "name": "Cam Skattebo",
-   "pos": "RB",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4430841,
-   "name": "Carson Beck",
-   "pos": "QB",
    "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
@@ -159,20 +47,6 @@
    "ret": "2026-12-06"
   },
   {
-   "id": 3895856,
-   "name": "Christian Kirk",
-   "pos": "WR",
-   "status": "INJURY_RESERVE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4248528,
-   "name": "Christian Watson",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
    "id": 4567216,
    "name": "D.J. Williams",
    "pos": "RB",
@@ -183,13 +57,6 @@
    "id": 4036211,
    "name": "DJ Turner",
    "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 3121023,
-   "name": "Dallas Goedert",
-   "pos": "TE",
    "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
@@ -210,41 +77,6 @@
   {
    "id": 3127306,
    "name": "Dante Pettis",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4241478,
-   "name": "DeVonta Smith",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 3126486,
-   "name": "Deebo Samuel Sr.",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4832846,
-   "name": "Demond Claiborne",
-   "pos": "RB",
-   "status": "INJURY_RESERVE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4832800,
-   "name": "Denzel Boston",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4362477,
-   "name": "Derius Davis",
    "pos": "WR",
    "status": "QUESTIONABLE",
    "ret": "2026-12-06"
@@ -271,45 +103,10 @@
    "ret": "2026-12-06"
   },
   {
-   "id": 4699354,
-   "name": "Harrison Wallace III",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4240573,
-   "name": "Ihmir Smith-Marsette",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4372561,
-   "name": "Isaac Guerendo",
-   "pos": "RB",
-   "status": "OUT",
-   "ret": "2026-12-06"
-  },
-  {
    "id": 4431506,
    "name": "Ja'Corey Brooks",
    "pos": "WR",
    "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4361409,
-   "name": "Jahan Dotson",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4430834,
-   "name": "Jalen McMillan",
-   "pos": "WR",
-   "status": "INJURY_RESERVE",
    "ret": "2026-12-06"
   },
   {
@@ -327,104 +124,6 @@
    "ret": "2026-12-06"
   },
   {
-   "id": 4430681,
-   "name": "Jared Wayne",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4870808,
-   "name": "Jeremiyah Love",
-   "pos": "RB",
-   "status": "INJURY_RESERVE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 3915511,
-   "name": "Joe Burrow",
-   "pos": "QB",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4565859,
-   "name": "Joe Royer",
-   "pos": "TE",
-   "status": "OUT",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4678008,
-   "name": "Jonathon Brooks",
-   "pos": "RB",
-   "status": "INJURY_RESERVE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4429205,
-   "name": "Jordan Addison",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4431466,
-   "name": "Jordan Watkins",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4047365,
-   "name": "Josh Jacobs",
-   "pos": "RB",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4242433,
-   "name": "Joshua Palmer",
-   "pos": "WR",
-   "status": "INJURY_RESERVE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4038941,
-   "name": "Justin Herbert",
-   "pos": "QB",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 3929645,
-   "name": "Juwan Johnson",
-   "pos": "TE",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4429022,
-   "name": "Kayshon Boutte",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4596334,
-   "name": "Keaton Mitchell",
-   "pos": "RB",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4371733,
-   "name": "Kenny Gainwell",
-   "pos": "RB",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
    "id": 4044144,
    "name": "Kenny Yeboah",
    "pos": "TE",
@@ -432,50 +131,8 @@
    "ret": "2026-12-06"
   },
   {
-   "id": 4430968,
-   "name": "Kimani Vidal",
-   "pos": "RB",
-   "status": "DOUBTFUL",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4426948,
-   "name": "Luke McCaffrey",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 2991662,
-   "name": "Mack Hollins",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4613104,
-   "name": "Malachi Corley",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4573697,
-   "name": "Mason Tipton",
-   "pos": "WR",
-   "status": "OUT",
-   "ret": "2026-12-06"
-  },
-  {
    "id": 4360174,
    "name": "Michael Woods II",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4432620,
-   "name": "Parker Washington",
    "pos": "WR",
    "status": "QUESTIONABLE",
    "ret": "2026-12-06"
@@ -488,36 +145,8 @@
    "ret": "2026-12-06"
   },
   {
-   "id": 4568490,
-   "name": "RJ Harvey",
-   "pos": "RB",
-   "status": "INJURY_RESERVE",
-   "ret": "2026-12-06"
-  },
-  {
    "id": 4259308,
    "name": "Raheem Blackshear",
-   "pos": "RB",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4361432,
-   "name": "Romeo Doubs",
-   "pos": "WR",
-   "status": "INJURY_RESERVE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4426386,
-   "name": "Roschon Johnson",
-   "pos": "RB",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 3929630,
-   "name": "Saquon Barkley",
    "pos": "RB",
    "status": "QUESTIONABLE",
    "ret": "2026-12-06"
@@ -526,41 +155,6 @@
    "id": 4608362,
    "name": "Shane Zylstra",
    "pos": "TE",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4429013,
-   "name": "Tank Bigsby",
-   "pos": "RB",
-   "status": "INJURY_RESERVE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4239993,
-   "name": "Tee Higgins",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4696700,
-   "name": "Tip Reiman",
-   "pos": "TE",
-   "status": "OUT",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4383351,
-   "name": "Trey Lance",
-   "pos": "QB",
-   "status": "INJURY_RESERVE",
-   "ret": "2026-12-06"
-  },
-  {
-   "id": 4567156,
-   "name": "Treylon Burks",
-   "pos": "WR",
    "status": "QUESTIONABLE",
    "ret": "2026-12-06"
   },
@@ -579,13 +173,6 @@
    "ret": "2026-12-06"
   },
   {
-   "id": 4360516,
-   "name": "Tyrone Tracy Jr.",
-   "pos": "RB",
-   "status": "INJURY_RESERVE",
-   "ret": "2026-12-06"
-  },
-  {
    "id": 3127292,
    "name": "Will Dissly",
    "pos": "TE",
@@ -600,13 +187,6 @@
    "ret": "2026-12-06"
   },
   {
-   "id": 4870612,
-   "name": "Zachariah Branch",
-   "pos": "WR",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-06"
-  },
-  {
    "id": 4035676,
    "name": "Zack Moss",
    "pos": "RB",
@@ -614,18 +194,60 @@
    "ret": "2026-12-06"
   },
   {
-   "id": 4242355,
-   "name": "Jake Ferguson",
-   "pos": "TE",
-   "status": "QUESTIONABLE",
-   "ret": "2026-12-07"
-  },
-  {
-   "id": 4426485,
-   "name": "Jonathan Mingo",
+   "id": 4427095,
+   "name": "DeMario Douglas",
    "pos": "WR",
    "status": "QUESTIONABLE",
-   "ret": "2026-12-07"
+   "ret": "2026-12-10"
+  },
+  {
+   "id": 4429205,
+   "name": "Jordan Addison",
+   "pos": "WR",
+   "status": "QUESTIONABLE",
+   "ret": "2026-12-10"
+  },
+  {
+   "id": 4430656,
+   "name": "Myles Price",
+   "pos": "WR",
+   "status": "OUT",
+   "ret": "2026-12-10"
+  },
+  {
+   "id": 4039505,
+   "name": "Reggie Gilliam",
+   "pos": "RB",
+   "status": "QUESTIONABLE",
+   "ret": "2026-12-10"
+  },
+  {
+   "id": 3917668,
+   "name": "Alec Ingold",
+   "pos": "RB",
+   "status": "INJURY_RESERVE",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 3043275,
+   "name": "Austin Hooper",
+   "pos": "TE",
+   "status": "QUESTIONABLE",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4698597,
+   "name": "Barion Brown",
+   "pos": "WR",
+   "status": "DOUBTFUL",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4431210,
+   "name": "Beaux Collins",
+   "pos": "WR",
+   "status": "QUESTIONABLE",
+   "ret": "2026-12-13"
   },
   {
    "id": 4596602,
@@ -642,9 +264,44 @@
    "ret": "2026-12-13"
   },
   {
+   "id": 4373273,
+   "name": "British Brooks",
+   "pos": "RB",
+   "status": "INJURY_RESERVE",
+   "ret": "2026-12-13"
+  },
+  {
    "id": 4432665,
    "name": "Brock Bowers",
    "pos": "TE",
+   "status": "OUT",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 5081999,
+   "name": "CJ Donaldson",
+   "pos": "RB",
+   "status": "QUESTIONABLE",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4432208,
+   "name": "Caleb Lohner",
+   "pos": "TE",
+   "status": "INJURY_RESERVE",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4431611,
+   "name": "Caleb Williams",
+   "pos": "QB",
+   "status": "QUESTIONABLE",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4696981,
+   "name": "Cam Skattebo",
+   "pos": "RB",
    "status": "OUT",
    "ret": "2026-12-13"
   },
@@ -656,17 +313,17 @@
    "ret": "2026-12-13"
   },
   {
-   "id": 16800,
-   "name": "Davante Adams",
+   "id": 3895856,
+   "name": "Christian Kirk",
    "pos": "WR",
    "status": "INJURY_RESERVE",
    "ret": "2026-12-13"
   },
   {
-   "id": 4710714,
-   "name": "De'Zhaun Stribling",
-   "pos": "WR",
-   "status": "INJURY_RESERVE",
+   "id": 3121023,
+   "name": "Dallas Goedert",
+   "pos": "TE",
+   "status": "OUT",
    "ret": "2026-12-13"
   },
   {
@@ -677,10 +334,17 @@
    "ret": "2026-12-13"
   },
   {
-   "id": 4361577,
-   "name": "Dyami Brown",
+   "id": 3126486,
+   "name": "Deebo Samuel Sr.",
    "pos": "WR",
-   "status": "INJURY_RESERVE",
+   "status": "OUT",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4362477,
+   "name": "Derius Davis",
+   "pos": "WR",
+   "status": "OUT",
    "ret": "2026-12-13"
   },
   {
@@ -698,10 +362,52 @@
    "ret": "2026-12-13"
   },
   {
+   "id": 4372561,
+   "name": "Isaac Guerendo",
+   "pos": "RB",
+   "status": "OUT",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4361529,
+   "name": "Isiah Pacheco",
+   "pos": "RB",
+   "status": "INJURY_RESERVE",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4361409,
+   "name": "Jahan Dotson",
+   "pos": "WR",
+   "status": "OUT",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4429795,
+   "name": "Jahmyr Gibbs",
+   "pos": "RB",
+   "status": "QUESTIONABLE",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4430681,
+   "name": "Jared Wayne",
+   "pos": "WR",
+   "status": "OUT",
+   "ret": "2026-12-13"
+  },
+  {
    "id": 4429939,
    "name": "Jawhar Jordan",
    "pos": "RB",
    "status": "OUT",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4426348,
+   "name": "Jayden Daniels",
+   "pos": "QB",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-13"
   },
   {
@@ -712,10 +418,87 @@
    "ret": "2026-12-13"
   },
   {
+   "id": 4242433,
+   "name": "Joshua Palmer",
+   "pos": "WR",
+   "status": "INJURY_RESERVE",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4429022,
+   "name": "Kayshon Boutte",
+   "pos": "WR",
+   "status": "OUT",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4430968,
+   "name": "Kimani Vidal",
+   "pos": "RB",
+   "status": "OUT",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4430737,
+   "name": "Kyren Williams",
+   "pos": "RB",
+   "status": "QUESTIONABLE",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4426948,
+   "name": "Luke McCaffrey",
+   "pos": "WR",
+   "status": "OUT",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4613104,
+   "name": "Malachi Corley",
+   "pos": "WR",
+   "status": "OUT",
+   "ret": "2026-12-13"
+  },
+  {
    "id": 4242512,
    "name": "Malik Willis",
    "pos": "QB",
    "status": "INJURY_RESERVE",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4573697,
+   "name": "Mason Tipton",
+   "pos": "WR",
+   "status": "OUT",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 12483,
+   "name": "Matthew Stafford",
+   "pos": "QB",
+   "status": "QUESTIONABLE",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 3059989,
+   "name": "Nick Mullens",
+   "pos": "QB",
+   "status": "OUT",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4372716,
+   "name": "Nikko Remigio",
+   "pos": "WR",
+   "status": "OUT",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4711533,
+   "name": "Ollie Gordon II",
+   "pos": "RB",
+   "status": "QUESTIONABLE",
    "ret": "2026-12-13"
   },
   {
@@ -740,6 +523,13 @@
    "ret": "2026-12-13"
   },
   {
+   "id": 4429013,
+   "name": "Tank Bigsby",
+   "pos": "RB",
+   "status": "INJURY_RESERVE",
+   "ret": "2026-12-13"
+  },
+  {
    "id": 4384171,
    "name": "Tanner McLachlan",
    "pos": "TE",
@@ -747,10 +537,31 @@
    "ret": "2026-12-13"
   },
   {
+   "id": 4239993,
+   "name": "Tee Higgins",
+   "pos": "WR",
+   "status": "OUT",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4383351,
+   "name": "Trey Lance",
+   "pos": "QB",
+   "status": "INJURY_RESERVE",
+   "ret": "2026-12-13"
+  },
+  {
    "id": 3116406,
    "name": "Tyreek Hill",
    "pos": "WR",
    "status": "QUESTIONABLE",
+   "ret": "2026-12-13"
+  },
+  {
+   "id": 4360516,
+   "name": "Tyrone Tracy Jr.",
+   "pos": "RB",
+   "status": "INJURY_RESERVE",
    "ret": "2026-12-13"
   },
   {
@@ -768,6 +579,41 @@
    "ret": "2026-12-13"
   },
   {
+   "id": 4882093,
+   "name": "Bhayshul Tuten",
+   "pos": "RB",
+   "status": "OUT",
+   "ret": "2026-12-14"
+  },
+  {
+   "id": 4430539,
+   "name": "Brenton Strange",
+   "pos": "TE",
+   "status": "OUT",
+   "ret": "2026-12-14"
+  },
+  {
+   "id": 4432620,
+   "name": "Parker Washington",
+   "pos": "WR",
+   "status": "OUT",
+   "ret": "2026-12-14"
+  },
+  {
+   "id": 4038815,
+   "name": "Rico Dowdle",
+   "pos": "RB",
+   "status": "QUESTIONABLE",
+   "ret": "2026-12-14"
+  },
+  {
+   "id": 4723086,
+   "name": "Colston Loveland",
+   "pos": "TE",
+   "status": "OUT",
+   "ret": "2026-12-19"
+  },
+  {
    "id": 4428850,
    "name": "Dontayvion Wicks",
    "pos": "WR",
@@ -775,10 +621,73 @@
    "ret": "2026-12-19"
   },
   {
+   "id": 5081432,
+   "name": "Antonio Williams",
+   "pos": "WR",
+   "status": "OUT",
+   "ret": "2026-12-20"
+  },
+  {
+   "id": 4427728,
+   "name": "Bam Knight",
+   "pos": "RB",
+   "status": "OUT",
+   "ret": "2026-12-20"
+  },
+  {
+   "id": 4430841,
+   "name": "Carson Beck",
+   "pos": "QB",
+   "status": "OUT",
+   "ret": "2026-12-20"
+  },
+  {
+   "id": 16800,
+   "name": "Davante Adams",
+   "pos": "WR",
+   "status": "INJURY_RESERVE",
+   "ret": "2026-12-20"
+  },
+  {
+   "id": 4832846,
+   "name": "Demond Claiborne",
+   "pos": "RB",
+   "status": "INJURY_RESERVE",
+   "ret": "2026-12-20"
+  },
+  {
+   "id": 4242355,
+   "name": "Jake Ferguson",
+   "pos": "TE",
+   "status": "OUT",
+   "ret": "2026-12-20"
+  },
+  {
    "id": 3045147,
    "name": "James Conner",
    "pos": "RB",
    "status": "INJURY_RESERVE",
+   "ret": "2026-12-20"
+  },
+  {
+   "id": 4870808,
+   "name": "Jeremiyah Love",
+   "pos": "RB",
+   "status": "INJURY_RESERVE",
+   "ret": "2026-12-20"
+  },
+  {
+   "id": 4565859,
+   "name": "Joe Royer",
+   "pos": "TE",
+   "status": "OUT",
+   "ret": "2026-12-20"
+  },
+  {
+   "id": 4426485,
+   "name": "Jonathan Mingo",
+   "pos": "WR",
+   "status": "OUT",
    "ret": "2026-12-20"
   },
   {
@@ -796,6 +705,13 @@
    "ret": "2026-12-20"
   },
   {
+   "id": 3676833,
+   "name": "KaVontae Turpin",
+   "pos": "WR",
+   "status": "OUT",
+   "ret": "2026-12-20"
+  },
+  {
    "id": 2515270,
    "name": "Michael Burton",
    "pos": "RB",
@@ -803,10 +719,31 @@
    "ret": "2026-12-20"
   },
   {
+   "id": 4360423,
+   "name": "Michael Penix Jr.",
+   "pos": "QB",
+   "status": "OUT",
+   "ret": "2026-12-20"
+  },
+  {
    "id": 2998565,
    "name": "Mo Alie-Cox",
    "pos": "TE",
    "status": "INJURY_RESERVE",
+   "ret": "2026-12-20"
+  },
+  {
+   "id": 4714379,
+   "name": "Seydou Traore",
+   "pos": "TE",
+   "status": "OUT",
+   "ret": "2026-12-20"
+  },
+  {
+   "id": 4696700,
+   "name": "Tip Reiman",
+   "pos": "TE",
+   "status": "OUT",
    "ret": "2026-12-20"
   },
   {
@@ -838,13 +775,6 @@
    "ret": "2026-12-21"
   },
   {
-   "id": 4723086,
-   "name": "Colston Loveland",
-   "pos": "TE",
-   "status": "OUT",
-   "ret": "2026-12-25"
-  },
-  {
    "id": 4429835,
    "name": "George Holani",
    "pos": "RB",
@@ -873,6 +803,13 @@
    "ret": "2026-12-27"
   },
   {
+   "id": 4710714,
+   "name": "De'Zhaun Stribling",
+   "pos": "WR",
+   "status": "INJURY_RESERVE",
+   "ret": "2026-12-27"
+  },
+  {
    "id": 4431452,
    "name": "Drake Maye",
    "pos": "QB",
@@ -887,11 +824,25 @@
    "ret": "2026-12-27"
   },
   {
-   "id": 4361529,
-   "name": "Isiah Pacheco",
-   "pos": "RB",
+   "id": 4360689,
+   "name": "Tyler Shough",
+   "pos": "QB",
+   "status": "OUT",
+   "ret": "2026-12-27"
+  },
+  {
+   "id": 4360078,
+   "name": "Alec Pierce",
+   "pos": "WR",
    "status": "INJURY_RESERVE",
-   "ret": "2026-12-28"
+   "ret": "2027-01-03"
+  },
+  {
+   "id": 4685553,
+   "name": "Brenen Thompson",
+   "pos": "WR",
+   "status": "INJURY_RESERVE",
+   "ret": "2027-01-03"
   },
   {
    "id": 4426553,
@@ -901,25 +852,25 @@
    "ret": "2027-01-03"
   },
   {
-   "id": 3924327,
-   "name": "Drew Lock",
-   "pos": "QB",
-   "status": "INJURY_RESERVE",
-   "ret": "2027-01-03"
-  },
-  {
-   "id": 4360689,
-   "name": "Tyler Shough",
-   "pos": "QB",
-   "status": "OUT",
-   "ret": "2027-01-03"
-  },
-  {
-   "id": 4360078,
-   "name": "Alec Pierce",
+   "id": 5082630,
+   "name": "Jalen Royals",
    "pos": "WR",
    "status": "INJURY_RESERVE",
-   "ret": "2027-01-10"
+   "ret": "2027-01-03"
+  },
+  {
+   "id": 4371733,
+   "name": "Kenny Gainwell",
+   "pos": "RB",
+   "status": "INJURY_RESERVE",
+   "ret": "2027-01-03"
+  },
+  {
+   "id": 4430034,
+   "name": "Xavier Legette",
+   "pos": "WR",
+   "status": "INJURY_RESERVE",
+   "ret": "2027-01-03"
   },
   {
    "id": 4689114,
@@ -966,6 +917,13 @@
   {
    "id": 4243389,
    "name": "Calvin Austin III",
+   "pos": "WR",
+   "status": "INJURY_RESERVE",
+   "ret": "2027-02-15"
+  },
+  {
+   "id": 4431268,
+   "name": "Chimere Dike",
    "pos": "WR",
    "status": "INJURY_RESERVE",
    "ret": "2027-02-15"
@@ -1027,6 +985,13 @@
    "ret": "2027-02-15"
   },
   {
+   "id": 3924327,
+   "name": "Drew Lock",
+   "pos": "QB",
+   "status": "INJURY_RESERVE",
+   "ret": "2027-02-15"
+  },
+  {
    "id": 3052897,
    "name": "Durham Smythe",
    "pos": "TE",
@@ -1073,6 +1038,13 @@
    "name": "Jacoby Jones",
    "pos": "WR",
    "status": "INJURY_RESERVE",
+   "ret": "2027-02-15"
+  },
+  {
+   "id": 4685512,
+   "name": "Jadarian Price",
+   "pos": "RB",
+   "status": "OUT",
    "ret": "2027-02-15"
   },
   {
