@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "generated": "2026-12-08T23:52:31.966647+00:00",
+ "generated": "2026-12-10T04:50:42.613260+00:00",
  "leagues": {
   "zimmer": {
    "platform": "espn",
@@ -13,23 +13,23 @@
      "team_name": "EVIL EMPIRE",
      "manager": "Zach Zimmer",
      "faab_spent": 70,
-     "waiver_rank": 9,
+     "waiver_rank": 7,
      "acquisitions": 33
     },
     "5": {
      "team_id": 5,
      "team_name": "Letter of the Day is \"TD\"",
      "manager": "Jim Young",
-     "faab_spent": 74,
-     "waiver_rank": 8,
-     "acquisitions": 23
+     "faab_spent": 75,
+     "waiver_rank": 11,
+     "acquisitions": 25
     },
     "6": {
      "team_id": 6,
      "team_name": "Ben Jarvis Green Ellis LLP",
      "manager": "Matthew Letten",
      "faab_spent": 65,
-     "waiver_rank": 6,
+     "waiver_rank": 5,
      "acquisitions": 13
     },
     "7": {
@@ -46,7 +46,7 @@
      "manager": "Andrew Piotrowski",
      "faab_spent": 11,
      "waiver_rank": 4,
-     "acquisitions": 18
+     "acquisitions": 19
     },
     "11": {
      "team_id": 11,
@@ -54,7 +54,7 @@
      "manager": "Dan Beringer",
      "faab_spent": 100,
      "waiver_rank": 12,
-     "acquisitions": 37
+     "acquisitions": 41
     },
     "14": {
      "team_id": 14,
@@ -77,31 +77,31 @@
      "team_name": "TEXAS CHUPACABRAS",
      "manager": "Pablo De Luna",
      "faab_spent": 45,
-     "waiver_rank": 10,
+     "waiver_rank": 8,
      "acquisitions": 14
     },
     "18": {
      "team_id": 18,
      "team_name": "Elements of  Intrigue",
      "manager": "sean mullins",
-     "faab_spent": 62,
-     "waiver_rank": 11,
-     "acquisitions": 31
+     "faab_spent": 68,
+     "waiver_rank": 10,
+     "acquisitions": 34
     },
     "19": {
      "team_id": 19,
      "team_name": "Maryland Menace",
      "manager": "Matt McKenna",
-     "faab_spent": 17,
-     "waiver_rank": 5,
-     "acquisitions": 20
+     "faab_spent": 22,
+     "waiver_rank": 9,
+     "acquisitions": 21
     },
     "20": {
      "team_id": 20,
      "team_name": "Dangerous  Nights Crew",
      "manager": "Sean Wilkinson",
      "faab_spent": 17,
-     "waiver_rank": 7,
+     "waiver_rank": 6,
      "acquisitions": 10
     }
    },
@@ -4647,6 +4647,196 @@
      "drop": {
       "id": 4431545,
       "name": "Will Shipley"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796808265381,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 18,
+     "bid": 4,
+     "add": {
+      "id": 4723820,
+      "name": "Omar Cooper Jr.",
+      "position": "WR"
+     },
+     "drop": {
+      "id": 4870795,
+      "name": "Makai Lemon"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796808265382,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 11,
+     "bid": 0,
+     "add": {
+      "id": -16008,
+      "name": "Lions D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": -16023,
+      "name": "Steelers D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796808265382,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 11,
+     "bid": 0,
+     "add": {
+      "id": 4243331,
+      "name": "Cade Otton",
+      "position": "TE"
+     },
+     "drop": {
+      "id": 4367209,
+      "name": "Greg Dulcich"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796808265382,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 11,
+     "bid": 0,
+     "add": {
+      "id": 4432762,
+      "name": "Shedeur Sanders",
+      "position": "QB"
+     },
+     "drop": {
+      "id": 3912547,
+      "name": "Sam Darnold"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796778530213,
+     "type": "WAIVER",
+     "status": "PENDING",
+     "won": false,
+     "team_id": 18,
+     "bid": 4,
+     "add": {
+      "id": 4723820,
+      "name": "Omar Cooper Jr.",
+      "position": "WR"
+     },
+     "drop": {
+      "id": 4870795,
+      "name": "Makai Lemon"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796808265380,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 19,
+     "bid": 5,
+     "add": {
+      "id": -16012,
+      "name": "Chiefs D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": 3116164,
+      "name": "Mike Gesicki"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796808265382,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 5,
+     "bid": 1,
+     "add": {
+      "id": 4883647,
+      "name": "Elic Ayomanor",
+      "position": "WR"
+     },
+     "drop": {
+      "id": 4431545,
+      "name": "Will Shipley"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796778433532,
+     "type": "WAIVER",
+     "status": "PENDING",
+     "won": false,
+     "team_id": 18,
+     "bid": 2,
+     "add": {
+      "id": 4241474,
+      "name": "Brian Robinson Jr.",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 2977187,
+      "name": "Cooper Kupp"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796808265381,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 18,
+     "bid": 2,
+     "add": {
+      "id": 4241474,
+      "name": "Brian Robinson Jr.",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 2977187,
+      "name": "Cooper Kupp"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796808265382,
+     "type": "WAIVER",
+     "status": "FAILED_INVALIDPLAYERSOURCE",
+     "won": false,
+     "team_id": 11,
+     "bid": 0,
+     "add": {
+      "id": -16012,
+      "name": "Chiefs D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": -16023,
+      "name": "Steelers D/ST"
      }
     },
     {
@@ -11585,16 +11775,16 @@
      "team_name": "Mike D",
      "manager": "Michael Dendinger",
      "faab_spent": 0,
-     "waiver_rank": 11,
-     "acquisitions": 5
+     "waiver_rank": 10,
+     "acquisitions": 6
     },
     "2": {
      "team_id": 2,
      "team_name": "Dayton's Daring Team",
      "manager": "Dayton Paul",
      "faab_spent": 0,
-     "waiver_rank": 10,
-     "acquisitions": 15
+     "waiver_rank": 11,
+     "acquisitions": 17
     },
     "3": {
      "team_id": 3,
@@ -11626,7 +11816,7 @@
      "manager": "Nick Hansen",
      "faab_spent": 0,
      "waiver_rank": 7,
-     "acquisitions": 19
+     "acquisitions": 20
     },
     "7": {
      "team_id": 7,
@@ -11650,7 +11840,7 @@
      "manager": "Jordan Miller",
      "faab_spent": 0,
      "waiver_rank": 12,
-     "acquisitions": 18
+     "acquisitions": 20
     },
     "10": {
      "team_id": 10,
@@ -14989,6 +15179,120 @@
      "drop": {
       "id": 4569559,
       "name": "Devaughn Vele"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796807857154,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 2,
+     "bid": 0,
+     "add": {
+      "id": 4249087,
+      "name": "Matt Gay",
+      "position": "K"
+     },
+     "drop": {
+      "id": 4360234,
+      "name": "Evan McPherson"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796807857154,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 9,
+     "bid": 0,
+     "add": {
+      "id": 4600981,
+      "name": "Pat Bryant",
+      "position": "WR"
+     },
+     "drop": {
+      "id": 4710855,
+      "name": "Konata Mumpfield"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796807857155,
+     "type": "WAIVER",
+     "status": "FAILED_INVALIDPLAYERSOURCE",
+     "won": false,
+     "team_id": 9,
+     "bid": 0,
+     "add": {
+      "id": -16005,
+      "name": "Browns D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": -16008,
+      "name": "Lions D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796807857153,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 2,
+     "bid": 0,
+     "add": {
+      "id": -16005,
+      "name": "Browns D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": -16021,
+      "name": "Eagles D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796807857154,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 1,
+     "bid": 0,
+     "add": {
+      "id": 4360698,
+      "name": "Joe Milton III",
+      "position": "QB"
+     },
+     "drop": {
+      "id": 4569587,
+      "name": "Wan'Dale Robinson"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796807857154,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 9,
+     "bid": 0,
+     "add": {
+      "id": 4432762,
+      "name": "Shedeur Sanders",
+      "position": "QB"
+     },
+     "drop": {
+      "id": 5081335,
+      "name": "Drew Stevens"
      }
     }
    ]
