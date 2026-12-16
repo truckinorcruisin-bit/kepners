@@ -1,12 +1,12 @@
 {
  "year": 2026,
- "generated": "2026-12-10T04:50:42.613260+00:00",
+ "generated": "2026-12-16T06:16:26.596233+00:00",
  "leagues": {
   "zimmer": {
    "platform": "espn",
    "faab": true,
    "budget": 100,
-   "currentWeek": 14,
+   "currentWeek": 15,
    "teams": {
     "1": {
      "team_id": 1,
@@ -22,13 +22,13 @@
      "manager": "Jim Young",
      "faab_spent": 75,
      "waiver_rank": 11,
-     "acquisitions": 25
+     "acquisitions": 27
     },
     "6": {
      "team_id": 6,
      "team_name": "Ben Jarvis Green Ellis LLP",
      "manager": "Matthew Letten",
-     "faab_spent": 65,
+     "faab_spent": 100,
      "waiver_rank": 5,
      "acquisitions": 13
     },
@@ -36,7 +36,7 @@
      "team_id": 7,
      "team_name": "D'Quan's Friend",
      "manager": "Oliver Reed",
-     "faab_spent": 0,
+     "faab_spent": 100,
      "waiver_rank": 1,
      "acquisitions": 4
     },
@@ -44,7 +44,7 @@
      "team_id": 10,
      "team_name": "The Fe-Brees Brothers",
      "manager": "Andrew Piotrowski",
-     "faab_spent": 11,
+     "faab_spent": 100,
      "waiver_rank": 4,
      "acquisitions": 19
     },
@@ -60,7 +60,7 @@
      "team_id": 14,
      "team_name": "Spokane Beers",
      "manager": "Cole Davis",
-     "faab_spent": 1,
+     "faab_spent": 100,
      "waiver_rank": 3,
      "acquisitions": 4
     },
@@ -68,9 +68,9 @@
      "team_id": 15,
      "team_name": "DA BEARS FORCE ONE",
      "manager": "Michael Violi",
-     "faab_spent": 0,
+     "faab_spent": 100,
      "waiver_rank": 2,
-     "acquisitions": 11
+     "acquisitions": 15
     },
     "16": {
      "team_id": 16,
@@ -84,9 +84,9 @@
      "team_id": 18,
      "team_name": "Elements of  Intrigue",
      "manager": "sean mullins",
-     "faab_spent": 68,
+     "faab_spent": 100,
      "waiver_rank": 10,
-     "acquisitions": 34
+     "acquisitions": 35
     },
     "19": {
      "team_id": 19,
@@ -11768,7 +11768,7 @@
    "platform": "espn",
    "faab": false,
    "budget": 100,
-   "currentWeek": 14,
+   "currentWeek": 15,
    "teams": {
     "1": {
      "team_id": 1,
@@ -11776,7 +11776,7 @@
      "manager": "Michael Dendinger",
      "faab_spent": 0,
      "waiver_rank": 10,
-     "acquisitions": 6
+     "acquisitions": 7
     },
     "2": {
      "team_id": 2,
@@ -11784,7 +11784,7 @@
      "manager": "Dayton Paul",
      "faab_spent": 0,
      "waiver_rank": 11,
-     "acquisitions": 17
+     "acquisitions": 19
     },
     "3": {
      "team_id": 3,
@@ -11799,15 +11799,15 @@
      "team_name": "Keith's Team",
      "manager": "Keith Quiring",
      "faab_spent": 0,
-     "waiver_rank": 8,
-     "acquisitions": 16
+     "waiver_rank": 9,
+     "acquisitions": 17
     },
     "5": {
      "team_id": 5,
      "team_name": "Go Pack Go",
      "manager": "Krenar Hazari",
      "faab_spent": 0,
-     "waiver_rank": 9,
+     "waiver_rank": 8,
      "acquisitions": 14
     },
     "6": {
@@ -11815,8 +11815,8 @@
      "team_name": "Team Hansen",
      "manager": "Nick Hansen",
      "faab_spent": 0,
-     "waiver_rank": 7,
-     "acquisitions": 20
+     "waiver_rank": 4,
+     "acquisitions": 21
     },
     "7": {
      "team_id": 7,
@@ -11831,7 +11831,7 @@
      "team_name": "Fantasy Baseball Team",
      "manager": "Eric Mathis",
      "faab_spent": 0,
-     "waiver_rank": 5,
+     "waiver_rank": 6,
      "acquisitions": 9
     },
     "9": {
@@ -11840,14 +11840,14 @@
      "manager": "Jordan Miller",
      "faab_spent": 0,
      "waiver_rank": 12,
-     "acquisitions": 20
+     "acquisitions": 21
     },
     "10": {
      "team_id": 10,
      "team_name": "1st and 11",
      "manager": "sean mullins",
      "faab_spent": 0,
-     "waiver_rank": 4,
+     "waiver_rank": 5,
      "acquisitions": 34
     },
     "11": {
@@ -11863,8 +11863,8 @@
      "team_name": "Nate's Nifty Team",
      "manager": "Nate Stephenson",
      "faab_spent": 0,
-     "waiver_rank": 6,
-     "acquisitions": 11
+     "waiver_rank": 7,
+     "acquisitions": 12
     }
    },
    "priorBudget": null,
@@ -15188,25 +15188,6 @@
      "type": "WAIVER",
      "status": "EXECUTED",
      "won": true,
-     "team_id": 2,
-     "bid": 0,
-     "add": {
-      "id": 4249087,
-      "name": "Matt Gay",
-      "position": "K"
-     },
-     "drop": {
-      "id": 4360234,
-      "name": "Evan McPherson"
-     }
-    },
-    {
-     "season": 2026,
-     "week": 14,
-     "date": 1796807857154,
-     "type": "WAIVER",
-     "status": "EXECUTED",
-     "won": true,
      "team_id": 9,
      "bid": 0,
      "add": {
@@ -15217,6 +15198,41 @@
      "drop": {
       "id": 4710855,
       "name": "Konata Mumpfield"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796889800152,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 6,
+     "bid": 0,
+     "add": {
+      "id": 4710855,
+      "name": "Konata Mumpfield",
+      "position": "WR"
+     },
+     "drop": null
+    },
+    {
+     "season": 2026,
+     "week": 14,
+     "date": 1796807857154,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 2,
+     "bid": 0,
+     "add": {
+      "id": 4249087,
+      "name": "Matt Gay",
+      "position": "K"
+     },
+     "drop": {
+      "id": 4360234,
+      "name": "Evan McPherson"
      }
     },
     {
