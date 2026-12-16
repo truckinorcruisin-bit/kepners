@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "generated_from": "2026-12-09T00:29:09.198478+00:00",
+ "generated_from": "2026-12-16T02:39:19.540231+00:00",
  "leagues": {
   "kepners": {
    "league_name": "Kepners Keepers",
@@ -17,106 +17,107 @@
     10,
     11,
     12,
-    13
+    13,
+    14
    ],
    "positions": {
     "QB": {
-     "league_avg_per_week": 18.59,
+     "league_avg_per_week": 18.64,
      "teams": [
       {
        "team_id": "9",
        "team": "Ranus The Hiddeer",
        "rank": 1,
-       "avg_per_week": 23.43,
-       "vs_league": 4.84,
+       "avg_per_week": 23.15,
+       "vs_league": 4.51,
        "weeks_leading": 4
-      },
-      {
-       "team_id": "12",
-       "team": "The Pickups",
-       "rank": 2,
-       "avg_per_week": 22.5,
-       "vs_league": 3.91,
-       "weeks_leading": 3
       },
       {
        "team_id": "11",
        "team": "The Herdsmen",
-       "rank": 3,
-       "avg_per_week": 21.64,
-       "vs_league": 3.05,
+       "rank": 2,
+       "avg_per_week": 22.19,
+       "vs_league": 3.55,
        "weeks_leading": 1
       },
       {
        "team_id": "4",
        "team": "Dad\u2019s To The Bone",
-       "rank": 4,
-       "avg_per_week": 20.96,
-       "vs_league": 2.37,
-       "weeks_leading": 1
+       "rank": 3,
+       "avg_per_week": 21.97,
+       "vs_league": 3.34,
+       "weeks_leading": 2
       },
       {
-       "team_id": "10",
-       "team": "Shaq List",
-       "rank": 5,
-       "avg_per_week": 19.05,
-       "vs_league": 0.47,
-       "weeks_leading": 1
+       "team_id": "12",
+       "team": "The Pickups",
+       "rank": 4,
+       "avg_per_week": 21.94,
+       "vs_league": 3.3,
+       "weeks_leading": 3
       },
       {
        "team_id": "7",
        "team": "Orson Welles",
+       "rank": 5,
+       "avg_per_week": 18.64,
+       "vs_league": -0.0,
+       "weeks_leading": 1
+      },
+      {
+       "team_id": "10",
+       "team": "The Chargers",
        "rank": 6,
-       "avg_per_week": 19.0,
-       "vs_league": 0.41,
+       "avg_per_week": 18.21,
+       "vs_league": -0.43,
        "weeks_leading": 1
       },
       {
        "team_id": "2",
        "team": "BrowneyeVibeSesh",
        "rank": 7,
-       "avg_per_week": 17.59,
-       "vs_league": -1.0,
+       "avg_per_week": 17.54,
+       "vs_league": -1.1,
        "weeks_leading": 1
       },
       {
        "team_id": "5",
        "team": "Denim Like A DeJean",
        "rank": 8,
-       "avg_per_week": 17.26,
-       "vs_league": -1.33,
+       "avg_per_week": 17.08,
+       "vs_league": -1.56,
        "weeks_leading": 1
-      },
-      {
-       "team_id": "6",
-       "team": "Matty Dawg Pound",
-       "rank": 9,
-       "avg_per_week": 16.68,
-       "vs_league": -1.91,
-       "weeks_leading": 0
       },
       {
        "team_id": "8",
        "team": "Phony Grossi",
+       "rank": 9,
+       "avg_per_week": 17.04,
+       "vs_league": -1.6,
+       "weeks_leading": 0
+      },
+      {
+       "team_id": "6",
+       "team": "Matty Dawg Pound",
        "rank": 10,
-       "avg_per_week": 16.36,
-       "vs_league": -2.23,
+       "avg_per_week": 17.02,
+       "vs_league": -1.61,
        "weeks_leading": 0
       },
       {
        "team_id": "1",
        "team": "Football Guy's Guy",
        "rank": 11,
-       "avg_per_week": 14.8,
-       "vs_league": -3.79,
+       "avg_per_week": 15.76,
+       "vs_league": -2.88,
        "weeks_leading": 0
       },
       {
        "team_id": "3",
        "team": "Burrito",
        "rank": 12,
-       "avg_per_week": 13.79,
-       "vs_league": -4.8,
+       "avg_per_week": 13.13,
+       "vs_league": -5.51,
        "weeks_leading": 0
       }
      ],
@@ -179,7 +180,7 @@
       {
        "week": 6,
        "best": {
-        "team": "Shaq List",
+        "team": "The Chargers",
         "pts": 27.34
        },
        "worst": {
@@ -263,106 +264,117 @@
         "team": "Denim Like A DeJean",
         "pts": 0.4
        }
+      },
+      {
+       "week": 14,
+       "best": {
+        "team": "Dad\u2019s To The Bone",
+        "pts": 35.14
+       },
+       "worst": {
+        "team": "Burrito",
+        "pts": 4.54
+       }
       }
      ]
     },
     "RB": {
-     "league_avg_per_week": 24.77,
+     "league_avg_per_week": 24.69,
      "teams": [
       {
        "team_id": "8",
        "team": "Phony Grossi",
        "rank": 1,
-       "avg_per_week": 34.66,
-       "vs_league": 9.89,
+       "avg_per_week": 34.8,
+       "vs_league": 10.11,
        "weeks_leading": 2
       },
       {
        "team_id": "12",
        "team": "The Pickups",
        "rank": 2,
-       "avg_per_week": 31.17,
-       "vs_league": 6.4,
+       "avg_per_week": 30.17,
+       "vs_league": 5.48,
        "weeks_leading": 3
       },
       {
        "team_id": "2",
        "team": "BrowneyeVibeSesh",
        "rank": 3,
-       "avg_per_week": 27.29,
-       "vs_league": 2.52,
+       "avg_per_week": 26.89,
+       "vs_league": 2.2,
        "weeks_leading": 3
       },
       {
        "team_id": "4",
        "team": "Dad\u2019s To The Bone",
        "rank": 4,
-       "avg_per_week": 25.02,
-       "vs_league": 0.25,
+       "avg_per_week": 26.01,
+       "vs_league": 1.32,
        "weeks_leading": 0
-      },
-      {
-       "team_id": "11",
-       "team": "The Herdsmen",
-       "rank": 5,
-       "avg_per_week": 24.63,
-       "vs_league": -0.14,
-       "weeks_leading": 1
       },
       {
        "team_id": "1",
        "team": "Football Guy's Guy",
+       "rank": 5,
+       "avg_per_week": 25.7,
+       "vs_league": 1.01,
+       "weeks_leading": 1
+      },
+      {
+       "team_id": "11",
+       "team": "The Herdsmen",
        "rank": 6,
-       "avg_per_week": 24.4,
-       "vs_league": -0.37,
-       "weeks_leading": 0
+       "avg_per_week": 24.43,
+       "vs_league": -0.27,
+       "weeks_leading": 1
       },
       {
        "team_id": "9",
        "team": "Ranus The Hiddeer",
        "rank": 7,
-       "avg_per_week": 23.28,
-       "vs_league": -1.5,
+       "avg_per_week": 23.2,
+       "vs_league": -1.49,
        "weeks_leading": 0
-      },
-      {
-       "team_id": "7",
-       "team": "Orson Welles",
-       "rank": 8,
-       "avg_per_week": 22.68,
-       "vs_league": -2.1,
-       "weeks_leading": 1
       },
       {
        "team_id": "5",
        "team": "Denim Like A DeJean",
-       "rank": 9,
+       "rank": 8,
        "avg_per_week": 21.97,
-       "vs_league": -2.8,
+       "vs_league": -2.72,
+       "weeks_leading": 1
+      },
+      {
+       "team_id": "7",
+       "team": "Orson Welles",
+       "rank": 9,
+       "avg_per_week": 21.91,
+       "vs_league": -2.78,
        "weeks_leading": 1
       },
       {
        "team_id": "3",
        "team": "Burrito",
        "rank": 10,
-       "avg_per_week": 21.04,
-       "vs_league": -3.73,
+       "avg_per_week": 20.78,
+       "vs_league": -3.92,
        "weeks_leading": 0
       },
       {
        "team_id": "6",
        "team": "Matty Dawg Pound",
        "rank": 11,
-       "avg_per_week": 20.81,
-       "vs_league": -3.96,
+       "avg_per_week": 20.71,
+       "vs_league": -3.98,
        "weeks_leading": 2
       },
       {
        "team_id": "10",
-       "team": "Shaq List",
+       "team": "The Chargers",
        "rank": 12,
-       "avg_per_week": 20.32,
-       "vs_league": -4.45,
+       "avg_per_week": 19.75,
+       "vs_league": -4.94,
        "weeks_leading": 0
       }
      ],
@@ -429,7 +441,7 @@
         "pts": 33.7
        },
        "worst": {
-        "team": "Shaq List",
+        "team": "The Chargers",
         "pts": 9.1
        }
       },
@@ -509,106 +521,117 @@
         "team": "Matty Dawg Pound",
         "pts": 1.5
        }
+      },
+      {
+       "week": 14,
+       "best": {
+        "team": "Football Guy's Guy",
+        "pts": 42.6
+       },
+       "worst": {
+        "team": "Orson Welles",
+        "pts": 12.0
+       }
       }
      ]
     },
     "WR": {
-     "league_avg_per_week": 25.8,
+     "league_avg_per_week": 26.18,
      "teams": [
       {
        "team_id": "9",
        "team": "Ranus The Hiddeer",
        "rank": 1,
-       "avg_per_week": 32.63,
-       "vs_league": 6.82,
-       "weeks_leading": 3
+       "avg_per_week": 34.88,
+       "vs_league": 8.71,
+       "weeks_leading": 4
       },
       {
-       "team_id": "6",
-       "team": "Matty Dawg Pound",
+       "team_id": "2",
+       "team": "BrowneyeVibeSesh",
        "rank": 2,
-       "avg_per_week": 27.84,
-       "vs_league": 2.04,
-       "weeks_leading": 1
+       "avg_per_week": 27.58,
+       "vs_league": 1.4,
+       "weeks_leading": 2
       },
       {
        "team_id": "3",
        "team": "Burrito",
        "rank": 3,
-       "avg_per_week": 27.43,
-       "vs_league": 1.63,
+       "avg_per_week": 27.19,
+       "vs_league": 1.02,
        "weeks_leading": 2
-      },
-      {
-       "team_id": "2",
-       "team": "BrowneyeVibeSesh",
-       "rank": 4,
-       "avg_per_week": 26.62,
-       "vs_league": 0.82,
-       "weeks_leading": 2
-      },
-      {
-       "team_id": "5",
-       "team": "Denim Like A DeJean",
-       "rank": 5,
-       "avg_per_week": 26.37,
-       "vs_league": 0.57,
-       "weeks_leading": 1
       },
       {
        "team_id": "1",
        "team": "Football Guy's Guy",
-       "rank": 6,
-       "avg_per_week": 26.15,
-       "vs_league": 0.35,
+       "rank": 4,
+       "avg_per_week": 27.08,
+       "vs_league": 0.9,
        "weeks_leading": 0
+      },
+      {
+       "team_id": "6",
+       "team": "Matty Dawg Pound",
+       "rank": 5,
+       "avg_per_week": 27.01,
+       "vs_league": 0.83,
+       "weeks_leading": 1
+      },
+      {
+       "team_id": "11",
+       "team": "The Herdsmen",
+       "rank": 6,
+       "avg_per_week": 26.22,
+       "vs_league": 0.04,
+       "weeks_leading": 1
       },
       {
        "team_id": "4",
        "team": "Dad\u2019s To The Bone",
        "rank": 7,
-       "avg_per_week": 25.75,
-       "vs_league": -0.05,
+       "avg_per_week": 26.07,
+       "vs_league": -0.11,
        "weeks_leading": 0
-      },
-      {
-       "team_id": "11",
-       "team": "The Herdsmen",
-       "rank": 8,
-       "avg_per_week": 25.6,
-       "vs_league": -0.2,
-       "weeks_leading": 1
       },
       {
        "team_id": "12",
        "team": "The Pickups",
+       "rank": 8,
+       "avg_per_week": 25.69,
+       "vs_league": -0.49,
+       "weeks_leading": 1
+      },
+      {
+       "team_id": "5",
+       "team": "Denim Like A DeJean",
        "rank": 9,
-       "avg_per_week": 24.64,
-       "vs_league": -1.16,
+       "avg_per_week": 25.59,
+       "vs_league": -0.59,
        "weeks_leading": 1
       },
       {
        "team_id": "8",
        "team": "Phony Grossi",
        "rank": 10,
-       "avg_per_week": 23.79,
-       "vs_league": -2.01,
+       "avg_per_week": 24.94,
+       "vs_league": -1.24,
        "weeks_leading": 1
       },
       {
        "team_id": "10",
-       "team": "Shaq List",
+       "team": "The Chargers",
        "rank": 11,
-       "avg_per_week": 22.67,
-       "vs_league": -3.13,
+       "avg_per_week": 22.39,
+       "vs_league": -3.79,
        "weeks_leading": 1
       },
       {
        "team_id": "7",
        "team": "Orson Welles",
        "rank": 12,
-       "avg_per_week": 20.15,
-       "vs_league": -5.66,
+       "avg_per_week": 19.5,
+       "vs_league": -6.68,
        "weeks_leading": 0
       }
      ],
@@ -620,7 +643,7 @@
         "pts": 43.5
        },
        "worst": {
-        "team": "Shaq List",
+        "team": "The Chargers",
         "pts": 6.3
        }
       },
@@ -653,7 +676,7 @@
         "pts": 53.1
        },
        "worst": {
-        "team": "Shaq List",
+        "team": "The Chargers",
         "pts": 4.3
        }
       },
@@ -693,7 +716,7 @@
       {
        "week": 8,
        "best": {
-        "team": "Shaq List",
+        "team": "The Chargers",
         "pts": 36.0
        },
        "worst": {
@@ -755,6 +778,17 @@
         "team": "The Pickups",
         "pts": 7.1
        }
+      },
+      {
+       "week": 14,
+       "best": {
+        "team": "Ranus The Hiddeer",
+        "pts": 64.2
+       },
+       "worst": {
+        "team": "Orson Welles",
+        "pts": 11.1
+       }
       }
      ]
     },
@@ -765,80 +799,80 @@
        "team_id": "12",
        "team": "The Pickups",
        "rank": 1,
-       "avg_per_week": 9.84,
-       "vs_league": 3.22,
+       "avg_per_week": 9.71,
+       "vs_league": 3.08,
        "weeks_leading": 2
       },
       {
        "team_id": "6",
        "team": "Matty Dawg Pound",
        "rank": 2,
-       "avg_per_week": 9.42,
-       "vs_league": 2.8,
+       "avg_per_week": 9.01,
+       "vs_league": 2.38,
        "weeks_leading": 1
       },
       {
        "team_id": "2",
        "team": "BrowneyeVibeSesh",
        "rank": 3,
-       "avg_per_week": 8.92,
-       "vs_league": 2.3,
+       "avg_per_week": 8.67,
+       "vs_league": 2.05,
        "weeks_leading": 5
       },
       {
        "team_id": "7",
        "team": "Orson Welles",
        "rank": 4,
-       "avg_per_week": 7.02,
-       "vs_league": 0.41,
-       "weeks_leading": 1
+       "avg_per_week": 7.66,
+       "vs_league": 1.04,
+       "weeks_leading": 2
+      },
+      {
+       "team_id": "3",
+       "team": "Burrito",
+       "rank": 5,
+       "avg_per_week": 6.57,
+       "vs_league": -0.05,
+       "weeks_leading": 0
       },
       {
        "team_id": "5",
        "team": "Denim Like A DeJean",
-       "rank": 5,
-       "avg_per_week": 6.84,
-       "vs_league": 0.22,
+       "rank": 6,
+       "avg_per_week": 6.55,
+       "vs_league": -0.07,
        "weeks_leading": 0
       },
       {
        "team_id": "1",
        "team": "Football Guy's Guy",
-       "rank": 6,
-       "avg_per_week": 6.58,
-       "vs_league": -0.03,
-       "weeks_leading": 1
-      },
-      {
-       "team_id": "3",
-       "team": "Burrito",
        "rank": 7,
-       "avg_per_week": 6.11,
-       "vs_league": -0.51,
-       "weeks_leading": 0
+       "avg_per_week": 6.46,
+       "vs_league": -0.17,
+       "weeks_leading": 1
       },
       {
        "team_id": "4",
        "team": "Dad\u2019s To The Bone",
        "rank": 8,
-       "avg_per_week": 5.47,
-       "vs_league": -1.15,
+       "avg_per_week": 5.83,
+       "vs_league": -0.8,
        "weeks_leading": 1
       },
       {
        "team_id": "8",
        "team": "Phony Grossi",
        "rank": 9,
-       "avg_per_week": 5.22,
-       "vs_league": -1.4,
+       "avg_per_week": 5.11,
+       "vs_league": -1.51,
        "weeks_leading": 1
       },
       {
        "team_id": "11",
        "team": "The Herdsmen",
        "rank": 10,
-       "avg_per_week": 4.82,
-       "vs_league": -1.8,
+       "avg_per_week": 4.84,
+       "vs_league": -1.78,
        "weeks_leading": 0
       },
       {
@@ -851,10 +885,10 @@
       },
       {
        "team_id": "10",
-       "team": "Shaq List",
+       "team": "The Chargers",
        "rank": 12,
-       "avg_per_week": 4.55,
-       "vs_league": -2.06,
+       "avg_per_week": 4.45,
+       "vs_league": -2.17,
        "weeks_leading": 1
       }
      ],
@@ -866,7 +900,7 @@
         "pts": 19.7
        },
        "worst": {
-        "team": "Shaq List",
+        "team": "The Chargers",
         "pts": 0.0
        }
       },
@@ -888,7 +922,7 @@
         "pts": 20.2
        },
        "worst": {
-        "team": "Shaq List",
+        "team": "The Chargers",
         "pts": 0.5
        }
       },
@@ -917,7 +951,7 @@
       {
        "week": 6,
        "best": {
-        "team": "Shaq List",
+        "team": "The Chargers",
         "pts": 18.0
        },
        "worst": {
@@ -943,7 +977,7 @@
         "pts": 21.2
        },
        "worst": {
-        "team": "Shaq List",
+        "team": "The Chargers",
         "pts": 0.6
        }
       },
@@ -998,109 +1032,120 @@
         "pts": 11.8
        },
        "worst": {
-        "team": "Shaq List",
+        "team": "The Chargers",
         "pts": 0.5
+       }
+      },
+      {
+       "week": 14,
+       "best": {
+        "team": "Orson Welles",
+        "pts": 16.0
+       },
+       "worst": {
+        "team": "Denim Like A DeJean",
+        "pts": 2.8
        }
       }
      ]
     },
     "K": {
-     "league_avg_per_week": 8.88,
+     "league_avg_per_week": 8.92,
      "teams": [
       {
        "team_id": "6",
        "team": "Matty Dawg Pound",
        "rank": 1,
-       "avg_per_week": 11.38,
-       "vs_league": 2.5,
+       "avg_per_week": 11.21,
+       "vs_league": 2.29,
        "weeks_leading": 3
       },
       {
        "team_id": "12",
        "team": "The Pickups",
        "rank": 2,
-       "avg_per_week": 10.62,
-       "vs_league": 1.73,
+       "avg_per_week": 10.43,
+       "vs_league": 1.51,
        "weeks_leading": 1
-      },
-      {
-       "team_id": "5",
-       "team": "Denim Like A DeJean",
-       "rank": 3,
-       "avg_per_week": 10.0,
-       "vs_league": 1.12,
-       "weeks_leading": 2
       },
       {
        "team_id": "1",
        "team": "Football Guy's Guy",
-       "rank": 4,
-       "avg_per_week": 9.69,
-       "vs_league": 0.81,
+       "rank": 3,
+       "avg_per_week": 9.79,
+       "vs_league": 0.86,
        "weeks_leading": 1
       },
       {
        "team_id": "9",
        "team": "Ranus The Hiddeer",
-       "rank": 5,
-       "avg_per_week": 9.38,
-       "vs_league": 0.5,
+       "rank": 4,
+       "avg_per_week": 9.64,
+       "vs_league": 0.72,
        "weeks_leading": 1
       },
       {
        "team_id": "2",
        "team": "BrowneyeVibeSesh",
+       "rank": 5,
+       "avg_per_week": 9.43,
+       "vs_league": 0.51,
+       "weeks_leading": 2
+      },
+      {
+       "team_id": "5",
+       "team": "Denim Like A DeJean",
        "rank": 6,
-       "avg_per_week": 9.08,
-       "vs_league": 0.19,
-       "weeks_leading": 1
+       "avg_per_week": 9.43,
+       "vs_league": 0.51,
+       "weeks_leading": 2
       },
       {
        "team_id": "3",
        "team": "Burrito",
        "rank": 7,
-       "avg_per_week": 8.92,
-       "vs_league": 0.04,
+       "avg_per_week": 8.93,
+       "vs_league": 0.01,
        "weeks_leading": 1
       },
       {
        "team_id": "11",
        "team": "The Herdsmen",
        "rank": 8,
-       "avg_per_week": 8.23,
-       "vs_league": -0.65,
+       "avg_per_week": 8.29,
+       "vs_league": -0.64,
        "weeks_leading": 0
       },
       {
        "team_id": "4",
        "team": "Dad\u2019s To The Bone",
        "rank": 9,
-       "avg_per_week": 7.69,
-       "vs_league": -1.19,
+       "avg_per_week": 7.93,
+       "vs_league": -0.99,
        "weeks_leading": 1
       },
       {
        "team_id": "7",
        "team": "Orson Welles",
        "rank": 10,
-       "avg_per_week": 7.46,
-       "vs_league": -1.42,
+       "avg_per_week": 7.79,
+       "vs_league": -1.14,
        "weeks_leading": 1
       },
       {
        "team_id": "8",
        "team": "Phony Grossi",
        "rank": 11,
-       "avg_per_week": 7.23,
-       "vs_league": -1.65,
+       "avg_per_week": 7.14,
+       "vs_league": -1.78,
        "weeks_leading": 1
       },
       {
        "team_id": "10",
-       "team": "Shaq List",
+       "team": "The Chargers",
        "rank": 12,
-       "avg_per_week": 6.92,
-       "vs_league": -1.96,
+       "avg_per_week": 7.07,
+       "vs_league": -1.85,
        "weeks_leading": 0
       }
      ],
@@ -1123,7 +1168,7 @@
         "pts": 17.0
        },
        "worst": {
-        "team": "Shaq List",
+        "team": "The Chargers",
         "pts": 2.0
        }
       },
@@ -1247,107 +1292,118 @@
         "team": "Matty Dawg Pound",
         "pts": 2.0
        }
+      },
+      {
+       "week": 14,
+       "best": {
+        "team": "BrowneyeVibeSesh",
+        "pts": 14.0
+       },
+       "worst": {
+        "team": "Denim Like A DeJean",
+        "pts": 2.0
+       }
       }
      ]
     },
     "DEF": {
-     "league_avg_per_week": 6.85,
+     "league_avg_per_week": 6.8,
      "teams": [
       {
        "team_id": "4",
        "team": "Dad\u2019s To The Bone",
        "rank": 1,
-       "avg_per_week": 10.46,
-       "vs_league": 3.62,
+       "avg_per_week": 10.5,
+       "vs_league": 3.7,
        "weeks_leading": 4
       },
       {
        "team_id": "12",
        "team": "The Pickups",
        "rank": 2,
-       "avg_per_week": 9.69,
-       "vs_league": 2.85,
+       "avg_per_week": 9.14,
+       "vs_league": 2.35,
+       "weeks_leading": 3
+      },
+      {
+       "team_id": "11",
+       "team": "The Herdsmen",
+       "rank": 3,
+       "avg_per_week": 8.36,
+       "vs_league": 1.56,
        "weeks_leading": 3
       },
       {
        "team_id": "6",
        "team": "Matty Dawg Pound",
-       "rank": 3,
-       "avg_per_week": 7.92,
-       "vs_league": 1.08,
+       "rank": 4,
+       "avg_per_week": 7.43,
+       "vs_league": 0.63,
        "weeks_leading": 0
       },
       {
-       "team_id": "11",
-       "team": "The Herdsmen",
-       "rank": 4,
-       "avg_per_week": 7.77,
-       "vs_league": 0.92,
-       "weeks_leading": 2
-      },
-      {
-       "team_id": "1",
-       "team": "Football Guy's Guy",
+       "team_id": "10",
+       "team": "The Chargers",
        "rank": 5,
-       "avg_per_week": 6.54,
-       "vs_league": -0.31,
-       "weeks_leading": 1
-      },
-      {
-       "team_id": "5",
-       "team": "Denim Like A DeJean",
-       "rank": 6,
-       "avg_per_week": 6.38,
-       "vs_league": -0.46,
-       "weeks_leading": 1
+       "avg_per_week": 6.57,
+       "vs_league": -0.23,
+       "weeks_leading": 0
       },
       {
        "team_id": "9",
        "team": "Ranus The Hiddeer",
-       "rank": 7,
-       "avg_per_week": 6.38,
-       "vs_league": -0.46,
+       "rank": 6,
+       "avg_per_week": 6.43,
+       "vs_league": -0.37,
        "weeks_leading": 0
+      },
+      {
+       "team_id": "5",
+       "team": "Denim Like A DeJean",
+       "rank": 7,
+       "avg_per_week": 6.21,
+       "vs_league": -0.58,
+       "weeks_leading": 1
       },
       {
        "team_id": "8",
        "team": "Phony Grossi",
        "rank": 8,
-       "avg_per_week": 6.23,
-       "vs_league": -0.62,
+       "avg_per_week": 5.86,
+       "vs_league": -0.94,
        "weeks_leading": 1
       },
       {
-       "team_id": "10",
-       "team": "Shaq List",
+       "team_id": "1",
+       "team": "Football Guy's Guy",
        "rank": 9,
-       "avg_per_week": 6.0,
-       "vs_league": -0.85,
-       "weeks_leading": 0
+       "avg_per_week": 5.79,
+       "vs_league": -1.01,
+       "weeks_leading": 1
       },
       {
        "team_id": "7",
        "team": "Orson Welles",
        "rank": 10,
-       "avg_per_week": 5.85,
-       "vs_league": -1.0,
-       "weeks_leading": 0
-      },
-      {
-       "team_id": "2",
-       "team": "BrowneyeVibeSesh",
-       "rank": 11,
-       "avg_per_week": 4.62,
-       "vs_league": -2.23,
+       "avg_per_week": 5.64,
+       "vs_league": -1.15,
        "weeks_leading": 0
       },
       {
        "team_id": "3",
        "team": "Burrito",
-       "rank": 12,
-       "avg_per_week": 4.31,
-       "vs_league": -2.54,
+       "rank": 11,
+       "avg_per_week": 5.07,
+       "vs_league": -1.73,
        "weeks_leading": 1
+      },
+      {
+       "team_id": "2",
+       "team": "BrowneyeVibeSesh",
+       "rank": 12,
+       "avg_per_week": 4.57,
+       "vs_league": -2.23,
+       "weeks_leading": 0
       }
      ],
      "weekly": [
@@ -1380,7 +1436,7 @@
         "pts": 17.0
        },
        "worst": {
-        "team": "Shaq List",
+        "team": "The Chargers",
         "pts": -2.0
        }
       },
@@ -1493,120 +1549,30 @@
         "team": "BrowneyeVibeSesh",
         "pts": 1.0
        }
+      },
+      {
+       "week": 14,
+       "best": {
+        "team": "The Herdsmen",
+        "pts": 16.0
+       },
+       "worst": {
+        "team": "Football Guy's Guy",
+        "pts": -4.0
+       }
       }
      ]
     }
    },
    "projections": [
     {
-     "team_id": "12",
-     "team": "The Pickups",
-     "games": 13,
-     "avg_diff": 8.23,
-     "stdev": 17.29,
-     "weeks_over": 9,
-     "weeks_under": 4,
-     "best_week": {
-      "week": 4,
-      "actual": 133.72,
-      "projected": 102.25,
-      "diff": 31.47
-     },
-     "worst_week": {
-      "week": 13,
-      "actual": 79.14,
-      "projected": 106.99,
-      "diff": -27.85
-     },
-     "weekly": [
-      {
-       "week": 1,
-       "actual": 100.56,
-       "projected": 96.53,
-       "diff": 4.03
-      },
-      {
-       "week": 2,
-       "actual": 87.18,
-       "projected": 94.56,
-       "diff": -7.38
-      },
-      {
-       "week": 3,
-       "actual": 109.54,
-       "projected": 91.73,
-       "diff": 17.81
-      },
-      {
-       "week": 4,
-       "actual": 133.72,
-       "projected": 102.25,
-       "diff": 31.47
-      },
-      {
-       "week": 5,
-       "actual": 125.9,
-       "projected": 98.61,
-       "diff": 27.29
-      },
-      {
-       "week": 6,
-       "actual": 91.24,
-       "projected": 101.32,
-       "diff": -10.08
-      },
-      {
-       "week": 7,
-       "actual": 122.28,
-       "projected": 104.76,
-       "diff": 17.52
-      },
-      {
-       "week": 8,
-       "actual": 98.28,
-       "projected": 95.27,
-       "diff": 3.01
-      },
-      {
-       "week": 9,
-       "actual": 129.84,
-       "projected": 108.27,
-       "diff": 21.57
-      },
-      {
-       "week": 10,
-       "actual": 101.16,
-       "projected": 100.57,
-       "diff": 0.59
-      },
-      {
-       "week": 11,
-       "actual": 93.3,
-       "projected": 95.59,
-       "diff": -2.29
-      },
-      {
-       "week": 12,
-       "actual": 137.74,
-       "projected": 106.45,
-       "diff": 31.29
-      },
-      {
-       "week": 13,
-       "actual": 79.14,
-       "projected": 106.99,
-       "diff": -27.85
-      }
-     ]
-    },
-    {
      "team_id": "2",
      "team": "BrowneyeVibeSesh",
-     "games": 13,
-     "avg_diff": 7.71,
-     "stdev": 14.59,
+     "games": 14,
+     "avg_diff": 6.84,
+     "stdev": 14.4,
      "weeks_over": 9,
-     "weeks_under": 4,
+     "weeks_under": 5,
      "best_week": {
       "week": 1,
       "actual": 113.06,
@@ -1697,16 +1663,22 @@
        "actual": 118.26,
        "projected": 93.36,
        "diff": 24.9
+      },
+      {
+       "week": 14,
+       "actual": 102.08,
+       "projected": 106.47,
+       "diff": -4.39
       }
      ]
     },
     {
      "team_id": "4",
      "team": "Dad\u2019s To The Bone",
-     "games": 13,
-     "avg_diff": 3.83,
-     "stdev": 18.8,
-     "weeks_over": 6,
+     "games": 14,
+     "avg_diff": 6.47,
+     "stdev": 20.46,
+     "weeks_over": 7,
      "weeks_under": 7,
      "best_week": {
       "week": 2,
@@ -1798,17 +1770,130 @@
        "actual": 86.08,
        "projected": 86.58,
        "diff": -0.5
+      },
+      {
+       "week": 14,
+       "actual": 136.74,
+       "projected": 95.96,
+       "diff": 40.78
+      }
+     ]
+    },
+    {
+     "team_id": "12",
+     "team": "The Pickups",
+     "games": 14,
+     "avg_diff": 6.47,
+     "stdev": 17.83,
+     "weeks_over": 9,
+     "weeks_under": 5,
+     "best_week": {
+      "week": 4,
+      "actual": 133.72,
+      "projected": 102.25,
+      "diff": 31.47
+     },
+     "worst_week": {
+      "week": 13,
+      "actual": 79.14,
+      "projected": 106.99,
+      "diff": -27.85
+     },
+     "weekly": [
+      {
+       "week": 1,
+       "actual": 100.56,
+       "projected": 96.53,
+       "diff": 4.03
+      },
+      {
+       "week": 2,
+       "actual": 87.18,
+       "projected": 94.56,
+       "diff": -7.38
+      },
+      {
+       "week": 3,
+       "actual": 109.54,
+       "projected": 91.73,
+       "diff": 17.81
+      },
+      {
+       "week": 4,
+       "actual": 133.72,
+       "projected": 102.25,
+       "diff": 31.47
+      },
+      {
+       "week": 5,
+       "actual": 125.9,
+       "projected": 98.61,
+       "diff": 27.29
+      },
+      {
+       "week": 6,
+       "actual": 91.24,
+       "projected": 101.32,
+       "diff": -10.08
+      },
+      {
+       "week": 7,
+       "actual": 122.28,
+       "projected": 104.76,
+       "diff": 17.52
+      },
+      {
+       "week": 8,
+       "actual": 98.28,
+       "projected": 95.27,
+       "diff": 3.01
+      },
+      {
+       "week": 9,
+       "actual": 129.84,
+       "projected": 108.27,
+       "diff": 21.57
+      },
+      {
+       "week": 10,
+       "actual": 101.16,
+       "projected": 100.57,
+       "diff": 0.59
+      },
+      {
+       "week": 11,
+       "actual": 93.3,
+       "projected": 95.59,
+       "diff": -2.29
+      },
+      {
+       "week": 12,
+       "actual": 137.74,
+       "projected": 106.45,
+       "diff": 31.29
+      },
+      {
+       "week": 13,
+       "actual": 79.14,
+       "projected": 106.99,
+       "diff": -27.85
+      },
+      {
+       "week": 14,
+       "actual": 89.18,
+       "projected": 105.61,
+       "diff": -16.43
       }
      ]
     },
     {
      "team_id": "6",
      "team": "Matty Dawg Pound",
-     "games": 13,
-     "avg_diff": 3.45,
-     "stdev": 21.9,
+     "games": 14,
+     "avg_diff": 2.46,
+     "stdev": 21.4,
      "weeks_over": 8,
-     "weeks_under": 5,
+     "weeks_under": 6,
      "best_week": {
       "week": 12,
       "actual": 155.92,
@@ -1899,22 +1984,28 @@
        "actual": 66.9,
        "projected": 89.98,
        "diff": -23.08
+      },
+      {
+       "week": 14,
+       "actual": 70.94,
+       "projected": 81.41,
+       "diff": -10.47
       }
      ]
     },
     {
      "team_id": "9",
      "team": "Ranus The Hiddeer",
-     "games": 13,
-     "avg_diff": -0.63,
-     "stdev": 16.55,
-     "weeks_over": 6,
+     "games": 14,
+     "avg_diff": 2.09,
+     "stdev": 18.72,
+     "weeks_over": 7,
      "weeks_under": 7,
      "best_week": {
-      "week": 1,
-      "actual": 120.3,
-      "projected": 93.63,
-      "diff": 26.67
+      "week": 14,
+      "actual": 130.58,
+      "projected": 93.13,
+      "diff": 37.45
      },
      "worst_week": {
       "week": 9,
@@ -2000,16 +2091,22 @@
        "actual": 84.92,
        "projected": 104.95,
        "diff": -20.03
+      },
+      {
+       "week": 14,
+       "actual": 130.58,
+       "projected": 93.13,
+       "diff": 37.45
       }
      ]
     },
     {
      "team_id": "8",
      "team": "Phony Grossi",
-     "games": 13,
-     "avg_diff": -1.65,
-     "stdev": 15.35,
-     "weeks_over": 6,
+     "games": 14,
+     "avg_diff": 0.29,
+     "stdev": 16.35,
+     "weeks_over": 7,
      "weeks_under": 7,
      "best_week": {
       "week": 5,
@@ -2101,16 +2198,22 @@
        "actual": 96.52,
        "projected": 94.78,
        "diff": 1.74
+      },
+      {
+       "week": 14,
+       "actual": 113.04,
+       "projected": 87.64,
+       "diff": 25.4
       }
      ]
     },
     {
      "team_id": "11",
      "team": "The Herdsmen",
-     "games": 13,
-     "avg_diff": -1.87,
-     "stdev": 18.86,
-     "weeks_over": 6,
+     "games": 14,
+     "avg_diff": -0.4,
+     "stdev": 18.93,
+     "weeks_over": 7,
      "weeks_under": 7,
      "best_week": {
       "week": 9,
@@ -2202,22 +2305,28 @@
        "actual": 109.86,
        "projected": 95.32,
        "diff": 14.54
+      },
+      {
+       "week": 14,
+       "actual": 115.58,
+       "projected": 96.83,
+       "diff": 18.75
       }
      ]
     },
     {
      "team_id": "1",
      "team": "Football Guy's Guy",
-     "games": 13,
-     "avg_diff": -3.11,
-     "stdev": 16.14,
-     "weeks_over": 6,
+     "games": 14,
+     "avg_diff": -0.52,
+     "stdev": 18.13,
+     "weeks_over": 7,
      "weeks_under": 7,
      "best_week": {
-      "week": 12,
-      "actual": 108.52,
-      "projected": 86.18,
-      "diff": 22.34
+      "week": 14,
+      "actual": 121.68,
+      "projected": 88.59,
+      "diff": 33.09
      },
      "worst_week": {
       "week": 4,
@@ -2303,17 +2412,23 @@
        "actual": 72.68,
        "projected": 92.4,
        "diff": -19.72
+      },
+      {
+       "week": 14,
+       "actual": 121.68,
+       "projected": 88.59,
+       "diff": 33.09
       }
      ]
     },
     {
      "team_id": "3",
      "team": "Burrito",
-     "games": 13,
-     "avg_diff": -3.34,
-     "stdev": 11.45,
+     "games": 14,
+     "avg_diff": -3.36,
+     "stdev": 11.04,
      "weeks_over": 6,
-     "weeks_under": 7,
+     "weeks_under": 8,
      "best_week": {
       "week": 9,
       "actual": 109.66,
@@ -2404,118 +2519,23 @@
        "actual": 85.78,
        "projected": 84.11,
        "diff": 1.67
-      }
-     ]
-    },
-    {
-     "team_id": "5",
-     "team": "Denim Like A DeJean",
-     "games": 13,
-     "avg_diff": -4.45,
-     "stdev": 16.39,
-     "weeks_over": 4,
-     "weeks_under": 9,
-     "best_week": {
-      "week": 10,
-      "actual": 123.36,
-      "projected": 100.11,
-      "diff": 23.25
-     },
-     "worst_week": {
-      "week": 13,
-      "actual": 46.6,
-      "projected": 83.27,
-      "diff": -36.67
-     },
-     "weekly": [
-      {
-       "week": 1,
-       "actual": 98.36,
-       "projected": 92.51,
-       "diff": 5.85
       },
       {
-       "week": 2,
-       "actual": 66.24,
-       "projected": 100.62,
-       "diff": -34.38
-      },
-      {
-       "week": 3,
-       "actual": 105.54,
-       "projected": 94.32,
-       "diff": 11.22
-      },
-      {
-       "week": 4,
-       "actual": 93.86,
-       "projected": 96.05,
-       "diff": -2.19
-      },
-      {
-       "week": 5,
-       "actual": 104.66,
-       "projected": 91.56,
-       "diff": 13.1
-      },
-      {
-       "week": 6,
-       "actual": 85.2,
-       "projected": 88.87,
-       "diff": -3.67
-      },
-      {
-       "week": 7,
-       "actual": 90.28,
-       "projected": 93.48,
-       "diff": -3.2
-      },
-      {
-       "week": 8,
-       "actual": 95.58,
-       "projected": 99.15,
-       "diff": -3.57
-      },
-      {
-       "week": 9,
-       "actual": 73.94,
-       "projected": 89.07,
-       "diff": -15.13
-      },
-      {
-       "week": 10,
-       "actual": 123.36,
-       "projected": 100.11,
-       "diff": 23.25
-      },
-      {
-       "week": 11,
-       "actual": 94.36,
-       "projected": 99.39,
-       "diff": -5.03
-      },
-      {
-       "week": 12,
-       "actual": 76.7,
-       "projected": 84.15,
-       "diff": -7.45
-      },
-      {
-       "week": 13,
-       "actual": 46.6,
-       "projected": 83.27,
-       "diff": -36.67
+       "week": 14,
+       "actual": 82.64,
+       "projected": 86.24,
+       "diff": -3.6
       }
      ]
     },
     {
      "team_id": "7",
      "team": "Orson Welles",
-     "games": 13,
-     "avg_diff": -4.54,
-     "stdev": 16.17,
+     "games": 14,
+     "avg_diff": -5.71,
+     "stdev": 16.14,
      "weeks_over": 5,
-     "weeks_under": 8,
+     "weeks_under": 9,
      "best_week": {
       "week": 5,
       "actual": 114.28,
@@ -2606,17 +2626,130 @@
        "actual": 67.1,
        "projected": 87.3,
        "diff": -20.2
+      },
+      {
+       "week": 14,
+       "actual": 68.02,
+       "projected": 88.9,
+       "diff": -20.88
+      }
+     ]
+    },
+    {
+     "team_id": "5",
+     "team": "Denim Like A DeJean",
+     "games": 14,
+     "avg_diff": -5.9,
+     "stdev": 16.64,
+     "weeks_over": 4,
+     "weeks_under": 10,
+     "best_week": {
+      "week": 10,
+      "actual": 123.36,
+      "projected": 100.11,
+      "diff": 23.25
+     },
+     "worst_week": {
+      "week": 13,
+      "actual": 46.6,
+      "projected": 83.27,
+      "diff": -36.67
+     },
+     "weekly": [
+      {
+       "week": 1,
+       "actual": 98.36,
+       "projected": 92.51,
+       "diff": 5.85
+      },
+      {
+       "week": 2,
+       "actual": 66.24,
+       "projected": 100.62,
+       "diff": -34.38
+      },
+      {
+       "week": 3,
+       "actual": 105.54,
+       "projected": 94.32,
+       "diff": 11.22
+      },
+      {
+       "week": 4,
+       "actual": 93.86,
+       "projected": 96.05,
+       "diff": -2.19
+      },
+      {
+       "week": 5,
+       "actual": 104.66,
+       "projected": 91.56,
+       "diff": 13.1
+      },
+      {
+       "week": 6,
+       "actual": 85.2,
+       "projected": 88.87,
+       "diff": -3.67
+      },
+      {
+       "week": 7,
+       "actual": 90.28,
+       "projected": 93.48,
+       "diff": -3.2
+      },
+      {
+       "week": 8,
+       "actual": 95.58,
+       "projected": 99.15,
+       "diff": -3.57
+      },
+      {
+       "week": 9,
+       "actual": 73.94,
+       "projected": 89.07,
+       "diff": -15.13
+      },
+      {
+       "week": 10,
+       "actual": 123.36,
+       "projected": 100.11,
+       "diff": 23.25
+      },
+      {
+       "week": 11,
+       "actual": 94.36,
+       "projected": 99.39,
+       "diff": -5.03
+      },
+      {
+       "week": 12,
+       "actual": 76.7,
+       "projected": 84.15,
+       "diff": -7.45
+      },
+      {
+       "week": 13,
+       "actual": 46.6,
+       "projected": 83.27,
+       "diff": -36.67
+      },
+      {
+       "week": 14,
+       "actual": 60.86,
+       "projected": 85.61,
+       "diff": -24.75
       }
      ]
     },
     {
      "team_id": "10",
-     "team": "Shaq List",
-     "games": 13,
-     "avg_diff": -7.89,
-     "stdev": 13.63,
+     "team": "The Chargers",
+     "games": 14,
+     "avg_diff": -8.45,
+     "stdev": 13.29,
      "weeks_over": 4,
-     "weeks_under": 9,
+     "weeks_under": 10,
      "best_week": {
       "week": 6,
       "actual": 86.54,
@@ -2707,6 +2840,12 @@
        "actual": 57.36,
        "projected": 75.68,
        "diff": -18.32
+      },
+      {
+       "week": 14,
+       "actual": 64.3,
+       "projected": 80.01,
+       "diff": -15.71
       }
      ]
     }
@@ -2716,11 +2855,11 @@
      {
       "team_id": "3",
       "team": "Burrito",
-      "weeks": 13,
-      "total_points_left": 263.58,
-      "avg_per_week": 20.28,
+      "weeks": 14,
+      "total_points_left": 277.34,
+      "avg_per_week": 19.81,
       "weeks_15_plus_left": 9,
-      "efficiency": 0.801,
+      "efficiency": 0.805,
       "avoidable_losses": [
        {
         "week": 1,
@@ -2755,11 +2894,11 @@
      {
       "team_id": "1",
       "team": "Football Guy's Guy",
-      "weeks": 13,
-      "total_points_left": 210.48,
-      "avg_per_week": 16.19,
+      "weeks": 14,
+      "total_points_left": 212.96,
+      "avg_per_week": 15.21,
       "weeks_15_plus_left": 5,
-      "efficiency": 0.845,
+      "efficiency": 0.856,
       "avoidable_losses": [
        {
         "week": 1,
@@ -2806,13 +2945,45 @@
       ]
      },
      {
+      "team_id": "8",
+      "team": "Phony Grossi",
+      "weeks": 14,
+      "total_points_left": 193.38,
+      "avg_per_week": 13.81,
+      "weeks_15_plus_left": 5,
+      "efficiency": 0.873,
+      "avoidable_losses": [
+       {
+        "week": 2,
+        "scored": 55.98,
+        "opp": 66.24,
+        "optimal": 107.78,
+        "opp_team": "Denim Like A DeJean"
+       },
+       {
+        "week": 3,
+        "scored": 90.56,
+        "opp": 93.44,
+        "optimal": 109.26,
+        "opp_team": "Ranus The Hiddeer"
+       },
+       {
+        "week": 14,
+        "scored": 113.04,
+        "opp": 130.58,
+        "optimal": 131.44,
+        "opp_team": "Ranus The Hiddeer"
+       }
+      ]
+     },
+     {
       "team_id": "11",
       "team": "The Herdsmen",
-      "weeks": 13,
+      "weeks": 14,
       "total_points_left": 192.94,
-      "avg_per_week": 14.84,
+      "avg_per_week": 13.78,
       "weeks_15_plus_left": 5,
-      "efficiency": 0.862,
+      "efficiency": 0.873,
       "avoidable_losses": [
        {
         "week": 2,
@@ -2839,12 +3010,12 @@
      },
      {
       "team_id": "10",
-      "team": "Shaq List",
-      "weeks": 13,
+      "team": "The Chargers",
+      "weeks": 14,
       "total_points_left": 191.56,
-      "avg_per_week": 14.74,
+      "avg_per_week": 13.68,
       "weeks_15_plus_left": 5,
-      "efficiency": 0.844,
+      "efficiency": 0.851,
       "avoidable_losses": [
        {
         "week": 2,
@@ -2884,48 +3055,80 @@
       ]
      },
      {
-      "team_id": "8",
-      "team": "Phony Grossi",
-      "weeks": 13,
-      "total_points_left": 174.98,
-      "avg_per_week": 13.46,
-      "weeks_15_plus_left": 4,
-      "efficiency": 0.874,
+      "team_id": "7",
+      "team": "Orson Welles",
+      "weeks": 14,
+      "total_points_left": 185.7,
+      "avg_per_week": 13.26,
+      "weeks_15_plus_left": 5,
+      "efficiency": 0.86,
+      "avoidable_losses": []
+     },
+     {
+      "team_id": "6",
+      "team": "Matty Dawg Pound",
+      "weeks": 14,
+      "total_points_left": 138.6,
+      "avg_per_week": 9.9,
+      "weeks_15_plus_left": 3,
+      "efficiency": 0.903,
       "avoidable_losses": [
        {
-        "week": 2,
-        "scored": 55.98,
-        "opp": 66.24,
-        "optimal": 107.78,
-        "opp_team": "Denim Like A DeJean"
+        "week": 9,
+        "scored": 73.62,
+        "opp": 78.0,
+        "optimal": 78.92,
+        "opp_team": "Phony Grossi"
        },
        {
-        "week": 3,
-        "scored": 90.56,
-        "opp": 93.44,
-        "optimal": 109.26,
-        "opp_team": "Ranus The Hiddeer"
+        "week": 13,
+        "scored": 66.9,
+        "opp": 79.14,
+        "optimal": 111.7,
+        "opp_team": "The Pickups"
        }
       ]
      },
      {
-      "team_id": "7",
-      "team": "Orson Welles",
-      "weeks": 13,
-      "total_points_left": 157.7,
-      "avg_per_week": 12.13,
+      "team_id": "12",
+      "team": "The Pickups",
+      "weeks": 14,
+      "total_points_left": 136.16,
+      "avg_per_week": 9.73,
       "weeks_15_plus_left": 4,
-      "efficiency": 0.871,
-      "avoidable_losses": []
+      "efficiency": 0.917,
+      "avoidable_losses": [
+       {
+        "week": 2,
+        "scored": 87.18,
+        "opp": 96.16,
+        "optimal": 104.98,
+        "opp_team": "Matty Dawg Pound"
+       },
+       {
+        "week": 6,
+        "scored": 91.24,
+        "opp": 98.46,
+        "optimal": 109.14,
+        "opp_team": "Ranus The Hiddeer"
+       },
+       {
+        "week": 11,
+        "scored": 93.3,
+        "opp": 95.96,
+        "optimal": 106.7,
+        "opp_team": "Phony Grossi"
+       }
+      ]
      },
      {
       "team_id": "4",
       "team": "Dad\u2019s To The Bone",
-      "weeks": 13,
-      "total_points_left": 127.9,
-      "avg_per_week": 9.84,
+      "weeks": 14,
+      "total_points_left": 129.7,
+      "avg_per_week": 9.26,
       "weeks_15_plus_left": 2,
-      "efficiency": 0.906,
+      "efficiency": 0.914,
       "avoidable_losses": [
        {
         "week": 1,
@@ -2953,11 +3156,11 @@
      {
       "team_id": "9",
       "team": "Ranus The Hiddeer",
-      "weeks": 13,
+      "weeks": 14,
       "total_points_left": 120.84,
-      "avg_per_week": 9.3,
+      "avg_per_week": 8.63,
       "weeks_15_plus_left": 3,
-      "efficiency": 0.915,
+      "efficiency": 0.922,
       "avoidable_losses": [
        {
         "week": 13,
@@ -2969,70 +3172,13 @@
       ]
      },
      {
-      "team_id": "6",
-      "team": "Matty Dawg Pound",
-      "weeks": 13,
-      "total_points_left": 112.2,
-      "avg_per_week": 8.63,
-      "weeks_15_plus_left": 2,
-      "efficiency": 0.916,
-      "avoidable_losses": [
-       {
-        "week": 9,
-        "scored": 73.62,
-        "opp": 78.0,
-        "optimal": 78.92,
-        "opp_team": "Phony Grossi"
-       },
-       {
-        "week": 13,
-        "scored": 66.9,
-        "opp": 79.14,
-        "optimal": 111.7,
-        "opp_team": "The Pickups"
-       }
-      ]
-     },
-     {
-      "team_id": "12",
-      "team": "The Pickups",
-      "weeks": 13,
-      "total_points_left": 106.24,
-      "avg_per_week": 8.17,
-      "weeks_15_plus_left": 3,
-      "efficiency": 0.93,
-      "avoidable_losses": [
-       {
-        "week": 2,
-        "scored": 87.18,
-        "opp": 96.16,
-        "optimal": 104.98,
-        "opp_team": "Matty Dawg Pound"
-       },
-       {
-        "week": 6,
-        "scored": 91.24,
-        "opp": 98.46,
-        "optimal": 109.14,
-        "opp_team": "Ranus The Hiddeer"
-       },
-       {
-        "week": 11,
-        "scored": 93.3,
-        "opp": 95.96,
-        "optimal": 106.7,
-        "opp_team": "Phony Grossi"
-       }
-      ]
-     },
-     {
       "team_id": "5",
       "team": "Denim Like A DeJean",
-      "weeks": 13,
-      "total_points_left": 105.94,
-      "avg_per_week": 8.15,
+      "weeks": 14,
+      "total_points_left": 108.44,
+      "avg_per_week": 7.75,
       "weeks_15_plus_left": 3,
-      "efficiency": 0.916,
+      "efficiency": 0.918,
       "avoidable_losses": [
        {
         "week": 8,
@@ -3046,9 +3192,9 @@
      {
       "team_id": "2",
       "team": "BrowneyeVibeSesh",
-      "weeks": 13,
-      "total_points_left": 97.76,
-      "avg_per_week": 7.52,
+      "weeks": 14,
+      "total_points_left": 106.56,
+      "avg_per_week": 7.61,
       "weeks_15_plus_left": 2,
       "efficiency": 0.926,
       "avoidable_losses": []
@@ -3065,7 +3211,7 @@
       "gain": 31.1
      },
      {
-      "team": "Shaq List",
+      "team": "The Chargers",
       "week": 10,
       "bench": "Emmett Johnson",
       "bench_pts": 29.1,
@@ -3074,7 +3220,7 @@
       "gain": 25.9
      },
      {
-      "team": "Shaq List",
+      "team": "The Chargers",
       "week": 1,
       "bench": "Jalen Coker",
       "bench_pts": 25.8,
@@ -3194,12 +3340,12 @@
    },
    "players": {
     "positional_average_per_start": {
-     "QB": 18.59,
-     "RB": 12.39,
-     "WR": 8.6,
+     "QB": 18.64,
+     "RB": 12.35,
+     "WR": 8.73,
      "TE": 6.62,
-     "K": 8.88,
-     "DEF": 6.85
+     "K": 8.92,
+     "DEF": 6.8
     },
     "team_mvps": [
      {
@@ -3210,20 +3356,20 @@
        "team": "Football Guy's Guy",
        "player": "Chuba Hubbard",
        "pos": "RB",
-       "starts": 10,
-       "points": 179.4,
-       "above_pos_avg": 55.54,
-       "ppg": 17.94
+       "starts": 11,
+       "points": 216.9,
+       "above_pos_avg": 81.08,
+       "ppg": 19.72
       },
       "weakest_link": {
        "team_id": "1",
        "team": "Football Guy's Guy",
        "player": "Saquon Barkley",
        "pos": "RB",
-       "starts": 4,
-       "points": 19.0,
-       "above_pos_avg": -30.54,
-       "ppg": 4.75
+       "starts": 5,
+       "points": 24.1,
+       "above_pos_avg": -37.64,
+       "ppg": 4.82
       }
      },
      {
@@ -3234,10 +3380,10 @@
        "team": "BrowneyeVibeSesh",
        "player": "Christian McCaffrey",
        "pos": "RB",
-       "starts": 11,
-       "points": 198.4,
-       "above_pos_avg": 62.15,
-       "ppg": 18.04
+       "starts": 12,
+       "points": 209.0,
+       "above_pos_avg": 60.83,
+       "ppg": 17.42
       },
       "weakest_link": {
        "team_id": "2",
@@ -3246,7 +3392,7 @@
        "pos": "RB",
        "starts": 4,
        "points": 21.8,
-       "above_pos_avg": -27.74,
+       "above_pos_avg": -27.59,
        "ppg": 5.45
       }
      },
@@ -3260,7 +3406,7 @@
        "pos": "WR",
        "starts": 13,
        "points": 193.5,
-       "above_pos_avg": 81.69,
+       "above_pos_avg": 80.07,
        "ppg": 14.88
       },
       "weakest_link": {
@@ -3270,7 +3416,7 @@
        "pos": "RB",
        "starts": 4,
        "points": 10.0,
-       "above_pos_avg": -39.54,
+       "above_pos_avg": -39.39,
        "ppg": 2.5
       }
      },
@@ -3282,10 +3428,10 @@
        "team": "Dad\u2019s To The Bone",
        "player": "James Cook III",
        "pos": "RB",
-       "starts": 12,
-       "points": 204.1,
-       "above_pos_avg": 55.47,
-       "ppg": 17.01
+       "starts": 13,
+       "points": 227.8,
+       "above_pos_avg": 67.29,
+       "ppg": 17.52
       },
       "weakest_link": {
        "team_id": "4",
@@ -3294,7 +3440,7 @@
        "pos": "RB",
        "starts": 9,
        "points": 73.7,
-       "above_pos_avg": -37.78,
+       "above_pos_avg": -37.43,
        "ppg": 8.19
       }
      },
@@ -3306,20 +3452,20 @@
        "team": "Denim Like A DeJean",
        "player": "Tee Higgins",
        "pos": "WR",
-       "starts": 11,
-       "points": 128.7,
-       "above_pos_avg": 34.09,
-       "ppg": 11.7
+       "starts": 12,
+       "points": 133.3,
+       "above_pos_avg": 28.59,
+       "ppg": 11.11
       },
       "weakest_link": {
        "team_id": "5",
        "team": "Denim Like A DeJean",
        "player": "DK Metcalf",
        "pos": "WR",
-       "starts": 12,
-       "points": 74.0,
-       "above_pos_avg": -29.21,
-       "ppg": 6.17
+       "starts": 13,
+       "points": 83.1,
+       "above_pos_avg": -30.33,
+       "ppg": 6.39
       }
      },
      {
@@ -3332,7 +3478,7 @@
        "pos": "TE",
        "starts": 13,
        "points": 122.4,
-       "above_pos_avg": 36.39,
+       "above_pos_avg": 36.29,
        "ppg": 9.42
       },
       "weakest_link": {
@@ -3342,7 +3488,7 @@
        "pos": "RB",
        "starts": 4,
        "points": 9.2,
-       "above_pos_avg": -40.34,
+       "above_pos_avg": -40.19,
        "ppg": 2.3
       }
      },
@@ -3356,7 +3502,7 @@
        "pos": "WR",
        "starts": 8,
        "points": 103.6,
-       "above_pos_avg": 34.79,
+       "above_pos_avg": 33.79,
        "ppg": 12.95
       },
       "weakest_link": {
@@ -3364,10 +3510,10 @@
        "team": "Orson Welles",
        "player": "Rashee Rice",
        "pos": "WR",
-       "starts": 9,
-       "points": 50.5,
-       "above_pos_avg": -26.91,
-       "ppg": 5.61
+       "starts": 10,
+       "points": 53.0,
+       "above_pos_avg": -34.26,
+       "ppg": 5.3
       }
      },
      {
@@ -3380,18 +3526,18 @@
        "pos": "RB",
        "starts": 12,
        "points": 297.9,
-       "above_pos_avg": 149.27,
+       "above_pos_avg": 149.73,
        "ppg": 24.83
       },
       "weakest_link": {
        "team_id": "8",
        "team": "Phony Grossi",
-       "player": "Cam Skattebo",
-       "pos": "RB",
-       "starts": 8,
-       "points": 65.7,
-       "above_pos_avg": -33.39,
-       "ppg": 8.21
+       "player": "Denzel Boston",
+       "pos": "WR",
+       "starts": 10,
+       "points": 48.0,
+       "above_pos_avg": -39.26,
+       "ppg": 4.8
       }
      },
      {
@@ -3402,10 +3548,10 @@
        "team": "Ranus The Hiddeer",
        "player": "Jaxon Smith-Njigba",
        "pos": "WR",
-       "starts": 12,
-       "points": 207.16,
-       "above_pos_avg": 103.95,
-       "ppg": 17.26
+       "starts": 13,
+       "points": 242.26,
+       "above_pos_avg": 128.83,
+       "ppg": 18.64
       },
       "weakest_link": {
        "team_id": "9",
@@ -3414,32 +3560,32 @@
        "pos": "RB",
        "starts": 7,
        "points": 46.8,
-       "above_pos_avg": -39.9,
+       "above_pos_avg": -39.63,
        "ppg": 6.69
       }
      },
      {
       "team_id": "10",
-      "team": "Shaq List",
+      "team": "The Chargers",
       "mvp": {
        "team_id": "10",
-       "team": "Shaq List",
+       "team": "The Chargers",
        "player": "Ja'Marr Chase",
        "pos": "WR",
-       "starts": 12,
-       "points": 151.6,
-       "above_pos_avg": 48.39,
-       "ppg": 12.63
+       "starts": 13,
+       "points": 159.6,
+       "above_pos_avg": 46.17,
+       "ppg": 12.28
       },
       "weakest_link": {
        "team_id": "10",
-       "team": "Shaq List",
+       "team": "The Chargers",
        "player": "Josh Downs",
        "pos": "WR",
-       "starts": 12,
-       "points": 62.0,
-       "above_pos_avg": -41.21,
-       "ppg": 5.17
+       "starts": 13,
+       "points": 63.7,
+       "above_pos_avg": -49.73,
+       "ppg": 4.9
       }
      },
      {
@@ -3450,10 +3596,10 @@
        "team": "The Herdsmen",
        "player": "Matthew Golden",
        "pos": "WR",
-       "starts": 8,
-       "points": 101.4,
-       "above_pos_avg": 32.59,
-       "ppg": 12.68
+       "starts": 9,
+       "points": 122.8,
+       "above_pos_avg": 44.27,
+       "ppg": 13.64
       },
       "weakest_link": {
        "team_id": "11",
@@ -3462,7 +3608,7 @@
        "pos": "TE",
        "starts": 11,
        "points": 53.7,
-       "above_pos_avg": -19.08,
+       "above_pos_avg": -19.16,
        "ppg": 4.88
       }
      },
@@ -3474,10 +3620,10 @@
        "team": "The Pickups",
        "player": "Joe Burrow",
        "pos": "QB",
-       "starts": 11,
-       "points": 259.0,
-       "above_pos_avg": 54.53,
-       "ppg": 23.55
+       "starts": 12,
+       "points": 273.68,
+       "above_pos_avg": 50.03,
+       "ppg": 22.81
       },
       "weakest_link": {
        "team_id": "12",
@@ -3486,7 +3632,7 @@
        "pos": "WR",
        "starts": 2,
        "points": 4.3,
-       "above_pos_avg": -12.9,
+       "above_pos_avg": -13.15,
        "ppg": 2.15
       }
      }
@@ -3499,7 +3645,7 @@
       "pos": "RB",
       "starts": 12,
       "points": 297.9,
-      "above_pos_avg": 149.27,
+      "above_pos_avg": 149.73,
       "ppg": 24.83
      },
      {
@@ -3507,10 +3653,20 @@
       "team": "Ranus The Hiddeer",
       "player": "Jaxon Smith-Njigba",
       "pos": "WR",
-      "starts": 12,
-      "points": 207.16,
-      "above_pos_avg": 103.95,
-      "ppg": 17.26
+      "starts": 13,
+      "points": 242.26,
+      "above_pos_avg": 128.83,
+      "ppg": 18.64
+     },
+     {
+      "team_id": "1",
+      "team": "Football Guy's Guy",
+      "player": "Chuba Hubbard",
+      "pos": "RB",
+      "starts": 11,
+      "points": 216.9,
+      "above_pos_avg": 81.08,
+      "ppg": 19.72
      },
      {
       "team_id": "3",
@@ -3519,128 +3675,118 @@
       "pos": "WR",
       "starts": 13,
       "points": 193.5,
-      "above_pos_avg": 81.69,
+      "above_pos_avg": 80.07,
       "ppg": 14.88
-     },
-     {
-      "team_id": "3",
-      "team": "Burrito",
-      "player": "Kenneth Walker III",
-      "pos": "RB",
-      "starts": 10,
-      "points": 186.4,
-      "above_pos_avg": 62.54,
-      "ppg": 18.64
-     },
-     {
-      "team_id": "2",
-      "team": "BrowneyeVibeSesh",
-      "player": "Christian McCaffrey",
-      "pos": "RB",
-      "starts": 11,
-      "points": 198.4,
-      "above_pos_avg": 62.15,
-      "ppg": 18.04
-     },
-     {
-      "team_id": "2",
-      "team": "BrowneyeVibeSesh",
-      "player": "Christian Watson",
-      "pos": "WR",
-      "starts": 12,
-      "points": 160.4,
-      "above_pos_avg": 57.19,
-      "ppg": 13.37
-     },
-     {
-      "team_id": "1",
-      "team": "Football Guy's Guy",
-      "player": "Chuba Hubbard",
-      "pos": "RB",
-      "starts": 10,
-      "points": 179.4,
-      "above_pos_avg": 55.54,
-      "ppg": 17.94
      },
      {
       "team_id": "4",
       "team": "Dad\u2019s To The Bone",
       "player": "James Cook III",
       "pos": "RB",
-      "starts": 12,
-      "points": 204.1,
-      "above_pos_avg": 55.47,
-      "ppg": 17.01
+      "starts": 13,
+      "points": 227.8,
+      "above_pos_avg": 67.29,
+      "ppg": 17.52
      },
      {
-      "team_id": "12",
-      "team": "The Pickups",
-      "player": "Joe Burrow",
-      "pos": "QB",
+      "team_id": "2",
+      "team": "BrowneyeVibeSesh",
+      "player": "Christian McCaffrey",
+      "pos": "RB",
+      "starts": 12,
+      "points": 209.0,
+      "above_pos_avg": 60.83,
+      "ppg": 17.42
+     },
+     {
+      "team_id": "3",
+      "team": "Burrito",
+      "player": "Kenneth Walker III",
+      "pos": "RB",
       "starts": 11,
-      "points": 259.0,
-      "above_pos_avg": 54.53,
-      "ppg": 23.55
+      "points": 193.9,
+      "above_pos_avg": 58.08,
+      "ppg": 17.63
      },
      {
-      "team_id": "12",
-      "team": "The Pickups",
-      "player": "Bucky Irving",
-      "pos": "RB",
-      "starts": 12,
-      "points": 198.6,
-      "above_pos_avg": 49.97,
-      "ppg": 16.55
-     },
-     {
-      "team_id": "10",
-      "team": "Shaq List",
-      "player": "Ja'Marr Chase",
+      "team_id": "2",
+      "team": "BrowneyeVibeSesh",
+      "player": "Christian Watson",
       "pos": "WR",
-      "starts": 12,
-      "points": 151.6,
-      "above_pos_avg": 48.39,
-      "ppg": 12.63
+      "starts": 13,
+      "points": 171.2,
+      "above_pos_avg": 57.77,
+      "ppg": 13.17
      },
      {
-      "team_id": "12",
-      "team": "The Pickups",
-      "player": "Bijan Robinson",
-      "pos": "RB",
-      "starts": 12,
-      "points": 196.2,
-      "above_pos_avg": 47.57,
-      "ppg": 16.35
+      "team_id": "4",
+      "team": "Dad\u2019s To The Bone",
+      "player": "Josh Allen",
+      "pos": "QB",
+      "starts": 13,
+      "points": 294.54,
+      "above_pos_avg": 52.25,
+      "ppg": 22.66
      },
      {
       "team_id": "9",
       "team": "Ranus The Hiddeer",
       "player": "Amon-Ra St. Brown",
       "pos": "WR",
+      "starts": 13,
+      "points": 164.0,
+      "above_pos_avg": 50.57,
+      "ppg": 12.62
+     },
+     {
+      "team_id": "12",
+      "team": "The Pickups",
+      "player": "Joe Burrow",
+      "pos": "QB",
       "starts": 12,
-      "points": 148.8,
-      "above_pos_avg": 45.59,
-      "ppg": 12.4
+      "points": 273.68,
+      "above_pos_avg": 50.03,
+      "ppg": 22.81
      },
      {
       "team_id": "4",
       "team": "Dad\u2019s To The Bone",
       "player": "Vikings",
       "pos": "DEF",
-      "starts": 11,
-      "points": 120.0,
-      "above_pos_avg": 44.69,
-      "ppg": 10.91
+      "starts": 12,
+      "points": 131.0,
+      "above_pos_avg": 49.43,
+      "ppg": 10.92
+     },
+     {
+      "team_id": "12",
+      "team": "The Pickups",
+      "player": "Bijan Robinson",
+      "pos": "RB",
+      "starts": 13,
+      "points": 207.6,
+      "above_pos_avg": 47.09,
+      "ppg": 15.97
+     },
+     {
+      "team_id": "10",
+      "team": "The Chargers",
+      "player": "Ja'Marr Chase",
+      "pos": "WR",
+      "starts": 13,
+      "points": 159.6,
+      "above_pos_avg": 46.17,
+      "ppg": 12.28
      },
      {
       "team_id": "12",
       "team": "The Pickups",
       "player": "George Kittle",
       "pos": "TE",
-      "starts": 12,
-      "points": 122.4,
-      "above_pos_avg": 43.01,
-      "ppg": 10.2
+      "starts": 13,
+      "points": 130.4,
+      "above_pos_avg": 44.29,
+      "ppg": 10.03
      }
     ]
    },
@@ -3648,210 +3794,210 @@
     {
      "team_id": "12",
      "team": "The Pickups",
-     "avg": 108.45,
+     "avg": 107.08,
      "stdev": 18.62,
      "high": 137.74,
      "low": 79.14,
-     "above_median_weeks": "8-5"
+     "above_median_weeks": "8-6"
     },
     {
      "team_id": "9",
      "team": "Ranus The Hiddeer",
-     "avg": 99.72,
-     "stdev": 13.28,
-     "high": 120.3,
+     "avg": 101.92,
+     "stdev": 15.06,
+     "high": 130.58,
      "low": 74.98,
-     "above_median_weeks": "10-3"
+     "above_median_weeks": "11-3"
     },
     {
      "team_id": "4",
      "team": "Dad\u2019s To The Bone",
-     "avg": 95.36,
-     "stdev": 20.21,
+     "avg": 98.32,
+     "stdev": 22.2,
      "high": 144.72,
      "low": 56.96,
-     "above_median_weeks": "9-4"
-    },
-    {
-     "team_id": "2",
-     "team": "BrowneyeVibeSesh",
-     "avg": 94.11,
-     "stdev": 14.6,
-     "high": 118.26,
-     "low": 69.22,
-     "above_median_weeks": "7-6"
-    },
-    {
-     "team_id": "6",
-     "team": "Matty Dawg Pound",
-     "avg": 94.05,
-     "stdev": 24.78,
-     "high": 155.92,
-     "low": 55.46,
-     "above_median_weeks": "6-7"
+     "above_median_weeks": "10-4"
     },
     {
      "team_id": "8",
      "team": "Phony Grossi",
-     "avg": 93.49,
-     "stdev": 15.27,
+     "avg": 94.89,
+     "stdev": 15.55,
      "high": 116.94,
      "low": 55.98,
-     "above_median_weeks": "7-6"
+     "above_median_weeks": "8-6"
+    },
+    {
+     "team_id": "2",
+     "team": "BrowneyeVibeSesh",
+     "avg": 94.68,
+     "stdev": 14.22,
+     "high": 118.26,
+     "low": 69.22,
+     "above_median_weeks": "8-6"
     },
     {
      "team_id": "11",
      "team": "The Herdsmen",
-     "avg": 92.69,
-     "stdev": 20.35,
+     "avg": 94.32,
+     "stdev": 20.47,
      "high": 125.68,
      "low": 57.2,
-     "above_median_weeks": "6-7"
+     "above_median_weeks": "7-7"
     },
     {
-     "team_id": "5",
-     "team": "Denim Like A DeJean",
-     "avg": 88.82,
-     "stdev": 18.79,
-     "high": 123.36,
-     "low": 46.6,
-     "above_median_weeks": "7-6"
+     "team_id": "6",
+     "team": "Matty Dawg Pound",
+     "avg": 92.4,
+     "stdev": 24.61,
+     "high": 155.92,
+     "low": 55.46,
+     "above_median_weeks": "6-8"
     },
     {
      "team_id": "1",
      "team": "Football Guy's Guy",
-     "avg": 88.17,
-     "stdev": 14.48,
-     "high": 109.58,
+     "avg": 90.56,
+     "stdev": 16.41,
+     "high": 121.68,
      "low": 64.28,
-     "above_median_weeks": "5-8"
+     "above_median_weeks": "6-8"
     },
     {
-     "team_id": "7",
-     "team": "Orson Welles",
-     "avg": 82.15,
-     "stdev": 16.4,
-     "high": 114.28,
-     "low": 52.08,
-     "above_median_weeks": "5-8"
+     "team_id": "5",
+     "team": "Denim Like A DeJean",
+     "avg": 86.82,
+     "stdev": 19.49,
+     "high": 123.36,
+     "low": 46.6,
+     "above_median_weeks": "7-7"
     },
     {
      "team_id": "3",
      "team": "Burrito",
-     "avg": 81.6,
-     "stdev": 15.45,
+     "avg": 81.67,
+     "stdev": 14.89,
      "high": 109.66,
      "low": 53.96,
-     "above_median_weeks": "5-8"
+     "above_median_weeks": "5-9"
+    },
+    {
+     "team_id": "7",
+     "team": "Orson Welles",
+     "avg": 81.14,
+     "stdev": 16.22,
+     "high": 114.28,
+     "low": 52.08,
+     "above_median_weeks": "5-9"
     },
     {
      "team_id": "10",
-     "team": "Shaq List",
-     "avg": 79.52,
-     "stdev": 11.94,
+     "team": "The Chargers",
+     "avg": 78.44,
+     "stdev": 12.15,
      "high": 99.94,
      "low": 57.36,
-     "above_median_weeks": "3-10"
+     "above_median_weeks": "3-11"
     }
    ],
    "pickups": {
-    "complete_history": false,
+    "complete_history": true,
     "by_team": [
      {
       "team_id": "11",
       "team": "The Herdsmen",
-      "adds": 13,
-      "points_from_adds": 232.64,
-      "faab_spent": 23.0,
-      "points_per_faab_dollar": 10.11
-     },
-     {
-      "team_id": "9",
-      "team": "Ranus The Hiddeer",
-      "adds": 19,
-      "points_from_adds": 201.9,
-      "faab_spent": 23.0,
-      "points_per_faab_dollar": 8.78
-     },
-     {
-      "team_id": "5",
-      "team": "Denim Like A DeJean",
-      "adds": 7,
-      "points_from_adds": 179.2,
-      "faab_spent": 15.0,
-      "points_per_faab_dollar": 11.95
-     },
-     {
-      "team_id": "8",
-      "team": "Phony Grossi",
-      "adds": 10,
-      "points_from_adds": 167.82,
-      "faab_spent": 31.0,
-      "points_per_faab_dollar": 5.41
-     },
-     {
-      "team_id": "10",
-      "team": "Shaq List",
-      "adds": 5,
-      "points_from_adds": 128.5,
-      "faab_spent": 0.0,
-      "points_per_faab_dollar": null
+      "adds": 27,
+      "points_from_adds": 401.54,
+      "faab_spent": 62.0,
+      "points_per_faab_dollar": 6.48
      },
      {
       "team_id": "6",
       "team": "Matty Dawg Pound",
-      "adds": 3,
-      "points_from_adds": 117.82,
+      "adds": 12,
+      "points_from_adds": 366.2,
       "faab_spent": 0.0,
       "points_per_faab_dollar": null
      },
      {
-      "team_id": "3",
-      "team": "Burrito",
-      "adds": 8,
-      "points_from_adds": 114.8,
-      "faab_spent": 32.0,
-      "points_per_faab_dollar": 3.59
+      "team_id": "9",
+      "team": "Ranus The Hiddeer",
+      "adds": 31,
+      "points_from_adds": 332.2,
+      "faab_spent": 49.0,
+      "points_per_faab_dollar": 6.78
      },
      {
       "team_id": "1",
       "team": "Football Guy's Guy",
-      "adds": 12,
-      "points_from_adds": 97.6,
-      "faab_spent": 6.0,
-      "points_per_faab_dollar": 16.27
+      "adds": 27,
+      "points_from_adds": 301.62,
+      "faab_spent": 53.0,
+      "points_per_faab_dollar": 5.69
+     },
+     {
+      "team_id": "3",
+      "team": "Burrito",
+      "adds": 16,
+      "points_from_adds": 237.16,
+      "faab_spent": 78.0,
+      "points_per_faab_dollar": 3.04
+     },
+     {
+      "team_id": "8",
+      "team": "Phony Grossi",
+      "adds": 21,
+      "points_from_adds": 231.72,
+      "faab_spent": 81.0,
+      "points_per_faab_dollar": 2.86
+     },
+     {
+      "team_id": "5",
+      "team": "Denim Like A DeJean",
+      "adds": 13,
+      "points_from_adds": 228.3,
+      "faab_spent": 33.0,
+      "points_per_faab_dollar": 6.92
      },
      {
       "team_id": "4",
       "team": "Dad\u2019s To The Bone",
-      "adds": 10,
-      "points_from_adds": 95.28,
-      "faab_spent": 65.0,
-      "points_per_faab_dollar": 1.47
-     },
-     {
-      "team_id": "12",
-      "team": "The Pickups",
-      "adds": 15,
-      "points_from_adds": 67.48,
-      "faab_spent": 29.0,
-      "points_per_faab_dollar": 2.33
+      "adds": 26,
+      "points_from_adds": 201.58,
+      "faab_spent": 71.0,
+      "points_per_faab_dollar": 2.84
      },
      {
       "team_id": "2",
       "team": "BrowneyeVibeSesh",
-      "adds": 9,
-      "points_from_adds": 64.08,
+      "adds": 17,
+      "points_from_adds": 179.08,
+      "faab_spent": 0.0,
+      "points_per_faab_dollar": null
+     },
+     {
+      "team_id": "10",
+      "team": "The Chargers",
+      "adds": 7,
+      "points_from_adds": 170.6,
       "faab_spent": 0.0,
       "points_per_faab_dollar": null
      },
      {
       "team_id": "7",
       "team": "Orson Welles",
-      "adds": 6,
-      "points_from_adds": 48.88,
-      "faab_spent": 21.0,
-      "points_per_faab_dollar": 2.33
+      "adds": 15,
+      "points_from_adds": 149.38,
+      "faab_spent": 34.0,
+      "points_per_faab_dollar": 4.39
+     },
+     {
+      "team_id": "12",
+      "team": "The Pickups",
+      "adds": 29,
+      "points_from_adds": 146.48,
+      "faab_spent": 49.0,
+      "points_per_faab_dollar": 2.99
      }
     ],
     "top_pickups": [
@@ -3861,8 +4007,8 @@
       "week": 5,
       "bid": 0,
       "type": "WAIVER",
-      "starts": 8,
-      "points": 101.0
+      "starts": 9,
+      "points": 103.0
      },
      {
       "team": "The Herdsmen",
@@ -3870,11 +4016,29 @@
       "week": 2,
       "bid": 0,
       "type": "FREEAGENT",
-      "starts": 5,
-      "points": 84.6
+      "starts": 6,
+      "points": 94.5
      },
      {
-      "team": "Shaq List",
+      "team": "Matty Dawg Pound",
+      "player": "Cam Ward",
+      "week": 11,
+      "bid": 0,
+      "type": "FREEAGENT",
+      "starts": 4,
+      "points": 94.28
+     },
+     {
+      "team": "Matty Dawg Pound",
+      "player": "Cam Little",
+      "week": 8,
+      "bid": 0,
+      "type": "FREEAGENT",
+      "starts": 7,
+      "points": 81.0
+     },
+     {
+      "team": "The Chargers",
       "player": "Packers",
       "week": 2,
       "bid": 0,
@@ -3890,6 +4054,24 @@
       "type": "FREEAGENT",
       "starts": 3,
       "points": 65.44
+     },
+     {
+      "team": "Phony Grossi",
+      "player": "Will Reichard",
+      "week": 7,
+      "bid": 15,
+      "type": "WAIVER",
+      "starts": 8,
+      "points": 64.0
+     },
+     {
+      "team": "Ranus The Hiddeer",
+      "player": "Braelon Allen",
+      "week": 4,
+      "bid": 7,
+      "type": "WAIVER",
+      "starts": 6,
+      "points": 63.8
      },
      {
       "team": "Denim Like A DeJean",
@@ -3910,15 +4092,6 @@
       "points": 60.22
      },
      {
-      "team": "Phony Grossi",
-      "player": "Will Reichard",
-      "week": 7,
-      "bid": 15,
-      "type": "WAIVER",
-      "starts": 7,
-      "points": 58.0
-     },
-     {
       "team": "Matty Dawg Pound",
       "player": "Emanuel Wilson",
       "week": 3,
@@ -3928,15 +4101,6 @@
       "points": 57.9
      },
      {
-      "team": "Ranus The Hiddeer",
-      "player": "Braelon Allen",
-      "week": 4,
-      "bid": 7,
-      "type": "WAIVER",
-      "starts": 5,
-      "points": 56.5
-     },
-     {
       "team": "Football Guy's Guy",
       "player": "Aaron Rodgers",
       "week": 5,
@@ -3944,24 +4108,6 @@
       "type": "FREEAGENT",
       "starts": 3,
       "points": 53.6
-     },
-     {
-      "team": "Ranus The Hiddeer",
-      "player": "Evan McPherson",
-      "week": 7,
-      "bid": 0,
-      "type": "FREEAGENT",
-      "starts": 7,
-      "points": 53.0
-     },
-     {
-      "team": "Burrito",
-      "player": "Matt Gay",
-      "week": 7,
-      "bid": 0,
-      "type": "FREEAGENT",
-      "starts": 6,
-      "points": 53.0
      }
     ],
     "top_drop_regrets": [
@@ -3969,15 +4115,29 @@
       "team": "Ranus The Hiddeer",
       "dropped": "Cam Little",
       "week": 4,
-      "points_for_others": 89.0,
-      "starts_elsewhere": 8
+      "points_for_others": 98.0,
+      "starts_elsewhere": 9
      },
      {
       "team": "Burrito",
       "dropped": "Cam Little",
       "week": 7,
-      "points_for_others": 72.0,
-      "starts_elsewhere": 6
+      "points_for_others": 81.0,
+      "starts_elsewhere": 7
+     },
+     {
+      "team": "Ranus The Hiddeer",
+      "dropped": "Matt Gay",
+      "week": 6,
+      "points_for_others": 67.0,
+      "starts_elsewhere": 7
+     },
+     {
+      "team": "Ranus The Hiddeer",
+      "dropped": "Will Reichard",
+      "week": 6,
+      "points_for_others": 64.0,
+      "starts_elsewhere": 8
      },
      {
       "team": "BrowneyeVibeSesh",
@@ -3987,11 +4147,11 @@
       "starts_elsewhere": 4
      },
      {
-      "team": "Ranus The Hiddeer",
-      "dropped": "Will Reichard",
-      "week": 6,
-      "points_for_others": 58.0,
-      "starts_elsewhere": 7
+      "team": "Phony Grossi",
+      "dropped": "Kirk Cousins",
+      "week": 7,
+      "points_for_others": 55.5,
+      "starts_elsewhere": 5
      },
      {
       "team": "The Herdsmen",
@@ -4001,18 +4161,11 @@
       "starts_elsewhere": 7
      },
      {
-      "team": "Ranus The Hiddeer",
-      "dropped": "Matt Gay",
-      "week": 6,
-      "points_for_others": 53.0,
-      "starts_elsewhere": 6
-     },
-     {
-      "team": "Phony Grossi",
-      "dropped": "Kirk Cousins",
-      "week": 7,
-      "points_for_others": 50.96,
-      "starts_elsewhere": 4
+      "team": "The Herdsmen",
+      "dropped": "Chiefs",
+      "week": 5,
+      "points_for_others": 44.0,
+      "starts_elsewhere": 5
      },
      {
       "team": "Ranus The Hiddeer",
@@ -4022,18 +4175,11 @@
       "starts_elsewhere": 6
      },
      {
-      "team": "BrowneyeVibeSesh",
-      "dropped": "Bears",
-      "week": 3,
-      "points_for_others": 38.0,
+      "team": "Football Guy's Guy",
+      "dropped": "Kirk Cousins",
+      "week": 10,
+      "points_for_others": 42.86,
       "starts_elsewhere": 4
-     },
-     {
-      "team": "Phony Grossi",
-      "dropped": "Eddy Pineiro",
-      "week": 6,
-      "points_for_others": 30.0,
-      "starts_elsewhere": 5
      }
     ]
    },
@@ -4042,19 +4188,19 @@
      "date": "2026-10-09T13:53:51+00:00",
      "player": "Aaron Jones Sr.",
      "from": "The Herdsmen",
-     "to": "Shaq List",
-     "points_started_for_new_team": 6.6,
-     "starts_for_new_team": 2,
+     "to": "The Chargers",
+     "points_started_for_new_team": 13.3,
+     "starts_for_new_team": 3,
      "points_started_for_old_team": 12.8,
      "starts_for_old_team": 1
     },
     {
      "date": "2026-10-09T13:53:51+00:00",
      "player": "Matthew Golden",
-     "from": "Shaq List",
+     "from": "The Chargers",
      "to": "The Herdsmen",
-     "points_started_for_new_team": 101.4,
-     "starts_for_new_team": 8,
+     "points_started_for_new_team": 122.8,
+     "starts_for_new_team": 9,
      "points_started_for_old_team": 0,
      "starts_for_old_team": 0
     }
@@ -4065,28 +4211,28 @@
      "team": "Football Guy's Guy",
      "player": "Chuba Hubbard",
      "pos": "RB",
-     "starts": 10,
-     "points": 179.4,
-     "ppg": 17.94,
-     "positional_avg_per_start": 12.39,
-     "above_avg_total": 55.54,
-     "above_avg_per_start": 5.55,
-     "pct_above_avg": 44.84,
-     "share_of_team_points": 15.65
+     "starts": 11,
+     "points": 216.9,
+     "ppg": 19.72,
+     "positional_avg_per_start": 12.35,
+     "above_avg_total": 81.08,
+     "above_avg_per_start": 7.37,
+     "pct_above_avg": 59.7,
+     "share_of_team_points": 17.11
     },
     {
      "team_id": "2",
      "team": "BrowneyeVibeSesh",
      "player": "Christian McCaffrey",
      "pos": "RB",
-     "starts": 11,
-     "points": 198.4,
-     "ppg": 18.04,
-     "positional_avg_per_start": 12.39,
-     "above_avg_total": 62.15,
-     "above_avg_per_start": 5.65,
-     "pct_above_avg": 45.62,
-     "share_of_team_points": 16.22
+     "starts": 12,
+     "points": 209.0,
+     "ppg": 17.42,
+     "positional_avg_per_start": 12.35,
+     "above_avg_total": 60.83,
+     "above_avg_per_start": 5.07,
+     "pct_above_avg": 41.06,
+     "share_of_team_points": 15.77
     },
     {
      "team_id": "3",
@@ -4096,39 +4242,39 @@
      "starts": 13,
      "points": 193.5,
      "ppg": 14.88,
-     "positional_avg_per_start": 8.6,
-     "above_avg_total": 81.69,
-     "above_avg_per_start": 6.28,
-     "pct_above_avg": 73.05,
-     "share_of_team_points": 18.24
+     "positional_avg_per_start": 8.73,
+     "above_avg_total": 80.07,
+     "above_avg_per_start": 6.16,
+     "pct_above_avg": 70.58,
+     "share_of_team_points": 16.92
     },
     {
      "team_id": "4",
      "team": "Dad\u2019s To The Bone",
      "player": "James Cook III",
      "pos": "RB",
-     "starts": 12,
-     "points": 204.1,
-     "ppg": 17.01,
-     "positional_avg_per_start": 12.39,
-     "above_avg_total": 55.47,
-     "above_avg_per_start": 4.62,
-     "pct_above_avg": 37.32,
-     "share_of_team_points": 16.46
+     "starts": 13,
+     "points": 227.8,
+     "ppg": 17.52,
+     "positional_avg_per_start": 12.35,
+     "above_avg_total": 67.29,
+     "above_avg_per_start": 5.18,
+     "pct_above_avg": 41.92,
+     "share_of_team_points": 16.55
     },
     {
      "team_id": "5",
      "team": "Denim Like A DeJean",
      "player": "Tee Higgins",
      "pos": "WR",
-     "starts": 11,
-     "points": 128.7,
-     "ppg": 11.7,
-     "positional_avg_per_start": 8.6,
-     "above_avg_total": 34.09,
-     "above_avg_per_start": 3.1,
-     "pct_above_avg": 36.03,
-     "share_of_team_points": 11.15
+     "starts": 12,
+     "points": 133.3,
+     "ppg": 11.11,
+     "positional_avg_per_start": 8.73,
+     "above_avg_total": 28.59,
+     "above_avg_per_start": 2.38,
+     "pct_above_avg": 27.31,
+     "share_of_team_points": 10.97
     },
     {
      "team_id": "6",
@@ -4139,10 +4285,10 @@
      "points": 122.4,
      "ppg": 9.42,
      "positional_avg_per_start": 6.62,
-     "above_avg_total": 36.39,
-     "above_avg_per_start": 2.8,
-     "pct_above_avg": 42.31,
-     "share_of_team_points": 10.01
+     "above_avg_total": 36.29,
+     "above_avg_per_start": 2.79,
+     "pct_above_avg": 42.14,
+     "share_of_team_points": 9.46
     },
     {
      "team_id": "7",
@@ -4152,11 +4298,11 @@
      "starts": 8,
      "points": 103.6,
      "ppg": 12.95,
-     "positional_avg_per_start": 8.6,
-     "above_avg_total": 34.79,
-     "above_avg_per_start": 4.35,
-     "pct_above_avg": 50.56,
-     "share_of_team_points": 9.7
+     "positional_avg_per_start": 8.73,
+     "above_avg_total": 33.79,
+     "above_avg_per_start": 4.22,
+     "pct_above_avg": 48.41,
+     "share_of_team_points": 9.12
     },
     {
      "team_id": "8",
@@ -4166,67 +4312,67 @@
      "starts": 12,
      "points": 297.9,
      "ppg": 24.83,
-     "positional_avg_per_start": 12.39,
-     "above_avg_total": 149.27,
-     "above_avg_per_start": 12.44,
-     "pct_above_avg": 100.43,
-     "share_of_team_points": 24.51
+     "positional_avg_per_start": 12.35,
+     "above_avg_total": 149.73,
+     "above_avg_per_start": 12.48,
+     "pct_above_avg": 101.06,
+     "share_of_team_points": 22.42
     },
     {
      "team_id": "9",
      "team": "Ranus The Hiddeer",
      "player": "Jaxon Smith-Njigba",
      "pos": "WR",
-     "starts": 12,
-     "points": 207.16,
-     "ppg": 17.26,
-     "positional_avg_per_start": 8.6,
-     "above_avg_total": 103.95,
-     "above_avg_per_start": 8.66,
-     "pct_above_avg": 100.71,
-     "share_of_team_points": 15.98
+     "starts": 13,
+     "points": 242.26,
+     "ppg": 18.64,
+     "positional_avg_per_start": 8.73,
+     "above_avg_total": 128.83,
+     "above_avg_per_start": 9.91,
+     "pct_above_avg": 113.57,
+     "share_of_team_points": 16.98
     },
     {
      "team_id": "10",
-     "team": "Shaq List",
+     "team": "The Chargers",
      "player": "Ja'Marr Chase",
      "pos": "WR",
-     "starts": 12,
-     "points": 151.6,
-     "ppg": 12.63,
-     "positional_avg_per_start": 8.6,
-     "above_avg_total": 48.39,
-     "above_avg_per_start": 4.03,
-     "pct_above_avg": 46.88,
-     "share_of_team_points": 14.66
+     "starts": 13,
+     "points": 159.6,
+     "ppg": 12.28,
+     "positional_avg_per_start": 8.73,
+     "above_avg_total": 46.17,
+     "above_avg_per_start": 3.55,
+     "pct_above_avg": 40.7,
+     "share_of_team_points": 14.53
     },
     {
      "team_id": "11",
      "team": "The Herdsmen",
      "player": "Matthew Golden",
      "pos": "WR",
-     "starts": 8,
-     "points": 101.4,
-     "ppg": 12.68,
-     "positional_avg_per_start": 8.6,
-     "above_avg_total": 32.59,
-     "above_avg_per_start": 4.07,
-     "pct_above_avg": 47.36,
-     "share_of_team_points": 8.42
+     "starts": 9,
+     "points": 122.8,
+     "ppg": 13.64,
+     "positional_avg_per_start": 8.73,
+     "above_avg_total": 44.27,
+     "above_avg_per_start": 4.92,
+     "pct_above_avg": 56.37,
+     "share_of_team_points": 9.3
     },
     {
      "team_id": "12",
      "team": "The Pickups",
      "player": "Joe Burrow",
      "pos": "QB",
-     "starts": 11,
-     "points": 259.0,
-     "ppg": 23.55,
-     "positional_avg_per_start": 18.59,
-     "above_avg_total": 54.53,
-     "above_avg_per_start": 4.96,
-     "pct_above_avg": 26.67,
-     "share_of_team_points": 18.37
+     "starts": 12,
+     "points": 273.68,
+     "ppg": 22.81,
+     "positional_avg_per_start": 18.64,
+     "above_avg_total": 50.03,
+     "above_avg_per_start": 4.17,
+     "pct_above_avg": 22.37,
+     "share_of_team_points": 18.26
     }
    ],
    "keepers": [
@@ -4240,8 +4386,8 @@
        "cost_round": 7,
        "adp_round": 8,
        "season_points": 111.0,
-       "starts": 10,
-       "above_avg_per_start": 5.55,
+       "starts": 11,
+       "above_avg_per_start": 7.37,
        "ros_per_week": 5.26,
        "ros_pos_rank": "3 of 56"
       }
@@ -4257,8 +4403,8 @@
        "cost_round": 13,
        "adp_round": 8,
        "season_points": 59.5,
-       "starts": 11,
-       "above_avg_per_start": -0.15,
+       "starts": 12,
+       "above_avg_per_start": -0.21,
        "ros_per_week": 4.5,
        "ros_pos_rank": "8 of 56"
       },
@@ -4268,10 +4414,10 @@
        "cost_round": 6,
        "adp_round": 2,
        "season_points": 61.5,
-       "starts": 8,
-       "above_avg_per_start": 3.66,
+       "starts": 9,
+       "above_avg_per_start": 3.12,
        "ros_per_week": 2.76,
-       "ros_pos_rank": "2 of 18"
+       "ros_pos_rank": "2 of 19"
       }
      ]
     },
@@ -4286,9 +4432,9 @@
        "adp_round": 5,
        "season_points": 138.46,
        "starts": 6,
-       "above_avg_per_start": -4.76,
+       "above_avg_per_start": -4.81,
        "ros_per_week": 0.0,
-       "ros_pos_rank": "21 of 23"
+       "ros_pos_rank": "21 of 22"
       },
       {
        "player": "De'Von Achane",
@@ -4297,9 +4443,9 @@
        "adp_round": 2,
        "season_points": 17.6,
        "starts": 3,
-       "above_avg_per_start": -6.52,
+       "above_avg_per_start": -6.48,
        "ros_per_week": 0.0,
-       "ros_pos_rank": "54 of 56"
+       "ros_pos_rank": "52 of 56"
       }
      ]
     },
@@ -4313,10 +4459,10 @@
        "cost_round": 12,
        "adp_round": null,
        "season_points": 41.7,
-       "starts": 8,
-       "above_avg_per_start": 0.1,
-       "ros_per_week": 1.81,
-       "ros_pos_rank": "8 of 18"
+       "starts": 9,
+       "above_avg_per_start": 0.51,
+       "ros_per_week": 1.76,
+       "ros_pos_rank": "8 of 19"
       },
       {
        "player": "Chase Brown",
@@ -4325,9 +4471,9 @@
        "adp_round": 2,
        "season_points": 46.8,
        "starts": 9,
-       "above_avg_per_start": -4.2,
+       "above_avg_per_start": -4.16,
        "ros_per_week": 2.61,
-       "ros_pos_rank": "30 of 56"
+       "ros_pos_rank": "31 of 56"
       }
      ]
     },
@@ -4342,7 +4488,7 @@
        "adp_round": 3,
        "season_points": 60.5,
        "starts": 12,
-       "above_avg_per_start": 1.7,
+       "above_avg_per_start": 1.57,
        "ros_per_week": 2.27,
        "ros_pos_rank": "25 of 69"
       }
@@ -4358,10 +4504,10 @@
        "cost_round": 5,
        "adp_round": 2,
        "season_points": 52.1,
-       "starts": 10,
-       "above_avg_per_start": 1.65,
-       "ros_per_week": 2.75,
-       "ros_pos_rank": "14 of 69"
+       "starts": 11,
+       "above_avg_per_start": 1.35,
+       "ros_per_week": 2.76,
+       "ros_pos_rank": "13 of 69"
       },
       {
        "player": "Rico Dowdle",
@@ -4370,9 +4516,9 @@
        "adp_round": 7,
        "season_points": 20.0,
        "starts": 4,
-       "above_avg_per_start": -10.09,
+       "above_avg_per_start": -10.05,
        "ros_per_week": 1.79,
-       "ros_pos_rank": "41 of 56"
+       "ros_pos_rank": "40 of 56"
       }
      ]
     },
@@ -4386,8 +4532,8 @@
        "cost_round": 4,
        "adp_round": 3,
        "season_points": 25.0,
-       "starts": 9,
-       "above_avg_per_start": -2.99,
+       "starts": 10,
+       "above_avg_per_start": -3.43,
        "ros_per_week": 1.95,
        "ros_pos_rank": "38 of 69"
       },
@@ -4398,7 +4544,7 @@
        "adp_round": null,
        "season_points": 19.9,
        "starts": 2,
-       "above_avg_per_start": -5.04,
+       "above_avg_per_start": -5.0,
        "ros_per_week": 2.9,
        "ros_pos_rank": "26 of 56"
       }
@@ -4415,9 +4561,9 @@
        "adp_round": 4,
        "season_points": 59.4,
        "starts": 8,
-       "above_avg_per_start": -4.17,
+       "above_avg_per_start": -4.13,
        "ros_per_week": 2.65,
-       "ros_pos_rank": "28 of 56"
+       "ros_pos_rank": "29 of 56"
       }
      ]
     },
@@ -4432,9 +4578,9 @@
        "adp_round": 7,
        "season_points": 128.14,
        "starts": 6,
-       "above_avg_per_start": 4.42,
+       "above_avg_per_start": 4.37,
        "ros_per_week": 4.45,
-       "ros_pos_rank": "16 of 23"
+       "ros_pos_rank": "17 of 22"
       },
       {
        "player": "Jaxon Smith-Njigba",
@@ -4442,8 +4588,8 @@
        "cost_round": 1,
        "adp_round": 1,
        "season_points": 138.16,
-       "starts": 12,
-       "above_avg_per_start": 8.66,
+       "starts": 13,
+       "above_avg_per_start": 9.91,
        "ros_per_week": 3.76,
        "ros_pos_rank": "2 of 69"
       }
@@ -4451,7 +4597,7 @@
     },
     {
      "team_id": "10",
-     "team": "Shaq List",
+     "team": "The Chargers",
      "keepers": [
       {
        "player": "Kyle Pitts Sr.",
@@ -4461,8 +4607,8 @@
        "season_points": 43.1,
        "starts": 10,
        "above_avg_per_start": -1.72,
-       "ros_per_week": 1.32,
-       "ros_pos_rank": "14 of 18"
+       "ros_per_week": 1.26,
+       "ros_pos_rank": "14 of 19"
       },
       {
        "player": "Alec Pierce",
@@ -4471,7 +4617,7 @@
        "adp_round": 8,
        "season_points": 7.2,
        "starts": 1,
-       "above_avg_per_start": -7.5,
+       "above_avg_per_start": -7.63,
        "ros_per_week": 0.0,
        "ros_pos_rank": "69 of 69"
       }
@@ -4488,9 +4634,9 @@
        "adp_round": 3,
        "season_points": 111.5,
        "starts": 12,
-       "above_avg_per_start": 1.95,
+       "above_avg_per_start": 1.99,
        "ros_per_week": 3.28,
-       "ros_pos_rank": "21 of 56"
+       "ros_pos_rank": "20 of 56"
       },
       {
        "player": "Colston Loveland",
@@ -4499,9 +4645,9 @@
        "adp_round": 4,
        "season_points": 36.4,
        "starts": 11,
-       "above_avg_per_start": -1.73,
+       "above_avg_per_start": -1.74,
        "ros_per_week": 0.78,
-       "ros_pos_rank": "17 of 18"
+       "ros_pos_rank": "18 of 19"
       }
      ]
     },
@@ -4515,8 +4661,8 @@
        "cost_round": 8,
        "adp_round": 5,
        "season_points": 91.6,
-       "starts": 12,
-       "above_avg_per_start": 4.16,
+       "starts": 13,
+       "above_avg_per_start": 3.38,
        "ros_per_week": 5.17,
        "ros_pos_rank": "4 of 56"
       },
@@ -4526,8 +4672,8 @@
        "cost_round": 11,
        "adp_round": null,
        "season_points": 62.0,
-       "starts": 11,
-       "above_avg_per_start": -0.98,
+       "starts": 12,
+       "above_avg_per_start": -0.73,
        "ros_per_week": 2.25,
        "ros_pos_rank": "26 of 69"
       }
@@ -4579,27 +4725,7 @@
     {
      "team_id": "6",
      "team": "Matty Dawg Pound",
-     "trade": {
-      "give": [
-       "Malik Nabers",
-       "Samaje Perine"
-      ],
-      "get": [
-       "Chris Rodriguez Jr.",
-       "Mike Evans"
-      ],
-      "give_pos": [
-       "WR",
-       "RB"
-      ],
-      "get_pos": [
-       "RB",
-       "WR"
-      ],
-      "my_gain_per_week": 0.22,
-      "their_gain_per_week": 0.3,
-      "kind": "win-win"
-     }
+     "trade": null
     },
     {
      "team_id": "7",
@@ -4618,7 +4744,7 @@
     },
     {
      "team_id": "10",
-     "team": "Shaq List",
+     "team": "The Chargers",
      "trade": null
     },
     {
@@ -4828,7 +4954,7 @@
     },
     {
      "team_id": "10",
-     "team": "Shaq List",
+     "team": "The Chargers",
      "biggest_bust": {
       "player": "Breece Hall",
       "pos": "RB",
@@ -4895,40 +5021,63 @@
    ],
    "faab": {
     "budget_assumed": true,
-    "complete_history": false,
+    "complete_history": true,
     "only_executed_claims_visible": true,
     "by_team": [
      {
       "team_id": "12",
       "team": "The Pickups",
-      "waiver_bids_won": 10,
+      "waiver_bids_won": 19,
       "waiver_bids_lost": 0,
-      "waiver_bids_placed": 10,
-      "faab_spent": 29,
-      "faab_budget": 100,
-      "free_agent_adds": 5,
-      "big_bids": []
-     },
-     {
-      "team_id": "9",
-      "team": "Ranus The Hiddeer",
-      "waiver_bids_won": 9,
-      "waiver_bids_lost": 0,
-      "waiver_bids_placed": 9,
-      "faab_spent": 23,
+      "waiver_bids_placed": 19,
+      "faab_spent": 49,
       "faab_budget": 100,
       "free_agent_adds": 10,
       "big_bids": []
      },
      {
+      "team_id": "9",
+      "team": "Ranus The Hiddeer",
+      "waiver_bids_won": 16,
+      "waiver_bids_lost": 0,
+      "waiver_bids_placed": 16,
+      "faab_spent": 49,
+      "faab_budget": 100,
+      "free_agent_adds": 15,
+      "big_bids": []
+     },
+     {
+      "team_id": "11",
+      "team": "The Herdsmen",
+      "waiver_bids_won": 13,
+      "waiver_bids_lost": 0,
+      "waiver_bids_placed": 13,
+      "faab_spent": 62,
+      "faab_budget": 100,
+      "free_agent_adds": 14,
+      "big_bids": [
+       {
+        "player": "Tyler Allgeier",
+        "pos": "RB",
+        "bid": 14,
+        "week": 9,
+        "result": "won",
+        "starts": 1,
+        "points": 1.4,
+        "above_pos_avg": -10.95,
+        "points_per_dollar": 0.1
+       }
+      ]
+     },
+     {
       "team_id": "4",
       "team": "Dad\u2019s To The Bone",
-      "waiver_bids_won": 6,
+      "waiver_bids_won": 12,
       "waiver_bids_lost": 0,
-      "waiver_bids_placed": 6,
-      "faab_spent": 65,
+      "waiver_bids_placed": 12,
+      "faab_spent": 71,
       "faab_budget": 100,
-      "free_agent_adds": 4,
+      "free_agent_adds": 14,
       "big_bids": [
        {
         "player": "DeMario Douglas",
@@ -4938,7 +5087,7 @@
         "result": "won",
         "starts": 4,
         "points": 26.5,
-        "above_pos_avg": -7.9,
+        "above_pos_avg": -8.4,
         "points_per_dollar": 0.88
        },
        {
@@ -4949,31 +5098,99 @@
         "result": "won",
         "starts": 3,
         "points": 23.3,
-        "above_pos_avg": -2.5,
+        "above_pos_avg": -2.88,
         "points_per_dollar": 1.17
        }
       ]
      },
      {
-      "team_id": "11",
-      "team": "The Herdsmen",
+      "team_id": "8",
+      "team": "Phony Grossi",
+      "waiver_bids_won": 9,
+      "waiver_bids_lost": 0,
+      "waiver_bids_placed": 9,
+      "faab_spent": 81,
+      "faab_budget": 100,
+      "free_agent_adds": 12,
+      "big_bids": [
+       {
+        "player": "Dalton Kincaid",
+        "pos": "TE",
+        "bid": 16,
+        "week": 12,
+        "result": "won",
+        "starts": 2,
+        "points": 13.9,
+        "above_pos_avg": 0.65,
+        "points_per_dollar": 0.87
+       },
+       {
+        "player": "Will Reichard",
+        "pos": "K",
+        "bid": 15,
+        "week": 7,
+        "result": "won",
+        "starts": 8,
+        "points": 64.0,
+        "above_pos_avg": -7.38,
+        "points_per_dollar": 4.27
+       },
+       {
+        "player": "Fernando Mendoza",
+        "pos": "QB",
+        "bid": 15,
+        "week": 10,
+        "result": "won",
+        "starts": 0,
+        "points": 0,
+        "above_pos_avg": 0,
+        "points_per_dollar": 0.0
+       }
+      ]
+     },
+     {
+      "team_id": "1",
+      "team": "Football Guy's Guy",
       "waiver_bids_won": 6,
       "waiver_bids_lost": 0,
       "waiver_bids_placed": 6,
-      "faab_spent": 23,
+      "faab_spent": 53,
       "faab_budget": 100,
-      "free_agent_adds": 7,
-      "big_bids": []
+      "free_agent_adds": 21,
+      "big_bids": [
+       {
+        "player": "Sam Darnold",
+        "pos": "QB",
+        "bid": 22,
+        "week": 13,
+        "result": "won",
+        "starts": 1,
+        "points": 6.28,
+        "above_pos_avg": -12.36,
+        "points_per_dollar": 0.29
+       },
+       {
+        "player": "Jacoby Brissett",
+        "pos": "QB",
+        "bid": 11,
+        "week": 10,
+        "result": "won",
+        "starts": 0,
+        "points": 0,
+        "above_pos_avg": 0,
+        "points_per_dollar": 0.0
+       }
+      ]
      },
      {
       "team_id": "5",
       "team": "Denim Like A DeJean",
-      "waiver_bids_won": 4,
+      "waiver_bids_won": 6,
       "waiver_bids_lost": 0,
-      "waiver_bids_placed": 4,
-      "faab_spent": 15,
+      "waiver_bids_placed": 6,
+      "faab_spent": 33,
       "faab_budget": 100,
-      "free_agent_adds": 3,
+      "free_agent_adds": 7,
       "big_bids": [
        {
         "player": "Ollie Gordon II",
@@ -4983,44 +5200,32 @@
         "result": "won",
         "starts": 7,
         "points": 62.7,
-        "above_pos_avg": -24.0,
+        "above_pos_avg": -23.73,
         "points_per_dollar": 6.27
-       }
-      ]
-     },
-     {
-      "team_id": "8",
-      "team": "Phony Grossi",
-      "waiver_bids_won": 4,
-      "waiver_bids_lost": 0,
-      "waiver_bids_placed": 4,
-      "faab_spent": 31,
-      "faab_budget": 100,
-      "free_agent_adds": 6,
-      "big_bids": [
-       {
-        "player": "Will Reichard",
-        "pos": "K",
-        "bid": 15,
-        "week": 7,
-        "result": "won",
-        "starts": 7,
-        "points": 58.0,
-        "above_pos_avg": -4.19,
-        "points_per_dollar": 3.87
        }
       ]
      },
      {
       "team_id": "3",
       "team": "Burrito",
-      "waiver_bids_won": 2,
+      "waiver_bids_won": 5,
       "waiver_bids_lost": 0,
-      "waiver_bids_placed": 2,
-      "faab_spent": 32,
+      "waiver_bids_placed": 5,
+      "faab_spent": 78,
       "faab_budget": 100,
-      "free_agent_adds": 6,
+      "free_agent_adds": 11,
       "big_bids": [
+       {
+        "player": "Dylan Sampson",
+        "pos": "RB",
+        "bid": 20,
+        "week": 14,
+        "result": "won",
+        "starts": 0,
+        "points": 0,
+        "above_pos_avg": 0,
+        "points_per_dollar": 0.0
+       },
        {
         "player": "49ers",
         "pos": "DEF",
@@ -5029,7 +5234,7 @@
         "result": "won",
         "starts": 6,
         "points": 34.0,
-        "above_pos_avg": -7.08,
+        "above_pos_avg": -6.79,
         "points_per_dollar": 2.12
        },
        {
@@ -5042,18 +5247,40 @@
         "points": 0,
         "above_pos_avg": 0,
         "points_per_dollar": 0.0
+       },
+       {
+        "player": "Justice Hill",
+        "pos": "RB",
+        "bid": 15,
+        "week": 12,
+        "result": "won",
+        "starts": 2,
+        "points": 22.4,
+        "above_pos_avg": -2.29,
+        "points_per_dollar": 1.49
+       },
+       {
+        "player": "Audric Estime",
+        "pos": "RB",
+        "bid": 11,
+        "week": 10,
+        "result": "won",
+        "starts": 1,
+        "points": 1.1,
+        "above_pos_avg": -11.25,
+        "points_per_dollar": 0.1
        }
       ]
      },
      {
       "team_id": "7",
       "team": "Orson Welles",
-      "waiver_bids_won": 2,
+      "waiver_bids_won": 3,
       "waiver_bids_lost": 0,
-      "waiver_bids_placed": 2,
-      "faab_spent": 21,
+      "waiver_bids_placed": 3,
+      "faab_spent": 34,
       "faab_budget": 100,
-      "free_agent_adds": 4,
+      "free_agent_adds": 12,
       "big_bids": [
        {
         "player": "Kaelon Black",
@@ -5065,29 +5292,29 @@
         "points": 0,
         "above_pos_avg": 0,
         "points_per_dollar": 0.0
+       },
+       {
+        "player": "Xavier Hutchinson",
+        "pos": "WR",
+        "bid": 13,
+        "week": 11,
+        "result": "won",
+        "starts": 2,
+        "points": 2.4,
+        "above_pos_avg": -15.05,
+        "points_per_dollar": 0.18
        }
       ]
      },
      {
       "team_id": "10",
-      "team": "Shaq List",
+      "team": "The Chargers",
       "waiver_bids_won": 2,
       "waiver_bids_lost": 0,
       "waiver_bids_placed": 2,
       "faab_spent": 0,
       "faab_budget": 100,
-      "free_agent_adds": 3,
-      "big_bids": []
-     },
-     {
-      "team_id": "1",
-      "team": "Football Guy's Guy",
-      "waiver_bids_won": 1,
-      "waiver_bids_lost": 0,
-      "waiver_bids_placed": 1,
-      "faab_spent": 6,
-      "faab_budget": 100,
-      "free_agent_adds": 11,
+      "free_agent_adds": 5,
       "big_bids": []
      },
      {
@@ -5098,7 +5325,7 @@
       "waiver_bids_placed": 0,
       "faab_spent": 0,
       "faab_budget": 100,
-      "free_agent_adds": 9,
+      "free_agent_adds": 17,
       "big_bids": []
      },
      {
@@ -5109,7 +5336,7 @@
       "waiver_bids_placed": 0,
       "faab_spent": 0,
       "faab_budget": 100,
-      "free_agent_adds": 3,
+      "free_agent_adds": 12,
       "big_bids": []
      }
     ]
@@ -5130,74 +5357,75 @@
     10,
     11,
     12,
-    13
+    13,
+    14
    ],
    "positions": {
     "QB": {
-     "league_avg_per_week": 19.91,
+     "league_avg_per_week": 19.94,
      "teams": [
-      {
-       "team_id": "2",
-       "team": "Monkey Business",
-       "rank": 1,
-       "avg_per_week": 23.78,
-       "vs_league": 3.86,
-       "weeks_leading": 3
-      },
       {
        "team_id": "4",
        "team": "Hannah Lee's Revenge",
+       "rank": 1,
+       "avg_per_week": 23.32,
+       "vs_league": 3.38,
+       "weeks_leading": 3
+      },
+      {
+       "team_id": "2",
+       "team": "Monkey Business",
        "rank": 2,
-       "avg_per_week": 22.34,
-       "vs_league": 2.42,
-       "weeks_leading": 2
+       "avg_per_week": 23.2,
+       "vs_league": 3.26,
+       "weeks_leading": 3
       },
       {
        "team_id": "1",
        "team": "MakeMyTeamGreatAgain",
        "rank": 3,
-       "avg_per_week": 21.22,
-       "vs_league": 1.31,
+       "avg_per_week": 21.09,
+       "vs_league": 1.16,
        "weeks_leading": 2
       },
       {
        "team_id": "5",
        "team": "Ya Boi",
        "rank": 4,
-       "avg_per_week": 20.21,
-       "vs_league": 0.3,
+       "avg_per_week": 19.89,
+       "vs_league": -0.05,
        "weeks_leading": 4
       },
       {
        "team_id": "6",
        "team": "Kevin Jack's Team",
        "rank": 5,
-       "avg_per_week": 19.54,
-       "vs_league": -0.37,
+       "avg_per_week": 19.42,
+       "vs_league": -0.52,
        "weeks_leading": 1
       },
       {
        "team_id": "8",
        "team": "Ryan's Pierced Pigskin Posse",
        "rank": 6,
-       "avg_per_week": 19.0,
-       "vs_league": -0.91,
+       "avg_per_week": 18.86,
+       "vs_league": -1.08,
        "weeks_leading": 1
       },
       {
        "team_id": "7",
        "team": "Michael Scott's Team",
        "rank": 7,
-       "avg_per_week": 16.91,
-       "vs_league": -3.0,
+       "avg_per_week": 17.55,
+       "vs_league": -2.39,
        "weeks_leading": 0
       },
       {
        "team_id": "3",
        "team": "Fogle\u2019s Moguls",
        "rank": 8,
-       "avg_per_week": 16.3,
-       "vs_league": -3.62,
+       "avg_per_week": 16.18,
+       "vs_league": -3.76,
        "weeks_leading": 0
       }
      ],
@@ -5344,74 +5572,85 @@
         "team": "Ya Boi",
         "pts": 10.82
        }
+      },
+      {
+       "week": 14,
+       "best": {
+        "team": "Hannah Lee's Revenge",
+        "pts": 36.14
+       },
+       "worst": {
+        "team": "Fogle\u2019s Moguls",
+        "pts": 14.66
+       }
       }
      ]
     },
     "RB": {
-     "league_avg_per_week": 41.04,
+     "league_avg_per_week": 40.83,
      "teams": [
       {
        "team_id": "4",
        "team": "Hannah Lee's Revenge",
        "rank": 1,
-       "avg_per_week": 53.72,
-       "vs_league": 12.68,
+       "avg_per_week": 51.89,
+       "vs_league": 11.05,
        "weeks_leading": 4
-      },
-      {
-       "team_id": "6",
-       "team": "Kevin Jack's Team",
-       "rank": 2,
-       "avg_per_week": 47.5,
-       "vs_league": 6.46,
-       "weeks_leading": 2
       },
       {
        "team_id": "3",
        "team": "Fogle\u2019s Moguls",
+       "rank": 2,
+       "avg_per_week": 47.13,
+       "vs_league": 6.29,
+       "weeks_leading": 5
+      },
+      {
+       "team_id": "6",
+       "team": "Kevin Jack's Team",
        "rank": 3,
-       "avg_per_week": 45.07,
-       "vs_league": 4.03,
-       "weeks_leading": 4
+       "avg_per_week": 47.08,
+       "vs_league": 6.24,
+       "weeks_leading": 2
       },
       {
        "team_id": "2",
        "team": "Monkey Business",
        "rank": 4,
-       "avg_per_week": 43.77,
-       "vs_league": 2.73,
+       "avg_per_week": 41.66,
+       "vs_league": 0.83,
        "weeks_leading": 1
       },
       {
        "team_id": "1",
        "team": "MakeMyTeamGreatAgain",
        "rank": 5,
-       "avg_per_week": 41.34,
-       "vs_league": 0.31,
+       "avg_per_week": 41.46,
+       "vs_league": 0.63,
        "weeks_leading": 2
       },
       {
        "team_id": "7",
        "team": "Michael Scott's Team",
        "rank": 6,
-       "avg_per_week": 37.92,
-       "vs_league": -3.12,
+       "avg_per_week": 37.21,
+       "vs_league": -3.62,
        "weeks_leading": 0
       },
       {
        "team_id": "5",
        "team": "Ya Boi",
        "rank": 7,
-       "avg_per_week": 30.63,
-       "vs_league": -10.41,
+       "avg_per_week": 30.86,
+       "vs_league": -9.97,
        "weeks_leading": 0
       },
       {
        "team_id": "8",
        "team": "Ryan's Pierced Pigskin Posse",
        "rank": 8,
-       "avg_per_week": 28.35,
-       "vs_league": -12.69,
+       "avg_per_week": 29.37,
+       "vs_league": -11.46,
        "weeks_leading": 0
       }
      ],
@@ -5558,74 +5797,85 @@
         "team": "Ya Boi",
         "pts": 19.0
        }
+      },
+      {
+       "week": 14,
+       "best": {
+        "team": "Fogle\u2019s Moguls",
+        "pts": 73.9
+       },
+       "worst": {
+        "team": "Monkey Business",
+        "pts": 14.3
+       }
       }
      ]
     },
     "WR": {
-     "league_avg_per_week": 28.12,
+     "league_avg_per_week": 28.47,
      "teams": [
       {
        "team_id": "8",
        "team": "Ryan's Pierced Pigskin Posse",
        "rank": 1,
-       "avg_per_week": 43.97,
-       "vs_league": 15.85,
+       "avg_per_week": 40.96,
+       "vs_league": 12.49,
        "weeks_leading": 5
-      },
-      {
-       "team_id": "2",
-       "team": "Monkey Business",
-       "rank": 2,
-       "avg_per_week": 32.52,
-       "vs_league": 4.4,
-       "weeks_leading": 3
       },
       {
        "team_id": "7",
        "team": "Michael Scott's Team",
+       "rank": 2,
+       "avg_per_week": 34.0,
+       "vs_league": 5.54,
+       "weeks_leading": 4
+      },
+      {
+       "team_id": "2",
+       "team": "Monkey Business",
        "rank": 3,
-       "avg_per_week": 31.47,
-       "vs_league": 3.36,
+       "avg_per_week": 33.59,
+       "vs_league": 5.12,
        "weeks_leading": 3
       },
       {
        "team_id": "5",
        "team": "Ya Boi",
        "rank": 4,
-       "avg_per_week": 27.11,
-       "vs_league": -1.01,
+       "avg_per_week": 28.16,
+       "vs_league": -0.31,
        "weeks_leading": 1
       },
       {
        "team_id": "3",
        "team": "Fogle\u2019s Moguls",
        "rank": 5,
-       "avg_per_week": 26.35,
-       "vs_league": -1.77,
+       "avg_per_week": 26.0,
+       "vs_league": -2.47,
        "weeks_leading": 1
-      },
-      {
-       "team_id": "4",
-       "team": "Hannah Lee's Revenge",
-       "rank": 6,
-       "avg_per_week": 22.42,
-       "vs_league": -5.69,
-       "weeks_leading": 0
       },
       {
        "team_id": "1",
        "team": "MakeMyTeamGreatAgain",
+       "rank": 6,
+       "avg_per_week": 23.28,
+       "vs_league": -5.19,
+       "weeks_leading": 0
+      },
+      {
+       "team_id": "4",
+       "team": "Hannah Lee's Revenge",
        "rank": 7,
-       "avg_per_week": 21.28,
-       "vs_league": -6.83,
+       "avg_per_week": 22.16,
+       "vs_league": -6.31,
        "weeks_leading": 0
       },
       {
        "team_id": "6",
        "team": "Kevin Jack's Team",
        "rank": 8,
-       "avg_per_week": 19.82,
-       "vs_league": -8.3,
+       "avg_per_week": 19.61,
+       "vs_league": -8.85,
        "weeks_leading": 0
       }
      ],
@@ -5772,66 +6022,77 @@
         "team": "Monkey Business",
         "pts": 5.9
        }
+      },
+      {
+       "week": 14,
+       "best": {
+        "team": "Michael Scott's Team",
+        "pts": 66.9
+       },
+       "worst": {
+        "team": "Ryan's Pierced Pigskin Posse",
+        "pts": 1.8
+       }
       }
      ]
     },
     "TE": {
-     "league_avg_per_week": 7.27,
+     "league_avg_per_week": 7.33,
      "teams": [
       {
        "team_id": "5",
        "team": "Ya Boi",
        "rank": 1,
-       "avg_per_week": 10.87,
-       "vs_league": 3.6,
-       "weeks_leading": 1
+       "avg_per_week": 11.24,
+       "vs_league": 3.9,
+       "weeks_leading": 2
       },
       {
        "team_id": "3",
        "team": "Fogle\u2019s Moguls",
        "rank": 2,
-       "avg_per_week": 9.82,
-       "vs_league": 2.56,
+       "avg_per_week": 9.51,
+       "vs_league": 2.18,
        "weeks_leading": 6
       },
       {
        "team_id": "8",
        "team": "Ryan's Pierced Pigskin Posse",
        "rank": 3,
-       "avg_per_week": 9.56,
-       "vs_league": 2.3,
+       "avg_per_week": 9.45,
+       "vs_league": 2.12,
        "weeks_leading": 2
       },
       {
        "team_id": "2",
        "team": "Monkey Business",
        "rank": 4,
-       "avg_per_week": 7.23,
-       "vs_league": -0.04,
+       "avg_per_week": 7.46,
+       "vs_league": 0.13,
        "weeks_leading": 0
-      },
-      {
-       "team_id": "1",
-       "team": "MakeMyTeamGreatAgain",
-       "rank": 5,
-       "avg_per_week": 5.57,
-       "vs_league": -1.7,
-       "weeks_leading": 1
       },
       {
        "team_id": "6",
        "team": "Kevin Jack's Team",
+       "rank": 5,
+       "avg_per_week": 5.83,
+       "vs_league": -1.5,
+       "weeks_leading": 1
+      },
+      {
+       "team_id": "1",
+       "team": "MakeMyTeamGreatAgain",
        "rank": 6,
-       "avg_per_week": 5.31,
-       "vs_league": -1.96,
+       "avg_per_week": 5.41,
+       "vs_league": -1.92,
        "weeks_leading": 1
       },
       {
        "team_id": "4",
        "team": "Hannah Lee's Revenge",
        "rank": 7,
-       "avg_per_week": 5.09,
-       "vs_league": -2.17,
+       "avg_per_week": 5.07,
+       "vs_league": -2.26,
        "weeks_leading": 2
       },
       {
@@ -5839,7 +6100,7 @@
        "team": "Michael Scott's Team",
        "rank": 8,
        "avg_per_week": 4.68,
-       "vs_league": -2.59,
+       "vs_league": -2.65,
        "weeks_leading": 0
       }
      ],
@@ -5986,6 +6247,17 @@
         "team": "Michael Scott's Team",
         "pts": 1.7
        }
+      },
+      {
+       "week": 14,
+       "best": {
+        "team": "Ya Boi",
+        "pts": 16.0
+       },
+       "worst": {
+        "team": "MakeMyTeamGreatAgain",
+        "pts": 3.4
+       }
       }
      ]
     },
@@ -5998,7 +6270,7 @@
        "rank": 1,
        "avg_per_week": 0.0,
        "vs_league": 0.0,
-       "weeks_leading": 13
+       "weeks_leading": 14
       },
       {
        "team_id": "2",
@@ -6200,6 +6472,17 @@
         "team": "MakeMyTeamGreatAgain",
         "pts": 0.0
        }
+      },
+      {
+       "week": 14,
+       "best": {
+        "team": "MakeMyTeamGreatAgain",
+        "pts": 0.0
+       },
+       "worst": {
+        "team": "MakeMyTeamGreatAgain",
+        "pts": 0.0
+       }
       }
      ]
     },
@@ -6210,65 +6493,65 @@
        "team_id": "3",
        "team": "Fogle\u2019s Moguls",
        "rank": 1,
-       "avg_per_week": 12.92,
-       "vs_league": 3.23,
+       "avg_per_week": 12.93,
+       "vs_league": 3.24,
        "weeks_leading": 3
       },
       {
        "team_id": "2",
        "team": "Monkey Business",
        "rank": 2,
-       "avg_per_week": 11.31,
-       "vs_league": 1.62,
+       "avg_per_week": 10.71,
+       "vs_league": 1.03,
        "weeks_leading": 3
       },
       {
        "team_id": "6",
        "team": "Kevin Jack's Team",
        "rank": 3,
-       "avg_per_week": 9.85,
-       "vs_league": 0.15,
-       "weeks_leading": 2
+       "avg_per_week": 10.43,
+       "vs_league": 0.74,
+       "weeks_leading": 3
       },
       {
        "team_id": "7",
        "team": "Michael Scott's Team",
        "rank": 4,
-       "avg_per_week": 9.08,
-       "vs_league": -0.62,
+       "avg_per_week": 9.21,
+       "vs_league": -0.47,
        "weeks_leading": 1
       },
       {
        "team_id": "1",
        "team": "MakeMyTeamGreatAgain",
        "rank": 5,
-       "avg_per_week": 8.77,
-       "vs_league": -0.92,
+       "avg_per_week": 8.79,
+       "vs_league": -0.9,
        "weeks_leading": 2
       },
       {
-       "team_id": "5",
-       "team": "Ya Boi",
+       "team_id": "4",
+       "team": "Hannah Lee's Revenge",
        "rank": 6,
-       "avg_per_week": 8.69,
-       "vs_league": -1.0,
-       "weeks_leading": 2
+       "avg_per_week": 8.64,
+       "vs_league": -1.04,
+       "weeks_leading": 0
       },
       {
        "team_id": "8",
        "team": "Ryan's Pierced Pigskin Posse",
        "rank": 7,
-       "avg_per_week": 8.62,
-       "vs_league": -1.08,
+       "avg_per_week": 8.43,
+       "vs_league": -1.26,
        "weeks_leading": 0
       },
       {
-       "team_id": "4",
-       "team": "Hannah Lee's Revenge",
+       "team_id": "5",
+       "team": "Ya Boi",
        "rank": 8,
-       "avg_per_week": 8.31,
-       "vs_league": -1.38,
-       "weeks_leading": 0
+       "avg_per_week": 8.36,
+       "vs_league": -1.33,
+       "weeks_leading": 2
       }
      ],
      "weekly": [
@@ -6414,120 +6697,30 @@
         "team": "Michael Scott's Team",
         "pts": 6.0
        }
+      },
+      {
+       "week": 14,
+       "best": {
+        "team": "Kevin Jack's Team",
+        "pts": 18.0
+       },
+       "worst": {
+        "team": "Monkey Business",
+        "pts": 3.0
+       }
       }
      ]
     }
    },
    "projections": [
     {
-     "team_id": "8",
-     "team": "Ryan's Pierced Pigskin Posse",
-     "games": 13,
-     "avg_diff": 11.04,
-     "stdev": 20.89,
-     "weeks_over": 8,
-     "weeks_under": 5,
-     "best_week": {
-      "week": 12,
-      "actual": 150.64,
-      "projected": 99.54,
-      "diff": 51.1
-     },
-     "worst_week": {
-      "week": 1,
-      "actual": 84.96,
-      "projected": 100.04,
-      "diff": -15.08
-     },
-     "weekly": [
-      {
-       "week": 1,
-       "actual": 84.96,
-       "projected": 100.04,
-       "diff": -15.08
-      },
-      {
-       "week": 2,
-       "actual": 113.46,
-       "projected": 95.93,
-       "diff": 17.53
-      },
-      {
-       "week": 3,
-       "actual": 85.94,
-       "projected": 95.81,
-       "diff": -9.87
-      },
-      {
-       "week": 4,
-       "actual": 142.88,
-       "projected": 99.44,
-       "diff": 43.44
-      },
-      {
-       "week": 5,
-       "actual": 107.1,
-       "projected": 96.83,
-       "diff": 10.27
-      },
-      {
-       "week": 6,
-       "actual": 76.9,
-       "projected": 88.24,
-       "diff": -11.34
-      },
-      {
-       "week": 7,
-       "actual": 104.22,
-       "projected": 104.25,
-       "diff": -0.03
-      },
-      {
-       "week": 8,
-       "actual": 76.0,
-       "projected": 83.72,
-       "diff": -7.72
-      },
-      {
-       "week": 9,
-       "actual": 126.86,
-       "projected": 113.15,
-       "diff": 13.71
-      },
-      {
-       "week": 10,
-       "actual": 135.04,
-       "projected": 95.37,
-       "diff": 39.67
-      },
-      {
-       "week": 11,
-       "actual": 110.46,
-       "projected": 104.54,
-       "diff": 5.92
-      },
-      {
-       "week": 12,
-       "actual": 150.64,
-       "projected": 99.54,
-       "diff": 51.1
-      },
-      {
-       "week": 13,
-       "actual": 109.0,
-       "projected": 103.07,
-       "diff": 5.93
-      }
-     ]
-    },
-    {
      "team_id": "2",
      "team": "Monkey Business",
-     "games": 13,
-     "avg_diff": 11.01,
-     "stdev": 24.01,
+     "games": 14,
+     "avg_diff": 9.39,
+     "stdev": 23.87,
      "weeks_over": 9,
-     "weeks_under": 4,
+     "weeks_under": 5,
      "best_week": {
       "week": 8,
       "actual": 164.68,
@@ -6618,16 +6811,129 @@
        "actual": 69.54,
        "projected": 106.0,
        "diff": -36.46
+      },
+      {
+       "week": 14,
+       "actual": 90.98,
+       "projected": 102.71,
+       "diff": -11.73
+      }
+     ]
+    },
+    {
+     "team_id": "8",
+     "team": "Ryan's Pierced Pigskin Posse",
+     "games": 14,
+     "avg_diff": 8.03,
+     "stdev": 22.87,
+     "weeks_over": 8,
+     "weeks_under": 6,
+     "best_week": {
+      "week": 12,
+      "actual": 150.64,
+      "projected": 99.54,
+      "diff": 51.1
+     },
+     "worst_week": {
+      "week": 14,
+      "actual": 75.42,
+      "projected": 106.53,
+      "diff": -31.11
+     },
+     "weekly": [
+      {
+       "week": 1,
+       "actual": 84.96,
+       "projected": 100.04,
+       "diff": -15.08
+      },
+      {
+       "week": 2,
+       "actual": 113.46,
+       "projected": 95.93,
+       "diff": 17.53
+      },
+      {
+       "week": 3,
+       "actual": 85.94,
+       "projected": 95.81,
+       "diff": -9.87
+      },
+      {
+       "week": 4,
+       "actual": 142.88,
+       "projected": 99.44,
+       "diff": 43.44
+      },
+      {
+       "week": 5,
+       "actual": 107.1,
+       "projected": 96.83,
+       "diff": 10.27
+      },
+      {
+       "week": 6,
+       "actual": 76.9,
+       "projected": 88.24,
+       "diff": -11.34
+      },
+      {
+       "week": 7,
+       "actual": 104.22,
+       "projected": 104.25,
+       "diff": -0.03
+      },
+      {
+       "week": 8,
+       "actual": 76.0,
+       "projected": 83.72,
+       "diff": -7.72
+      },
+      {
+       "week": 9,
+       "actual": 126.86,
+       "projected": 113.15,
+       "diff": 13.71
+      },
+      {
+       "week": 10,
+       "actual": 135.04,
+       "projected": 95.37,
+       "diff": 39.67
+      },
+      {
+       "week": 11,
+       "actual": 110.46,
+       "projected": 104.54,
+       "diff": 5.92
+      },
+      {
+       "week": 12,
+       "actual": 150.64,
+       "projected": 99.54,
+       "diff": 51.1
+      },
+      {
+       "week": 13,
+       "actual": 109.0,
+       "projected": 103.07,
+       "diff": 5.93
+      },
+      {
+       "week": 14,
+       "actual": 75.42,
+       "projected": 106.53,
+       "diff": -31.11
       }
      ]
     },
     {
      "team_id": "5",
      "team": "Ya Boi",
-     "games": 13,
-     "avg_diff": 0.56,
-     "stdev": 16.78,
-     "weeks_over": 6,
+     "games": 14,
+     "avg_diff": 1.6,
+     "stdev": 16.6,
+     "weeks_over": 7,
      "weeks_under": 7,
      "best_week": {
       "week": 10,
@@ -6719,17 +7025,23 @@
        "actual": 91.82,
        "projected": 91.42,
        "diff": 0.4
+      },
+      {
+       "week": 14,
+       "actual": 111.4,
+       "projected": 96.32,
+       "diff": 15.08
       }
      ]
     },
     {
      "team_id": "4",
      "team": "Hannah Lee's Revenge",
-     "games": 13,
-     "avg_diff": 0.18,
-     "stdev": 25.73,
+     "games": 14,
+     "avg_diff": -0.62,
+     "stdev": 24.96,
      "weeks_over": 7,
-     "weeks_under": 6,
+     "weeks_under": 7,
      "best_week": {
       "week": 1,
       "actual": 150.86,
@@ -6820,16 +7132,22 @@
        "actual": 113.88,
        "projected": 108.28,
        "diff": 5.6
+      },
+      {
+       "week": 14,
+       "actual": 100.74,
+       "projected": 111.8,
+       "diff": -11.06
       }
      ]
     },
     {
      "team_id": "3",
      "team": "Fogle\u2019s Moguls",
-     "games": 13,
-     "avg_diff": -3.28,
-     "stdev": 22.8,
-     "weeks_over": 6,
+     "games": 14,
+     "avg_diff": -2.64,
+     "stdev": 22.09,
+     "weeks_over": 7,
      "weeks_under": 7,
      "best_week": {
       "week": 4,
@@ -6921,117 +7239,22 @@
        "actual": 107.3,
        "projected": 115.18,
        "diff": -7.88
-      }
-     ]
-    },
-    {
-     "team_id": "6",
-     "team": "Kevin Jack's Team",
-     "games": 13,
-     "avg_diff": -3.61,
-     "stdev": 18.43,
-     "weeks_over": 7,
-     "weeks_under": 6,
-     "best_week": {
-      "week": 8,
-      "actual": 134.98,
-      "projected": 107.89,
-      "diff": 27.09
-     },
-     "worst_week": {
-      "week": 9,
-      "actual": 70.36,
-      "projected": 108.98,
-      "diff": -38.62
-     },
-     "weekly": [
-      {
-       "week": 1,
-       "actual": 113.16,
-       "projected": 104.05,
-       "diff": 9.11
       },
       {
-       "week": 2,
-       "actual": 100.12,
-       "projected": 101.72,
-       "diff": -1.6
-      },
-      {
-       "week": 3,
-       "actual": 94.46,
-       "projected": 105.12,
-       "diff": -10.66
-      },
-      {
-       "week": 4,
-       "actual": 109.38,
-       "projected": 103.49,
-       "diff": 5.89
-      },
-      {
-       "week": 5,
-       "actual": 119.94,
-       "projected": 112.69,
-       "diff": 7.25
-      },
-      {
-       "week": 6,
-       "actual": 84.5,
-       "projected": 97.9,
-       "diff": -13.4
-      },
-      {
-       "week": 7,
-       "actual": 126.72,
-       "projected": 111.0,
-       "diff": 15.72
-      },
-      {
-       "week": 8,
-       "actual": 134.98,
-       "projected": 107.89,
-       "diff": 27.09
-      },
-      {
-       "week": 9,
-       "actual": 70.36,
-       "projected": 108.98,
-       "diff": -38.62
-      },
-      {
-       "week": 10,
-       "actual": 108.3,
-       "projected": 105.27,
-       "diff": 3.03
-      },
-      {
-       "week": 11,
-       "actual": 77.74,
-       "projected": 113.43,
-       "diff": -35.69
-      },
-      {
-       "week": 12,
-       "actual": 104.0,
-       "projected": 100.34,
-       "diff": 3.66
-      },
-      {
-       "week": 13,
-       "actual": 82.46,
-       "projected": 101.19,
-       "diff": -18.73
+       "week": 14,
+       "actual": 128.46,
+       "projected": 122.74,
+       "diff": 5.72
       }
      ]
     },
     {
      "team_id": "1",
      "team": "MakeMyTeamGreatAgain",
-     "games": 13,
-     "avg_diff": -3.9,
-     "stdev": 19.92,
-     "weeks_over": 4,
+     "games": 14,
+     "avg_diff": -2.7,
+     "stdev": 19.67,
+     "weeks_over": 5,
      "weeks_under": 9,
      "best_week": {
       "week": 13,
@@ -7123,22 +7346,135 @@
        "actual": 136.42,
        "projected": 91.94,
        "diff": 44.48
+      },
+      {
+       "week": 14,
+       "actual": 124.08,
+       "projected": 111.21,
+       "diff": 12.87
+      }
+     ]
+    },
+    {
+     "team_id": "6",
+     "team": "Kevin Jack's Team",
+     "games": 14,
+     "avg_diff": -3.06,
+     "stdev": 17.87,
+     "weeks_over": 8,
+     "weeks_under": 6,
+     "best_week": {
+      "week": 8,
+      "actual": 134.98,
+      "projected": 107.89,
+      "diff": 27.09
+     },
+     "worst_week": {
+      "week": 9,
+      "actual": 70.36,
+      "projected": 108.98,
+      "diff": -38.62
+     },
+     "weekly": [
+      {
+       "week": 1,
+       "actual": 113.16,
+       "projected": 104.05,
+       "diff": 9.11
+      },
+      {
+       "week": 2,
+       "actual": 100.12,
+       "projected": 101.72,
+       "diff": -1.6
+      },
+      {
+       "week": 3,
+       "actual": 94.46,
+       "projected": 105.12,
+       "diff": -10.66
+      },
+      {
+       "week": 4,
+       "actual": 109.38,
+       "projected": 103.49,
+       "diff": 5.89
+      },
+      {
+       "week": 5,
+       "actual": 119.94,
+       "projected": 112.69,
+       "diff": 7.25
+      },
+      {
+       "week": 6,
+       "actual": 84.5,
+       "projected": 97.9,
+       "diff": -13.4
+      },
+      {
+       "week": 7,
+       "actual": 126.72,
+       "projected": 111.0,
+       "diff": 15.72
+      },
+      {
+       "week": 8,
+       "actual": 134.98,
+       "projected": 107.89,
+       "diff": 27.09
+      },
+      {
+       "week": 9,
+       "actual": 70.36,
+       "projected": 108.98,
+       "diff": -38.62
+      },
+      {
+       "week": 10,
+       "actual": 108.3,
+       "projected": 105.27,
+       "diff": 3.03
+      },
+      {
+       "week": 11,
+       "actual": 77.74,
+       "projected": 113.43,
+       "diff": -35.69
+      },
+      {
+       "week": 12,
+       "actual": 104.0,
+       "projected": 100.34,
+       "diff": 3.66
+      },
+      {
+       "week": 13,
+       "actual": 82.46,
+       "projected": 101.19,
+       "diff": -18.73
+      },
+      {
+       "week": 14,
+       "actual": 107.08,
+       "projected": 102.97,
+       "diff": 4.11
       }
      ]
     },
     {
      "team_id": "7",
      "team": "Michael Scott's Team",
-     "games": 13,
-     "avg_diff": -6.32,
-     "stdev": 16.87,
-     "weeks_over": 5,
+     "games": 14,
+     "avg_diff": -3.4,
+     "stdev": 19.36,
+     "weeks_over": 6,
      "weeks_under": 8,
      "best_week": {
-      "week": 7,
-      "actual": 127.62,
-      "projected": 112.37,
-      "diff": 15.25
+      "week": 14,
+      "actual": 136.54,
+      "projected": 102.05,
+      "diff": 34.49
      },
      "worst_week": {
       "week": 2,
@@ -7224,6 +7560,12 @@
        "actual": 79.72,
        "projected": 109.29,
        "diff": -29.57
+      },
+      {
+       "week": 14,
+       "actual": 136.54,
+       "projected": 102.05,
+       "diff": 34.49
       }
      ]
     }
@@ -7233,11 +7575,11 @@
      {
       "team_id": "6",
       "team": "Kevin Jack's Team",
-      "weeks": 13,
-      "total_points_left": 236.42,
-      "avg_per_week": 18.19,
-      "weeks_15_plus_left": 8,
-      "efficiency": 0.849,
+      "weeks": 14,
+      "total_points_left": 251.42,
+      "avg_per_week": 17.96,
+      "weeks_15_plus_left": 9,
+      "efficiency": 0.851,
       "avoidable_losses": [
        {
         "week": 1,
@@ -7300,11 +7642,11 @@
      {
       "team_id": "7",
       "team": "Michael Scott's Team",
-      "weeks": 13,
-      "total_points_left": 217.02,
-      "avg_per_week": 16.69,
+      "weeks": 14,
+      "total_points_left": 224.32,
+      "avg_per_week": 16.02,
       "weeks_15_plus_left": 6,
-      "efficiency": 0.857,
+      "efficiency": 0.865,
       "avoidable_losses": [
        {
         "week": 2,
@@ -7325,20 +7667,20 @@
      {
       "team_id": "2",
       "team": "Monkey Business",
-      "weeks": 13,
-      "total_points_left": 211.4,
-      "avg_per_week": 16.26,
+      "weeks": 14,
+      "total_points_left": 222.5,
+      "avg_per_week": 15.89,
       "weeks_15_plus_left": 8,
-      "efficiency": 0.879,
+      "efficiency": 0.88,
       "avoidable_losses": []
      },
      {
       "team_id": "3",
       "team": "Fogle\u2019s Moguls",
-      "weeks": 13,
-      "total_points_left": 187.92,
-      "avg_per_week": 14.46,
-      "weeks_15_plus_left": 7,
+      "weeks": 14,
+      "total_points_left": 205.32,
+      "avg_per_week": 14.67,
+      "weeks_15_plus_left": 8,
       "efficiency": 0.884,
       "avoidable_losses": [
        {
@@ -7351,13 +7693,23 @@
       ]
      },
      {
+      "team_id": "8",
+      "team": "Ryan's Pierced Pigskin Posse",
+      "weeks": 14,
+      "total_points_left": 180.34,
+      "avg_per_week": 12.88,
+      "weeks_15_plus_left": 7,
+      "efficiency": 0.893,
+      "avoidable_losses": []
+     },
+     {
       "team_id": "4",
       "team": "Hannah Lee's Revenge",
-      "weeks": 13,
-      "total_points_left": 172.48,
-      "avg_per_week": 13.27,
+      "weeks": 14,
+      "total_points_left": 179.78,
+      "avg_per_week": 12.84,
       "weeks_15_plus_left": 6,
-      "efficiency": 0.894,
+      "efficiency": 0.896,
       "avoidable_losses": [
        {
         "week": 4,
@@ -7369,23 +7721,13 @@
       ]
      },
      {
-      "team_id": "8",
-      "team": "Ryan's Pierced Pigskin Posse",
-      "weeks": 13,
-      "total_points_left": 171.24,
-      "avg_per_week": 13.17,
-      "weeks_15_plus_left": 7,
-      "efficiency": 0.893,
-      "avoidable_losses": []
-     },
-     {
       "team_id": "1",
       "team": "MakeMyTeamGreatAgain",
-      "weeks": 13,
-      "total_points_left": 161.94,
-      "avg_per_week": 12.46,
+      "weeks": 14,
+      "total_points_left": 168.8,
+      "avg_per_week": 12.06,
       "weeks_15_plus_left": 4,
-      "efficiency": 0.887,
+      "efficiency": 0.892,
       "avoidable_losses": [
        {
         "week": 5,
@@ -7413,11 +7755,11 @@
      {
       "team_id": "5",
       "team": "Ya Boi",
-      "weeks": 13,
-      "total_points_left": 149.3,
-      "avg_per_week": 11.48,
+      "weeks": 14,
+      "total_points_left": 155.8,
+      "avg_per_week": 11.13,
       "weeks_15_plus_left": 3,
-      "efficiency": 0.895,
+      "efficiency": 0.898,
       "avoidable_losses": [
        {
         "week": 3,
@@ -7569,10 +7911,10 @@
    },
    "players": {
     "positional_average_per_start": {
-     "QB": 19.91,
-     "RB": 13.17,
-     "WR": 9.88,
-     "TE": 7.0,
+     "QB": 19.94,
+     "RB": 13.03,
+     "WR": 10.06,
+     "TE": 7.08,
      "DEF": 9.69
     },
     "team_mvps": [
@@ -7582,12 +7924,12 @@
       "mvp": {
        "team_id": "1",
        "team": "MakeMyTeamGreatAgain",
-       "player": "Brock Purdy",
-       "pos": "QB",
-       "starts": 8,
-       "points": 191.74,
-       "above_pos_avg": 32.44,
-       "ppg": 23.97
+       "player": "Matthew Golden",
+       "pos": "WR",
+       "starts": 11,
+       "points": 144.6,
+       "above_pos_avg": 33.96,
+       "ppg": 13.15
       },
       "weakest_link": {
        "team_id": "1",
@@ -7596,7 +7938,7 @@
        "pos": "RB",
        "starts": 10,
        "points": 93.4,
-       "above_pos_avg": -38.32,
+       "above_pos_avg": -36.9,
        "ppg": 9.34
       }
      },
@@ -7610,7 +7952,7 @@
        "pos": "RB",
        "starts": 12,
        "points": 299.9,
-       "above_pos_avg": 141.83,
+       "above_pos_avg": 143.55,
        "ppg": 24.99
       },
       "weakest_link": {
@@ -7618,10 +7960,10 @@
        "team": "Monkey Business",
        "player": "Ashton Jeanty",
        "pos": "RB",
-       "starts": 10,
-       "points": 103.7,
-       "above_pos_avg": -28.02,
-       "ppg": 10.37
+       "starts": 11,
+       "points": 112.2,
+       "above_pos_avg": -31.13,
+       "ppg": 10.2
       }
      },
      {
@@ -7632,10 +7974,10 @@
        "team": "Fogle\u2019s Moguls",
        "player": "Chuba Hubbard",
        "pos": "RB",
-       "starts": 11,
-       "points": 204.3,
-       "above_pos_avg": 59.41,
-       "ppg": 18.57
+       "starts": 12,
+       "points": 241.8,
+       "above_pos_avg": 85.45,
+       "ppg": 20.15
       },
       "weakest_link": {
        "team_id": "3",
@@ -7644,7 +7986,7 @@
        "pos": "RB",
        "starts": 11,
        "points": 91.3,
-       "above_pos_avg": -53.59,
+       "above_pos_avg": -52.03,
        "ppg": 8.3
       }
      },
@@ -7656,10 +7998,10 @@
        "team": "Hannah Lee's Revenge",
        "player": "Kenneth Walker III",
        "pos": "RB",
-       "starts": 9,
-       "points": 186.4,
-       "above_pos_avg": 67.85,
-       "ppg": 20.71
+       "starts": 10,
+       "points": 193.9,
+       "above_pos_avg": 63.6,
+       "ppg": 19.39
       },
       "weakest_link": {
        "team_id": "4",
@@ -7668,7 +8010,7 @@
        "pos": "WR",
        "starts": 8,
        "points": 48.6,
-       "above_pos_avg": -30.43,
+       "above_pos_avg": -31.87,
        "ppg": 6.08
       }
      },
@@ -7680,10 +8022,10 @@
        "team": "Ya Boi",
        "player": "James Cook III",
        "pos": "RB",
-       "starts": 12,
-       "points": 206.1,
-       "above_pos_avg": 48.03,
-       "ppg": 17.17
+       "starts": 13,
+       "points": 229.8,
+       "above_pos_avg": 60.42,
+       "ppg": 17.68
       },
       "weakest_link": {
        "team_id": "5",
@@ -7692,7 +8034,7 @@
        "pos": "RB",
        "starts": 10,
        "points": 94.7,
-       "above_pos_avg": -37.02,
+       "above_pos_avg": -35.6,
        "ppg": 9.47
       }
      },
@@ -7702,22 +8044,22 @@
       "mvp": {
        "team_id": "6",
        "team": "Kevin Jack's Team",
-       "player": "Ja'Marr Chase",
-       "pos": "WR",
-       "starts": 12,
-       "points": 151.6,
-       "above_pos_avg": 33.05,
-       "ppg": 12.63
+       "player": "Tony Pollard",
+       "pos": "RB",
+       "starts": 7,
+       "points": 125.8,
+       "above_pos_avg": 34.59,
+       "ppg": 17.97
       },
       "weakest_link": {
        "team_id": "6",
        "team": "Kevin Jack's Team",
        "player": "Omarion Hampton",
        "pos": "RB",
-       "starts": 7,
-       "points": 59.8,
-       "above_pos_avg": -32.41,
-       "ppg": 8.54
+       "starts": 8,
+       "points": 71.7,
+       "above_pos_avg": -32.54,
+       "ppg": 8.96
       }
      },
      {
@@ -7728,20 +8070,20 @@
        "team": "Michael Scott's Team",
        "player": "Jaxon Smith-Njigba",
        "pos": "WR",
-       "starts": 12,
-       "points": 207.16,
-       "above_pos_avg": 88.61,
-       "ppg": 17.26
+       "starts": 13,
+       "points": 242.26,
+       "above_pos_avg": 111.5,
+       "ppg": 18.64
       },
       "weakest_link": {
        "team_id": "7",
        "team": "Michael Scott's Team",
        "player": "Saquon Barkley",
        "pos": "RB",
-       "starts": 10,
-       "points": 88.7,
-       "above_pos_avg": -43.02,
-       "ppg": 8.87
+       "starts": 11,
+       "points": 93.8,
+       "above_pos_avg": -49.53,
+       "ppg": 8.53
       }
      },
      {
@@ -7754,7 +8096,7 @@
        "pos": "WR",
        "starts": 13,
        "points": 194.5,
-       "above_pos_avg": 66.07,
+       "above_pos_avg": 63.74,
        "ppg": 14.96
       },
       "weakest_link": {
@@ -7764,7 +8106,7 @@
        "pos": "QB",
        "starts": 5,
        "points": 65.28,
-       "above_pos_avg": -34.28,
+       "above_pos_avg": -34.41,
        "ppg": 13.06
       }
      }
@@ -7777,7 +8119,7 @@
       "pos": "RB",
       "starts": 12,
       "points": 299.9,
-      "above_pos_avg": 141.83,
+      "above_pos_avg": 143.55,
       "ppg": 24.99
      },
      {
@@ -7785,20 +8127,20 @@
       "team": "Michael Scott's Team",
       "player": "Jaxon Smith-Njigba",
       "pos": "WR",
-      "starts": 12,
-      "points": 207.16,
-      "above_pos_avg": 88.61,
-      "ppg": 17.26
+      "starts": 13,
+      "points": 242.26,
+      "above_pos_avg": 111.5,
+      "ppg": 18.64
      },
      {
-      "team_id": "4",
-      "team": "Hannah Lee's Revenge",
-      "player": "Kenneth Walker III",
+      "team_id": "3",
+      "team": "Fogle\u2019s Moguls",
+      "player": "Chuba Hubbard",
       "pos": "RB",
-      "starts": 9,
-      "points": 186.4,
-      "above_pos_avg": 67.85,
-      "ppg": 20.71
+      "starts": 12,
+      "points": 241.8,
+      "above_pos_avg": 85.45,
+      "ppg": 20.15
      },
      {
       "team_id": "8",
@@ -7807,88 +8149,108 @@
       "pos": "WR",
       "starts": 13,
       "points": 194.5,
-      "above_pos_avg": 66.07,
+      "above_pos_avg": 63.74,
       "ppg": 14.96
+     },
+     {
+      "team_id": "4",
+      "team": "Hannah Lee's Revenge",
+      "player": "Kenneth Walker III",
+      "pos": "RB",
+      "starts": 10,
+      "points": 193.9,
+      "above_pos_avg": 63.6,
+      "ppg": 19.39
      },
      {
       "team_id": "4",
       "team": "Hannah Lee's Revenge",
       "player": "Christian McCaffrey",
       "pos": "RB",
-      "starts": 12,
-      "points": 220.1,
-      "above_pos_avg": 62.03,
-      "ppg": 18.34
-     },
-     {
-      "team_id": "2",
-      "team": "Monkey Business",
-      "player": "Bucky Irving",
-      "pos": "RB",
-      "starts": 8,
-      "points": 165.4,
-      "above_pos_avg": 60.02,
-      "ppg": 20.68
-     },
-     {
-      "team_id": "3",
-      "team": "Fogle\u2019s Moguls",
-      "player": "Chuba Hubbard",
-      "pos": "RB",
-      "starts": 11,
-      "points": 204.3,
-      "above_pos_avg": 59.41,
-      "ppg": 18.57
-     },
-     {
-      "team_id": "2",
-      "team": "Monkey Business",
-      "player": "Joe Burrow",
-      "pos": "QB",
-      "starts": 12,
-      "points": 289.58,
-      "above_pos_avg": 50.63,
-      "ppg": 24.13
+      "starts": 13,
+      "points": 230.7,
+      "above_pos_avg": 61.32,
+      "ppg": 17.75
      },
      {
       "team_id": "5",
       "team": "Ya Boi",
       "player": "James Cook III",
       "pos": "RB",
-      "starts": 12,
-      "points": 206.1,
-      "above_pos_avg": 48.03,
-      "ppg": 17.17
+      "starts": 13,
+      "points": 229.8,
+      "above_pos_avg": 60.42,
+      "ppg": 17.68
+     },
+     {
+      "team_id": "2",
+      "team": "Monkey Business",
+      "player": "Bucky Irving",
+      "pos": "RB",
+      "starts": 9,
+      "points": 171.2,
+      "above_pos_avg": 53.93,
+      "ppg": 19.02
+     },
+     {
+      "team_id": "4",
+      "team": "Hannah Lee's Revenge",
+      "player": "Josh Allen",
+      "pos": "QB",
+      "starts": 13,
+      "points": 308.54,
+      "above_pos_avg": 49.33,
+      "ppg": 23.73
+     },
+     {
+      "team_id": "2",
+      "team": "Monkey Business",
+      "player": "Joe Burrow",
+      "pos": "QB",
+      "starts": 13,
+      "points": 305.26,
+      "above_pos_avg": 46.05,
+      "ppg": 23.48
      },
      {
       "team_id": "3",
       "team": "Fogle\u2019s Moguls",
       "player": "Brock Bowers",
       "pos": "TE",
-      "starts": 8,
-      "points": 101.8,
-      "above_pos_avg": 45.82,
-      "ppg": 12.72
+      "starts": 9,
+      "points": 107.3,
+      "above_pos_avg": 43.59,
+      "ppg": 11.92
      },
      {
       "team_id": "4",
       "team": "Hannah Lee's Revenge",
       "player": "Christian Watson",
       "pos": "WR",
-      "starts": 12,
-      "points": 161.4,
-      "above_pos_avg": 42.85,
-      "ppg": 13.45
+      "starts": 13,
+      "points": 172.2,
+      "above_pos_avg": 41.44,
+      "ppg": 13.25
      },
      {
       "team_id": "3",
       "team": "Fogle\u2019s Moguls",
       "player": "Bijan Robinson",
       "pos": "RB",
-      "starts": 12,
-      "points": 196.2,
-      "above_pos_avg": 38.13,
-      "ppg": 16.35
+      "starts": 13,
+      "points": 207.6,
+      "above_pos_avg": 38.22,
+      "ppg": 15.97
+     },
+     {
+      "team_id": "6",
+      "team": "Kevin Jack's Team",
+      "player": "Tony Pollard",
+      "pos": "RB",
+      "starts": 7,
+      "points": 125.8,
+      "above_pos_avg": 34.59,
+      "ppg": 17.97
      },
      {
       "team_id": "8",
@@ -7897,28 +8259,8 @@
       "pos": "WR",
       "starts": 7,
       "points": 104.6,
-      "above_pos_avg": 35.45,
+      "above_pos_avg": 34.19,
       "ppg": 14.94
-     },
-     {
-      "team_id": "4",
-      "team": "Hannah Lee's Revenge",
-      "player": "Josh Allen",
-      "pos": "QB",
-      "starts": 12,
-      "points": 272.4,
-      "above_pos_avg": 33.45,
-      "ppg": 22.7
-     },
-     {
-      "team_id": "6",
-      "team": "Kevin Jack's Team",
-      "player": "Ja'Marr Chase",
-      "pos": "WR",
-      "starts": 12,
-      "points": 151.6,
-      "above_pos_avg": 33.05,
-      "ppg": 12.63
      }
     ]
    },
@@ -7926,140 +8268,140 @@
     {
      "team_id": "2",
      "team": "Monkey Business",
-     "avg": 118.6,
-     "stdev": 27.88,
+     "avg": 116.63,
+     "stdev": 27.79,
      "high": 164.68,
      "low": 69.54,
-     "above_median_weeks": "9-4"
-    },
-    {
-     "team_id": "4",
-     "team": "Hannah Lee's Revenge",
-     "avg": 111.87,
-     "stdev": 23.24,
-     "high": 150.86,
-     "low": 82.22,
-     "above_median_weeks": "8-5"
+     "above_median_weeks": "9-5"
     },
     {
      "team_id": "3",
      "team": "Fogle\u2019s Moguls",
-     "avg": 110.46,
-     "stdev": 22.65,
+     "avg": 111.75,
+     "stdev": 22.31,
      "high": 151.6,
      "low": 65.54,
-     "above_median_weeks": "8-5"
+     "above_median_weeks": "9-5"
+    },
+    {
+     "team_id": "4",
+     "team": "Hannah Lee's Revenge",
+     "avg": 111.08,
+     "stdev": 22.58,
+     "high": 150.86,
+     "low": 82.22,
+     "above_median_weeks": "8-6"
     },
     {
      "team_id": "8",
      "team": "Ryan's Pierced Pigskin Posse",
-     "avg": 109.5,
-     "stdev": 23.46,
+     "avg": 107.06,
+     "stdev": 24.25,
      "high": 150.64,
-     "low": 76.0,
-     "above_median_weeks": "7-6"
-    },
-    {
-     "team_id": "6",
-     "team": "Kevin Jack's Team",
-     "avg": 102.01,
-     "stdev": 18.77,
-     "high": 134.98,
-     "low": 70.36,
-     "above_median_weeks": "6-7"
+     "low": 75.42,
+     "above_median_weeks": "7-7"
     },
     {
      "team_id": "7",
      "team": "Michael Scott's Team",
-     "avg": 100.06,
-     "stdev": 17.11,
-     "high": 127.62,
+     "avg": 102.66,
+     "stdev": 18.98,
+     "high": 136.54,
      "low": 68.02,
-     "above_median_weeks": "7-6"
+     "above_median_weeks": "8-6"
+    },
+    {
+     "team_id": "6",
+     "team": "Kevin Jack's Team",
+     "avg": 102.37,
+     "stdev": 18.14,
+     "high": 134.98,
+     "low": 70.36,
+     "above_median_weeks": "6-8"
     },
     {
      "team_id": "1",
      "team": "MakeMyTeamGreatAgain",
-     "avg": 98.19,
-     "stdev": 17.99,
+     "avg": 100.04,
+     "stdev": 18.58,
      "high": 136.42,
      "low": 65.1,
-     "above_median_weeks": "3-10"
+     "above_median_weeks": "4-10"
     },
     {
      "team_id": "5",
      "team": "Ya Boi",
-     "avg": 97.51,
-     "stdev": 14.6,
+     "avg": 98.5,
+     "stdev": 14.52,
      "high": 132.52,
      "low": 69.54,
-     "above_median_weeks": "4-9"
+     "above_median_weeks": "5-9"
     }
    ],
    "pickups": {
     "complete_history": true,
     "by_team": [
      {
+      "team_id": "1",
+      "team": "MakeMyTeamGreatAgain",
+      "adds": 26,
+      "points_from_adds": 522.38,
+      "faab_spent": 90.0,
+      "points_per_faab_dollar": 5.8
+     },
+     {
       "team_id": "5",
       "team": "Ya Boi",
-      "adds": 12,
-      "points_from_adds": 453.54,
-      "faab_spent": 8.0,
-      "points_per_faab_dollar": 56.69
+      "adds": 19,
+      "points_from_adds": 500.34,
+      "faab_spent": 12.0,
+      "points_per_faab_dollar": 41.7
      },
      {
       "team_id": "7",
       "team": "Michael Scott's Team",
-      "adds": 13,
-      "points_from_adds": 385.04,
-      "faab_spent": 17.0,
-      "points_per_faab_dollar": 22.65
-     },
-     {
-      "team_id": "1",
-      "team": "MakeMyTeamGreatAgain",
-      "adds": 13,
-      "points_from_adds": 341.98,
-      "faab_spent": 60.0,
-      "points_per_faab_dollar": 5.7
+      "adds": 21,
+      "points_from_adds": 487.74,
+      "faab_spent": 40.0,
+      "points_per_faab_dollar": 12.19
      },
      {
       "team_id": "3",
       "team": "Fogle\u2019s Moguls",
-      "adds": 14,
-      "points_from_adds": 271.48,
-      "faab_spent": 24.0,
-      "points_per_faab_dollar": 11.31
+      "adds": 28,
+      "points_from_adds": 432.58,
+      "faab_spent": 38.0,
+      "points_per_faab_dollar": 11.38
      },
      {
       "team_id": "8",
       "team": "Ryan's Pierced Pigskin Posse",
-      "adds": 7,
-      "points_from_adds": 208.46,
+      "adds": 15,
+      "points_from_adds": 339.64,
       "faab_spent": 11.0,
-      "points_per_faab_dollar": 18.95
+      "points_per_faab_dollar": 30.88
      },
      {
       "team_id": "4",
       "team": "Hannah Lee's Revenge",
-      "adds": 15,
-      "points_from_adds": 179.36,
-      "faab_spent": 52.0,
-      "points_per_faab_dollar": 3.45
+      "adds": 29,
+      "points_from_adds": 270.66,
+      "faab_spent": 55.0,
+      "points_per_faab_dollar": 4.92
      },
      {
       "team_id": "6",
       "team": "Kevin Jack's Team",
-      "adds": 2,
-      "points_from_adds": 68.78,
+      "adds": 6,
+      "points_from_adds": 127.68,
       "faab_spent": 0.0,
       "points_per_faab_dollar": null
      },
      {
       "team_id": "2",
       "team": "Monkey Business",
-      "adds": 1,
-      "points_from_adds": 19.52,
+      "adds": 4,
+      "points_from_adds": 32.12,
       "faab_spent": 0.0,
       "points_per_faab_dollar": null
      }
@@ -8071,8 +8413,8 @@
       "week": 3,
       "bid": 6,
       "type": "WAIVER",
-      "starts": 8,
-      "points": 191.74
+      "starts": 9,
+      "points": 211.22
      },
      {
       "team": "Ya Boi",
@@ -8111,6 +8453,33 @@
       "points": 86.36
      },
      {
+      "team": "Fogle\u2019s Moguls",
+      "player": "Jonah Coleman",
+      "week": 3,
+      "bid": 5,
+      "type": "WAIVER",
+      "starts": 5,
+      "points": 78.1
+     },
+     {
+      "team": "Fogle\u2019s Moguls",
+      "player": "Jonah Coleman",
+      "week": 8,
+      "bid": 0,
+      "type": "FREEAGENT",
+      "starts": 5,
+      "points": 78.1
+     },
+     {
+      "team": "Fogle\u2019s Moguls",
+      "player": "Vikings",
+      "week": 4,
+      "bid": 6,
+      "type": "WAIVER",
+      "starts": 6,
+      "points": 76.0
+     },
+     {
       "team": "Hannah Lee's Revenge",
       "player": "Braelon Allen",
       "week": 3,
@@ -8129,13 +8498,13 @@
       "points": 68.78
      },
      {
-      "team": "Fogle\u2019s Moguls",
-      "player": "Jonah Coleman",
-      "week": 3,
-      "bid": 5,
-      "type": "WAIVER",
+      "team": "Michael Scott's Team",
+      "player": "Jared Goff",
+      "week": 7,
+      "bid": 0,
+      "type": "FREEAGENT",
       "starts": 4,
-      "points": 68.2
+      "points": 66.48
      },
      {
       "team": "Ya Boi",
@@ -8145,33 +8514,6 @@
       "type": "WAIVER",
       "starts": 6,
       "points": 65.0
-     },
-     {
-      "team": "Fogle\u2019s Moguls",
-      "player": "Vikings",
-      "week": 4,
-      "bid": 6,
-      "type": "WAIVER",
-      "starts": 5,
-      "points": 63.0
-     },
-     {
-      "team": "Michael Scott's Team",
-      "player": "Luther Burden III",
-      "week": 4,
-      "bid": 3,
-      "type": "WAIVER",
-      "starts": 6,
-      "points": 61.3
-     },
-     {
-      "team": "Michael Scott's Team",
-      "player": "Jaguars",
-      "week": 8,
-      "bid": 5,
-      "type": "WAIVER",
-      "starts": 5,
-      "points": 52.0
      }
     ],
     "top_drop_regrets": [
@@ -8193,8 +8535,15 @@
       "team": "Ryan's Pierced Pigskin Posse",
       "dropped": "Vikings",
       "week": 2,
-      "points_for_others": 63.0,
-      "starts_elsewhere": 5
+      "points_for_others": 76.0,
+      "starts_elsewhere": 6
+     },
+     {
+      "team": "Kevin Jack's Team",
+      "dropped": "Jared Goff",
+      "week": 6,
+      "points_for_others": 66.48,
+      "starts_elsewhere": 4
      },
      {
       "team": "Ya Boi",
@@ -8207,15 +8556,15 @@
       "team": "Ya Boi",
       "dropped": "Zach Charbonnet",
       "week": 2,
-      "points_for_others": 43.8,
-      "starts_elsewhere": 4
+      "points_for_others": 58.7,
+      "starts_elsewhere": 5
      },
      {
-      "team": "Kevin Jack's Team",
-      "dropped": "Jared Goff",
-      "week": 6,
-      "points_for_others": 40.64,
-      "starts_elsewhere": 3
+      "team": "MakeMyTeamGreatAgain",
+      "dropped": "Bears",
+      "week": 5,
+      "points_for_others": 39.0,
+      "starts_elsewhere": 5
      },
      {
       "team": "Hannah Lee's Revenge",
@@ -8232,13 +8581,6 @@
       "starts_elsewhere": 5
      },
      {
-      "team": "MakeMyTeamGreatAgain",
-      "dropped": "Bears",
-      "week": 5,
-      "points_for_others": 35.0,
-      "starts_elsewhere": 4
-     },
-     {
       "team": "Michael Scott's Team",
       "dropped": "49ers",
       "week": 4,
@@ -8253,8 +8595,8 @@
      "player": "Carnell Tate",
      "from": "Hannah Lee's Revenge",
      "to": "Ya Boi",
-     "points_started_for_new_team": 50.6,
-     "starts_for_new_team": 3,
+     "points_started_for_new_team": 67.8,
+     "starts_for_new_team": 4,
      "points_started_for_old_team": 0.6,
      "starts_for_old_team": 1
     },
@@ -8293,16 +8635,16 @@
     {
      "team_id": "1",
      "team": "MakeMyTeamGreatAgain",
-     "player": "Brock Purdy",
-     "pos": "QB",
-     "starts": 8,
-     "points": 191.74,
-     "ppg": 23.97,
-     "positional_avg_per_start": 19.91,
-     "above_avg_total": 32.44,
-     "above_avg_per_start": 4.06,
-     "pct_above_avg": 20.37,
-     "share_of_team_points": 15.02
+     "player": "Matthew Golden",
+     "pos": "WR",
+     "starts": 11,
+     "points": 144.6,
+     "ppg": 13.15,
+     "positional_avg_per_start": 10.06,
+     "above_avg_total": 33.96,
+     "above_avg_per_start": 3.09,
+     "pct_above_avg": 30.69,
+     "share_of_team_points": 10.32
     },
     {
      "team_id": "2",
@@ -8312,81 +8654,81 @@
      "starts": 12,
      "points": 299.9,
      "ppg": 24.99,
-     "positional_avg_per_start": 13.17,
-     "above_avg_total": 141.83,
-     "above_avg_per_start": 11.82,
-     "pct_above_avg": 89.73,
-     "share_of_team_points": 19.45
+     "positional_avg_per_start": 13.03,
+     "above_avg_total": 143.55,
+     "above_avg_per_start": 11.96,
+     "pct_above_avg": 91.81,
+     "share_of_team_points": 18.37
     },
     {
      "team_id": "3",
      "team": "Fogle\u2019s Moguls",
      "player": "Chuba Hubbard",
      "pos": "RB",
-     "starts": 11,
-     "points": 204.3,
-     "ppg": 18.57,
-     "positional_avg_per_start": 13.17,
-     "above_avg_total": 59.41,
-     "above_avg_per_start": 5.4,
-     "pct_above_avg": 41.0,
-     "share_of_team_points": 14.23
+     "starts": 12,
+     "points": 241.8,
+     "ppg": 20.15,
+     "positional_avg_per_start": 13.03,
+     "above_avg_total": 85.45,
+     "above_avg_per_start": 7.12,
+     "pct_above_avg": 54.65,
+     "share_of_team_points": 15.46
     },
     {
      "team_id": "4",
      "team": "Hannah Lee's Revenge",
      "player": "Kenneth Walker III",
      "pos": "RB",
-     "starts": 9,
-     "points": 186.4,
-     "ppg": 20.71,
-     "positional_avg_per_start": 13.17,
-     "above_avg_total": 67.85,
-     "above_avg_per_start": 7.54,
-     "pct_above_avg": 57.23,
-     "share_of_team_points": 12.82
+     "starts": 10,
+     "points": 193.9,
+     "ppg": 19.39,
+     "positional_avg_per_start": 13.03,
+     "above_avg_total": 63.6,
+     "above_avg_per_start": 6.36,
+     "pct_above_avg": 48.82,
+     "share_of_team_points": 12.47
     },
     {
      "team_id": "5",
      "team": "Ya Boi",
      "player": "James Cook III",
      "pos": "RB",
-     "starts": 12,
-     "points": 206.1,
-     "ppg": 17.17,
-     "positional_avg_per_start": 13.17,
-     "above_avg_total": 48.03,
-     "above_avg_per_start": 4.0,
-     "pct_above_avg": 30.39,
-     "share_of_team_points": 16.26
+     "starts": 13,
+     "points": 229.8,
+     "ppg": 17.68,
+     "positional_avg_per_start": 13.03,
+     "above_avg_total": 60.42,
+     "above_avg_per_start": 4.65,
+     "pct_above_avg": 35.67,
+     "share_of_team_points": 16.66
     },
     {
      "team_id": "6",
      "team": "Kevin Jack's Team",
-     "player": "Ja'Marr Chase",
-     "pos": "WR",
-     "starts": 12,
-     "points": 151.6,
-     "ppg": 12.63,
-     "positional_avg_per_start": 9.88,
-     "above_avg_total": 33.05,
-     "above_avg_per_start": 2.75,
-     "pct_above_avg": 27.88,
-     "share_of_team_points": 11.43
+     "player": "Tony Pollard",
+     "pos": "RB",
+     "starts": 7,
+     "points": 125.8,
+     "ppg": 17.97,
+     "positional_avg_per_start": 13.03,
+     "above_avg_total": 34.59,
+     "above_avg_per_start": 4.94,
+     "pct_above_avg": 37.93,
+     "share_of_team_points": 8.78
     },
     {
      "team_id": "7",
      "team": "Michael Scott's Team",
      "player": "Jaxon Smith-Njigba",
      "pos": "WR",
-     "starts": 12,
-     "points": 207.16,
-     "ppg": 17.26,
-     "positional_avg_per_start": 9.88,
-     "above_avg_total": 88.61,
-     "above_avg_per_start": 7.38,
-     "pct_above_avg": 74.74,
-     "share_of_team_points": 15.93
+     "starts": 13,
+     "points": 242.26,
+     "ppg": 18.64,
+     "positional_avg_per_start": 10.06,
+     "above_avg_total": 111.5,
+     "above_avg_per_start": 8.58,
+     "pct_above_avg": 85.27,
+     "share_of_team_points": 16.86
     },
     {
      "team_id": "8",
@@ -8396,11 +8738,11 @@
      "starts": 13,
      "points": 194.5,
      "ppg": 14.96,
-     "positional_avg_per_start": 9.88,
-     "above_avg_total": 66.07,
-     "above_avg_per_start": 5.08,
-     "pct_above_avg": 51.45,
-     "share_of_team_points": 13.66
+     "positional_avg_per_start": 10.06,
+     "above_avg_total": 63.74,
+     "above_avg_per_start": 4.9,
+     "pct_above_avg": 48.75,
+     "share_of_team_points": 12.98
     }
    ],
    "keepers": [
@@ -8414,8 +8756,8 @@
        "cost_round": null,
        "adp_round": 5,
        "season_points": 39.9,
-       "starts": 10,
-       "above_avg_per_start": -1.5,
+       "starts": 11,
+       "above_avg_per_start": -1.77,
        "ros_per_week": 1.44,
        "ros_pos_rank": "10 of 15"
       }
@@ -8431,10 +8773,10 @@
        "cost_round": null,
        "adp_round": 5,
        "season_points": 91.6,
-       "starts": 8,
-       "above_avg_per_start": 7.5,
+       "starts": 9,
+       "above_avg_per_start": 5.99,
        "ros_per_week": 5.17,
-       "ros_pos_rank": "4 of 46"
+       "ros_pos_rank": "4 of 47"
       },
       {
        "player": "Chris Olave",
@@ -8442,10 +8784,10 @@
        "cost_round": null,
        "adp_round": 3,
        "season_points": 75.6,
-       "starts": 12,
-       "above_avg_per_start": -0.51,
+       "starts": 13,
+       "above_avg_per_start": 0.17,
        "ros_per_week": 2.48,
-       "ros_pos_rank": "22 of 41"
+       "ros_pos_rank": "22 of 43"
       }
      ]
     },
@@ -8459,8 +8801,8 @@
        "cost_round": null,
        "adp_round": 2,
        "season_points": 61.5,
-       "starts": 8,
-       "above_avg_per_start": 5.73,
+       "starts": 9,
+       "above_avg_per_start": 4.84,
        "ros_per_week": 2.76,
        "ros_pos_rank": "2 of 15"
       },
@@ -8471,9 +8813,9 @@
        "adp_round": 2,
        "season_points": 46.8,
        "starts": 11,
-       "above_avg_per_start": -4.87,
+       "above_avg_per_start": -4.73,
        "ros_per_week": 2.61,
-       "ros_pos_rank": "30 of 46"
+       "ros_pos_rank": "30 of 47"
       }
      ]
     },
@@ -8488,9 +8830,9 @@
        "adp_round": 3,
        "season_points": 25.0,
        "starts": 8,
-       "above_avg_per_start": -3.8,
+       "above_avg_per_start": -3.98,
        "ros_per_week": 1.95,
-       "ros_pos_rank": "34 of 41"
+       "ros_pos_rank": "35 of 43"
       }
      ]
     },
@@ -8515,9 +8857,9 @@
        "adp_round": 3,
        "season_points": 111.5,
        "starts": 13,
-       "above_avg_per_start": 2.08,
+       "above_avg_per_start": 2.22,
        "ros_per_week": 3.28,
-       "ros_pos_rank": "21 of 46"
+       "ros_pos_rank": "20 of 47"
       },
       {
        "player": "Travis Etienne Jr.",
@@ -8525,10 +8867,10 @@
        "cost_round": null,
        "adp_round": null,
        "season_points": 19.9,
-       "starts": 2,
-       "above_avg_per_start": -3.07,
+       "starts": 3,
+       "above_avg_per_start": -2.33,
        "ros_per_week": 2.9,
-       "ros_pos_rank": "26 of 46"
+       "ros_pos_rank": "26 of 47"
       }
      ]
     },
@@ -8777,12 +9119,12 @@
      {
       "team_id": "4",
       "team": "Hannah Lee's Revenge",
-      "waiver_bids_won": 11,
+      "waiver_bids_won": 14,
       "waiver_bids_lost": 0,
-      "waiver_bids_placed": 11,
-      "faab_spent": 52,
+      "waiver_bids_placed": 14,
+      "faab_spent": 55,
       "faab_budget": 100,
-      "free_agent_adds": 4,
+      "free_agent_adds": 15,
       "big_bids": [
        {
         "player": "Germie Bernard",
@@ -8800,12 +9142,12 @@
      {
       "team_id": "1",
       "team": "MakeMyTeamGreatAgain",
-      "waiver_bids_won": 7,
+      "waiver_bids_won": 12,
       "waiver_bids_lost": 0,
-      "waiver_bids_placed": 7,
-      "faab_spent": 60,
+      "waiver_bids_placed": 12,
+      "faab_spent": 90,
       "faab_budget": 100,
-      "free_agent_adds": 6,
+      "free_agent_adds": 14,
       "big_bids": [
        {
         "player": "Zach Charbonnet",
@@ -8813,10 +9155,21 @@
         "bid": 31,
         "week": 8,
         "result": "won",
-        "starts": 4,
-        "points": 43.8,
-        "above_pos_avg": -8.89,
-        "points_per_dollar": 1.41
+        "starts": 5,
+        "points": 58.7,
+        "above_pos_avg": -6.45,
+        "points_per_dollar": 1.89
+       },
+       {
+        "player": "Jacory Croskey-Merritt",
+        "pos": "RB",
+        "bid": 15,
+        "week": 12,
+        "result": "won",
+        "starts": 1,
+        "points": 10.9,
+        "above_pos_avg": -2.13,
+        "points_per_dollar": 0.73
        },
        {
         "player": "Kenyon Sadiq",
@@ -8826,31 +9179,42 @@
         "result": "won",
         "starts": 2,
         "points": 1.8,
-        "above_pos_avg": -12.19,
+        "above_pos_avg": -12.36,
         "points_per_dollar": 0.14
+       },
+       {
+        "player": "Ladd McConkey",
+        "pos": "WR",
+        "bid": 10,
+        "week": 12,
+        "result": "won",
+        "starts": 2,
+        "points": 23.2,
+        "above_pos_avg": 3.08,
+        "points_per_dollar": 2.32
        }
       ]
      },
      {
       "team_id": "7",
       "team": "Michael Scott's Team",
-      "waiver_bids_won": 6,
+      "waiver_bids_won": 11,
       "waiver_bids_lost": 0,
-      "waiver_bids_placed": 6,
-      "faab_spent": 17,
+      "waiver_bids_placed": 11,
+      "faab_spent": 40,
       "faab_budget": 100,
-      "free_agent_adds": 7,
+      "free_agent_adds": 10,
       "big_bids": []
      },
      {
       "team_id": "3",
       "team": "Fogle\u2019s Moguls",
-      "waiver_bids_won": 5,
+      "waiver_bids_won": 9,
       "waiver_bids_lost": 0,
-      "waiver_bids_placed": 5,
-      "faab_spent": 24,
+      "waiver_bids_placed": 9,
+      "faab_spent": 38,
       "faab_budget": 100,
-      "free_agent_adds": 9,
+      "free_agent_adds": 19,
       "big_bids": [
        {
         "player": "Patrick Mahomes",
@@ -8860,7 +9224,7 @@
         "result": "won",
         "starts": 3,
         "points": 45.42,
-        "above_pos_avg": -14.32,
+        "above_pos_avg": -14.4,
         "points_per_dollar": 4.54
        }
       ]
@@ -8868,12 +9232,12 @@
      {
       "team_id": "5",
       "team": "Ya Boi",
-      "waiver_bids_won": 3,
+      "waiver_bids_won": 4,
       "waiver_bids_lost": 0,
-      "waiver_bids_placed": 3,
-      "faab_spent": 8,
+      "waiver_bids_placed": 4,
+      "faab_spent": 12,
       "faab_budget": 100,
-      "free_agent_adds": 9,
+      "free_agent_adds": 15,
       "big_bids": []
      },
      {
@@ -8884,7 +9248,7 @@
       "waiver_bids_placed": 1,
       "faab_spent": 11,
       "faab_budget": 100,
-      "free_agent_adds": 6,
+      "free_agent_adds": 14,
       "big_bids": [
        {
         "player": "Alvin Kamara",
@@ -8894,7 +9258,7 @@
         "result": "won",
         "starts": 2,
         "points": 18.3,
-        "above_pos_avg": -8.04,
+        "above_pos_avg": -7.76,
         "points_per_dollar": 1.66
        }
       ]
@@ -8907,7 +9271,7 @@
       "waiver_bids_placed": 0,
       "faab_spent": 0,
       "faab_budget": 100,
-      "free_agent_adds": 1,
+      "free_agent_adds": 4,
       "big_bids": []
      },
      {
@@ -8918,7 +9282,7 @@
       "waiver_bids_placed": 0,
       "faab_spent": 0,
       "faab_budget": 100,
-      "free_agent_adds": 2,
+      "free_agent_adds": 6,
       "big_bids": []
      }
     ]

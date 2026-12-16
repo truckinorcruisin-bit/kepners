@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T13:43:23.040971+00:00",
+ "generated": "2026-12-16T02:39:30.096490+00:00",
  "leagues": {
   "kepners": {
    "budget": 100,
@@ -7,132 +7,12 @@
    "claims": [
     {
      "add": {
-      "id": "41860",
-      "name": "Pat Bryant",
-      "position": "WR"
-     },
-     "bid": 0,
-     "date": 1789545600000,
-     "drop": {
-      "id": "42701",
-      "name": "Zachariah Branch"
-     },
-     "season": 2026,
-     "source": "yahoo",
-     "status": "EXECUTED",
-     "team_id": 12,
-     "type": "WAIVER",
-     "week": 2,
-     "won": true
-    },
-    {
-     "add": {
-      "id": "42796",
-      "name": "Emmett Johnson",
-      "position": "RB"
-     },
-     "bid": 0,
-     "date": 1789545600000,
-     "drop": {
-      "id": "34104",
-      "name": "Khalil Shakir"
-     },
-     "season": 2026,
-     "source": "yahoo",
-     "status": "EXECUTED",
-     "team_id": 10,
-     "type": "WAIVER",
-     "week": 2,
-     "won": true
-    },
-    {
-     "add": {
-      "id": "100027",
-      "name": "Buccaneers",
-      "position": "DEF"
-     },
-     "bid": 0,
-     "date": 1789545600000,
-     "drop": {
-      "id": "100030",
-      "name": "Jaguars"
-     },
-     "season": 2026,
-     "source": "yahoo",
-     "status": "EXECUTED",
-     "team_id": 9,
-     "type": "WAIVER",
-     "week": 2,
-     "won": true
-    },
-    {
-     "add": {
-      "id": "40915",
-      "name": "Adonai Mitchell",
-      "position": "WR"
-     },
-     "bid": 2,
-     "date": 1789545600000,
-     "drop": {
-      "id": "40954",
-      "name": "Jalen McMillan"
-     },
-     "season": 2026,
-     "source": "yahoo",
-     "status": "EXECUTED",
-     "team_id": 9,
-     "type": "WAIVER",
-     "week": 2,
-     "won": true
-    },
-    {
-     "add": {
-      "id": "41097",
-      "name": "Devaughn Vele",
-      "position": "WR"
-     },
-     "bid": 6,
-     "date": 1789545600000,
-     "drop": {
-      "id": "42730",
-      "name": "Jonah Coleman"
-     },
-     "season": 2026,
-     "source": "yahoo",
-     "status": "EXECUTED",
-     "team_id": 11,
-     "type": "WAIVER",
-     "week": 2,
-     "won": true
-    },
-    {
-     "add": {
-      "id": "100012",
-      "name": "Chiefs",
-      "position": "DEF"
-     },
-     "bid": 6,
-     "date": 1789545600000,
-     "drop": {
-      "id": "42702",
-      "name": "Ja'Kobi Lane"
-     },
-     "season": 2026,
-     "source": "yahoo",
-     "status": "EXECUTED",
-     "team_id": 11,
-     "type": "WAIVER",
-     "week": 2,
-     "won": true
-    },
-    {
-     "add": {
       "id": "100025",
       "name": "49ers",
       "position": "DEF"
      },
      "bid": 16,
-     "date": 1789545600000,
+     "date": 1789549217000,
      "drop": {
       "id": "100005",
       "name": "Browns"
@@ -152,7 +32,7 @@
       "position": "RB"
      },
      "bid": 21,
-     "date": 1789545600000,
+     "date": 1789549217000,
      "drop": {
       "id": "42762",
       "name": "Colbie Young"
@@ -167,12 +47,132 @@
     },
     {
      "add": {
+      "id": "41860",
+      "name": "Pat Bryant",
+      "position": "WR"
+     },
+     "bid": 0,
+     "date": 1789549218000,
+     "drop": {
+      "id": "42701",
+      "name": "Zachariah Branch"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 12,
+     "type": "WAIVER",
+     "week": 2,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "42796",
+      "name": "Emmett Johnson",
+      "position": "RB"
+     },
+     "bid": 0,
+     "date": 1789549218000,
+     "drop": {
+      "id": "34104",
+      "name": "Khalil Shakir"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 10,
+     "type": "WAIVER",
+     "week": 2,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100027",
+      "name": "Buccaneers",
+      "position": "DEF"
+     },
+     "bid": 0,
+     "date": 1789549218000,
+     "drop": {
+      "id": "100030",
+      "name": "Jaguars"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 9,
+     "type": "WAIVER",
+     "week": 2,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "40915",
+      "name": "Adonai Mitchell",
+      "position": "WR"
+     },
+     "bid": 2,
+     "date": 1789549218000,
+     "drop": {
+      "id": "40954",
+      "name": "Jalen McMillan"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 9,
+     "type": "WAIVER",
+     "week": 2,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "41097",
+      "name": "Devaughn Vele",
+      "position": "WR"
+     },
+     "bid": 6,
+     "date": 1789549218000,
+     "drop": {
+      "id": "42730",
+      "name": "Jonah Coleman"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 11,
+     "type": "WAIVER",
+     "week": 2,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100012",
+      "name": "Chiefs",
+      "position": "DEF"
+     },
+     "bid": 6,
+     "date": 1789549218000,
+     "drop": {
+      "id": "42702",
+      "name": "Ja'Kobi Lane"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 11,
+     "type": "WAIVER",
+     "week": 2,
+     "won": true
+    },
+    {
+     "add": {
       "id": "31107",
       "name": "Dalton Schultz",
       "position": "TE"
      },
      "bid": 0,
-     "date": 1790150940000,
+     "date": 1790154583000,
      "drop": {
       "id": "42642",
       "name": "Makai Lemon"
@@ -192,7 +192,7 @@
       "position": "K"
      },
      "bid": 1,
-     "date": 1790150940000,
+     "date": 1790154583000,
      "drop": {
       "id": "28227",
       "name": "Cairo Santos"
@@ -212,7 +212,7 @@
       "position": "DEF"
      },
      "bid": 2,
-     "date": 1790150940000,
+     "date": 1790154583000,
      "drop": {
       "id": "100027",
       "name": "Buccaneers"
@@ -232,7 +232,7 @@
       "position": "QB"
      },
      "bid": 4,
-     "date": 1790150940000,
+     "date": 1790154583000,
      "drop": {
       "id": "42744",
       "name": "Mike Washington Jr."
@@ -252,7 +252,7 @@
       "position": "WR"
      },
      "bid": 5,
-     "date": 1790150940000,
+     "date": 1790154583000,
      "drop": {
       "id": "41860",
       "name": "Pat Bryant"
@@ -272,7 +272,7 @@
       "position": "QB"
      },
      "bid": 5,
-     "date": 1790150940000,
+     "date": 1790154583000,
      "drop": {
       "id": "41087",
       "name": "Ryan Flournoy"
@@ -292,7 +292,7 @@
       "position": "DEF"
      },
      "bid": 0,
-     "date": 1790754840000,
+     "date": 1790758447000,
      "drop": {
       "id": "100021",
       "name": "Eagles"
@@ -312,7 +312,7 @@
       "position": "WR"
      },
      "bid": 1,
-     "date": 1790754840000,
+     "date": 1790758447000,
      "drop": {
       "id": "42696",
       "name": "Malachi Fields"
@@ -332,7 +332,7 @@
       "position": "RB"
      },
      "bid": 7,
-     "date": 1790754840000,
+     "date": 1790758447000,
      "drop": {
       "id": "40224",
       "name": "Kayshon Boutte"
@@ -352,7 +352,7 @@
       "position": "WR"
      },
      "bid": 9,
-     "date": 1790754840000,
+     "date": 1790758447000,
      "drop": {
       "id": "42693",
       "name": "Antonio Williams"
@@ -372,7 +372,7 @@
       "position": "RB"
      },
      "bid": 10,
-     "date": 1790754840000,
+     "date": 1790758447000,
      "drop": {
       "id": "31874",
       "name": "Drew Lock"
@@ -392,7 +392,7 @@
       "position": "QB"
      },
      "bid": 0,
-     "date": 1791359700000,
+     "date": 1791363320000,
      "drop": {
       "id": "26699",
       "name": "Keenan Allen"
@@ -412,7 +412,7 @@
       "position": "RB"
      },
      "bid": 0,
-     "date": 1791359700000,
+     "date": 1791363320000,
      "drop": {
       "id": "41344",
       "name": "George Holani"
@@ -432,7 +432,7 @@
       "position": "K"
      },
      "bid": 0,
-     "date": 1791359700000,
+     "date": 1791363320000,
      "drop": {
       "id": "41312",
       "name": "Harrison Mevis"
@@ -452,7 +452,7 @@
       "position": "WR"
      },
      "bid": 2,
-     "date": 1791359700000,
+     "date": 1791363320000,
      "drop": {
       "id": "32704",
       "name": "Michael Pittman Jr."
@@ -468,14 +468,14 @@
     {
      "add": {
       "id": "100030",
-      "name": "Jacksonville",
+      "name": "Jaguars",
       "position": "DEF"
      },
      "bid": 2,
-     "date": 1791359700000,
+     "date": 1791363320000,
      "drop": {
       "id": "100012",
-      "name": "Kansas City"
+      "name": "Chiefs"
      },
      "season": 2026,
      "source": "yahoo",
@@ -492,7 +492,7 @@
       "position": "WR"
      },
      "bid": 5,
-     "date": 1791359700000,
+     "date": 1791363320000,
      "drop": {
       "id": "31833",
       "name": "Kyler Murray"
@@ -512,7 +512,7 @@
       "position": "RB"
      },
      "bid": 8,
-     "date": 1791359700000,
+     "date": 1791363320000,
      "drop": {
       "id": "40108",
       "name": "Kendre Miller"
@@ -532,7 +532,7 @@
       "position": "RB"
      },
      "bid": 2,
-     "date": 1791964440000,
+     "date": 1791968061000,
      "drop": {
       "id": "29631",
       "name": "Kalif Raymond"
@@ -552,7 +552,7 @@
       "position": "K"
      },
      "bid": 3,
-     "date": 1791964440000,
+     "date": 1791968061000,
      "drop": {
       "id": "33537",
       "name": "Evan McPherson"
@@ -572,7 +572,7 @@
       "position": "WR"
      },
      "bid": 5,
-     "date": 1791964440000,
+     "date": 1791968061000,
      "drop": {
       "id": "42744",
       "name": "Mike Washington Jr."
@@ -592,7 +592,7 @@
       "position": "DEF"
      },
      "bid": 5,
-     "date": 1791964440000,
+     "date": 1791968061000,
      "drop": {
       "id": "100004",
       "name": "Bengals"
@@ -612,7 +612,7 @@
       "position": "QB"
      },
      "bid": 5,
-     "date": 1791964440000,
+     "date": 1791968061000,
      "drop": {
       "id": "32676",
       "name": "Justin Herbert"
@@ -628,14 +628,14 @@
     {
      "add": {
       "id": "100017",
-      "name": "New England",
+      "name": "Patriots",
       "position": "DEF"
      },
      "bid": 6,
-     "date": 1791964440000,
+     "date": 1791968061000,
      "drop": {
       "id": "100003",
-      "name": "Chicago"
+      "name": "Bears"
      },
      "season": 2026,
      "source": "yahoo",
@@ -652,7 +652,7 @@
       "position": "RB"
      },
      "bid": 0,
-     "date": 1792220340000,
+     "date": 1792223976000,
      "drop": {
       "id": "40162",
       "name": "Roschon Johnson"
@@ -672,7 +672,7 @@
       "position": "K"
      },
      "bid": 0,
-     "date": 1792569180000,
+     "date": 1792572819000,
      "drop": {
       "id": "41840",
       "name": "Tre' Harris"
@@ -692,7 +692,7 @@
       "position": "WR"
      },
      "bid": 2,
-     "date": 1792569180000,
+     "date": 1792572819000,
      "drop": {
       "id": "40915",
       "name": "Adonai Mitchell"
@@ -712,7 +712,7 @@
       "position": "DEF"
      },
      "bid": 2,
-     "date": 1792569180000,
+     "date": 1792572819000,
      "drop": {
       "id": "100033",
       "name": "Ravens"
@@ -732,7 +732,7 @@
       "position": "DEF"
      },
      "bid": 6,
-     "date": 1792569180000,
+     "date": 1792572819000,
      "drop": {
       "id": "25812",
       "name": "Kirk Cousins"
@@ -752,7 +752,7 @@
       "position": "K"
      },
      "bid": 15,
-     "date": 1792569180000,
+     "date": 1792572819000,
      "drop": {
       "id": "8432",
       "name": "Nick Folk"
@@ -772,7 +772,7 @@
       "position": "RB"
      },
      "bid": 16,
-     "date": 1792569180000,
+     "date": 1792572819000,
      "drop": {
       "id": "41002",
       "name": "Will Shipley"
@@ -792,7 +792,7 @@
       "position": "WR"
      },
      "bid": 20,
-     "date": 1792569180000,
+     "date": 1792572819000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -809,7 +809,7 @@
       "position": "WR"
      },
      "bid": 30,
-     "date": 1792569180000,
+     "date": 1792572819000,
      "drop": {
       "id": "100011",
       "name": "Colts"
@@ -829,7 +829,7 @@
       "position": "RB"
      },
      "bid": 0,
-     "date": 1793174040000,
+     "date": 1793177692000,
      "drop": {
       "id": "40108",
       "name": "Kendre Miller"
@@ -849,7 +849,7 @@
       "position": "DEF"
      },
      "bid": 3,
-     "date": 1793174040000,
+     "date": 1793177692000,
      "drop": {
       "id": "100020",
       "name": "Jets"
@@ -869,7 +869,7 @@
       "position": "TE"
      },
      "bid": 4,
-     "date": 1793174040000,
+     "date": 1793177692000,
      "drop": {
       "id": "42744",
       "name": "Mike Washington Jr."
@@ -889,7 +889,7 @@
       "position": "WR"
      },
      "bid": 4,
-     "date": 1793174040000,
+     "date": 1793177692000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -906,7 +906,7 @@
       "position": "RB"
      },
      "bid": 5,
-     "date": 1793174040000,
+     "date": 1793177692000,
      "drop": {
       "id": "34107",
       "name": "Tyler Allgeier"
@@ -918,11 +918,898 @@
      "type": "WAIVER",
      "week": 8,
      "won": true
+    },
+    {
+     "add": {
+      "id": "40915",
+      "name": "Adonai Mitchell",
+      "position": "WR"
+     },
+     "bid": 0,
+     "date": 1793786203000,
+     "drop": {
+      "id": "31010",
+      "name": "Courtland Sutton"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 9,
+     "type": "WAIVER",
+     "week": 9,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "28227",
+      "name": "Cairo Santos",
+      "position": "K"
+     },
+     "bid": 2,
+     "date": 1793786203000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 1,
+     "type": "WAIVER",
+     "week": 9,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100034",
+      "name": "Texans",
+      "position": "DEF"
+     },
+     "bid": 3,
+     "date": 1793786203000,
+     "drop": {
+      "id": "100017",
+      "name": "Patriots"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 9,
+     "type": "WAIVER",
+     "week": 9,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "34107",
+      "name": "Tyler Allgeier",
+      "position": "RB"
+     },
+     "bid": 14,
+     "date": 1793786203000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 11,
+     "type": "WAIVER",
+     "week": 9,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "31010",
+      "name": "Courtland Sutton",
+      "position": "WR"
+     },
+     "bid": 0,
+     "date": 1794391529000,
+     "drop": {
+      "id": "40911",
+      "name": "Keon Coleman"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 11,
+     "type": "WAIVER",
+     "week": 10,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "40835",
+      "name": "Jake Bates",
+      "position": "K"
+     },
+     "bid": 1,
+     "date": 1794391529000,
+     "drop": {
+      "id": "32417",
+      "name": "Chase McLaughlin"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 11,
+     "type": "WAIVER",
+     "week": 10,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "42655",
+      "name": "De'Zhaun Stribling",
+      "position": "WR"
+     },
+     "bid": 1,
+     "date": 1794391529000,
+     "drop": {
+      "id": "42859",
+      "name": "Seth McGowan"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 12,
+     "type": "WAIVER",
+     "week": 10,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "42386",
+      "name": "Corey Kiner",
+      "position": "RB"
+     },
+     "bid": 4,
+     "date": 1794391529000,
+     "drop": {
+      "id": "42744",
+      "name": "Mike Washington Jr."
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 4,
+     "type": "WAIVER",
+     "week": 10,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "31012",
+      "name": "Mike Gesicki",
+      "position": "TE"
+     },
+     "bid": 9,
+     "date": 1794391529000,
+     "drop": {
+      "id": "26699",
+      "name": "Keenan Allen"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 8,
+     "type": "WAIVER",
+     "week": 10,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "29325",
+      "name": "Jacoby Brissett",
+      "position": "QB"
+     },
+     "bid": 11,
+     "date": 1794391529000,
+     "drop": {
+      "id": "25812",
+      "name": "Kirk Cousins"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 1,
+     "type": "WAIVER",
+     "week": 10,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "41019",
+      "name": "Audric Estime",
+      "position": "RB"
+     },
+     "bid": 11,
+     "date": 1794391529000,
+     "drop": {
+      "id": "41048",
+      "name": "Tyrone Tracy Jr."
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 3,
+     "type": "WAIVER",
+     "week": 10,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "42623",
+      "name": "Fernando Mendoza",
+      "position": "QB"
+     },
+     "bid": 15,
+     "date": 1794391529000,
+     "drop": {
+      "id": "100005",
+      "name": "Browns"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 8,
+     "type": "WAIVER",
+     "week": 10,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "26699",
+      "name": "Keenan Allen",
+      "position": "WR"
+     },
+     "bid": 0,
+     "date": 1794996632000,
+     "drop": {
+      "id": "42386",
+      "name": "Corey Kiner"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 4,
+     "type": "WAIVER",
+     "week": 11,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "28227",
+      "name": "Cairo Santos",
+      "position": "K"
+     },
+     "bid": 1,
+     "date": 1794996632000,
+     "drop": {
+      "id": "43171",
+      "name": "Dominic Zvada"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 4,
+     "type": "WAIVER",
+     "week": 11,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100025",
+      "name": "49ers",
+      "position": "DEF"
+     },
+     "bid": 2,
+     "date": 1794996632000,
+     "drop": {
+      "id": "100026",
+      "name": "Seahawks"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 12,
+     "type": "WAIVER",
+     "week": 11,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "31056",
+      "name": "Mark Andrews",
+      "position": "TE"
+     },
+     "bid": 5,
+     "date": 1794996632000,
+     "drop": {
+      "id": "42623",
+      "name": "Fernando Mendoza"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 8,
+     "type": "WAIVER",
+     "week": 11,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "40078",
+      "name": "Brenton Strange",
+      "position": "TE"
+     },
+     "bid": 9,
+     "date": 1794996632000,
+     "drop": {
+      "id": "30197",
+      "name": "Chris Godwin Jr."
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 9,
+     "type": "WAIVER",
+     "week": 11,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "40232",
+      "name": "Xavier Hutchinson",
+      "position": "WR"
+     },
+     "bid": 13,
+     "date": 1794996632000,
+     "drop": {
+      "id": "32887",
+      "name": "Jauan Jennings"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 7,
+     "type": "WAIVER",
+     "week": 11,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100003",
+      "name": "Bears",
+      "position": "DEF"
+     },
+     "bid": 1,
+     "date": 1795251932000,
+     "drop": {
+      "id": "100025",
+      "name": "49ers"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 12,
+     "type": "WAIVER",
+     "week": 11,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100009",
+      "name": "Packers",
+      "position": "DEF"
+     },
+     "bid": 1,
+     "date": 1795337088000,
+     "drop": {
+      "id": "40029",
+      "name": "Bryce Young"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 12,
+     "type": "WAIVER",
+     "week": 11,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "42744",
+      "name": "Mike Washington Jr.",
+      "position": "RB"
+     },
+     "bid": 0,
+     "date": 1795600273000,
+     "drop": {
+      "id": "40078",
+      "name": "Brenton Strange"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 9,
+     "type": "WAIVER",
+     "week": 12,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "43171",
+      "name": "Dominic Zvada",
+      "position": "K"
+     },
+     "bid": 0,
+     "date": 1795600273000,
+     "drop": {
+      "id": "41499",
+      "name": "Spencer Shrader"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 12,
+     "type": "WAIVER",
+     "week": 12,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100028",
+      "name": "Commanders",
+      "position": "DEF"
+     },
+     "bid": 0,
+     "date": 1795600273000,
+     "drop": {
+      "id": "32725",
+      "name": "J.K. Dobbins"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 12,
+     "type": "WAIVER",
+     "week": 12,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "40496",
+      "name": "Andre Szmyt",
+      "position": "K"
+     },
+     "bid": 0,
+     "date": 1795600273000,
+     "drop": {
+      "id": "28227",
+      "name": "Cairo Santos"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 4,
+     "type": "WAIVER",
+     "week": 12,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "42696",
+      "name": "Malachi Fields",
+      "position": "WR"
+     },
+     "bid": 1,
+     "date": 1795600273000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 4,
+     "type": "WAIVER",
+     "week": 12,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100026",
+      "name": "Seahawks",
+      "position": "DEF"
+     },
+     "bid": 5,
+     "date": 1795600273000,
+     "drop": {
+      "id": "100012",
+      "name": "Chiefs"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 8,
+     "type": "WAIVER",
+     "week": 12,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "31199",
+      "name": "Jason Sanders",
+      "position": "K"
+     },
+     "bid": 6,
+     "date": 1795600273000,
+     "drop": {
+      "id": "40835",
+      "name": "Jake Bates"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 11,
+     "type": "WAIVER",
+     "week": 12,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "26662",
+      "name": "Geno Smith",
+      "position": "QB"
+     },
+     "bid": 6,
+     "date": 1795600273000,
+     "drop": {
+      "id": "7200",
+      "name": "Aaron Rodgers"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 1,
+     "type": "WAIVER",
+     "week": 12,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "33443",
+      "name": "Pat Freiermuth",
+      "position": "TE"
+     },
+     "bid": 9,
+     "date": 1795600273000,
+     "drop": {
+      "id": "29269",
+      "name": "Hunter Henry"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 5,
+     "type": "WAIVER",
+     "week": 12,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100017",
+      "name": "Patriots",
+      "position": "DEF"
+     },
+     "bid": 9,
+     "date": 1795600273000,
+     "drop": {
+      "id": "100014",
+      "name": "Rams"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 5,
+     "type": "WAIVER",
+     "week": 12,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "31945",
+      "name": "Justice Hill",
+      "position": "RB"
+     },
+     "bid": 15,
+     "date": 1795600273000,
+     "drop": {
+      "id": "41019",
+      "name": "Audric Estime"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 3,
+     "type": "WAIVER",
+     "week": 12,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "40048",
+      "name": "Dalton Kincaid",
+      "position": "TE"
+     },
+     "bid": 16,
+     "date": 1795600273000,
+     "drop": {
+      "id": "31056",
+      "name": "Mark Andrews"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 8,
+     "type": "WAIVER",
+     "week": 12,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "41903",
+      "name": "Chimere Dike",
+      "position": "WR"
+     },
+     "bid": 0,
+     "date": 1796205766000,
+     "drop": {
+      "id": "31019",
+      "name": "Dallas Goedert"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 4,
+     "type": "WAIVER",
+     "week": 13,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "34099",
+      "name": "Chig Okonkwo",
+      "position": "TE"
+     },
+     "bid": 5,
+     "date": 1796205766000,
+     "drop": {
+      "id": "41840",
+      "name": "Tre' Harris"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 11,
+     "type": "WAIVER",
+     "week": 13,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "40029",
+      "name": "Bryce Young",
+      "position": "QB"
+     },
+     "bid": 6,
+     "date": 1796205766000,
+     "drop": {
+      "id": "26662",
+      "name": "Geno Smith"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 1,
+     "type": "WAIVER",
+     "week": 13,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100025",
+      "name": "49ers",
+      "position": "DEF"
+     },
+     "bid": 7,
+     "date": 1796205766000,
+     "drop": {
+      "id": "100019",
+      "name": "Giants"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 9,
+     "type": "WAIVER",
+     "week": 13,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "42813",
+      "name": "Josh Cameron",
+      "position": "WR"
+     },
+     "bid": 7,
+     "date": 1796205766000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 12,
+     "type": "WAIVER",
+     "week": 13,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "30973",
+      "name": "Sam Darnold",
+      "position": "QB"
+     },
+     "bid": 22,
+     "date": 1796205766000,
+     "drop": {
+      "id": "29325",
+      "name": "Jacoby Brissett"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 1,
+     "type": "WAIVER",
+     "week": 13,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "40097",
+      "name": "Tank Dell",
+      "position": "WR"
+     },
+     "bid": 4,
+     "date": 1796461385000,
+     "drop": {
+      "id": "31010",
+      "name": "Courtland Sutton"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 11,
+     "type": "WAIVER",
+     "week": 13,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "28227",
+      "name": "Cairo Santos",
+      "position": "K"
+     },
+     "bid": 0,
+     "date": 1796809723000,
+     "drop": {
+      "id": "33537",
+      "name": "Evan McPherson"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 9,
+     "type": "WAIVER",
+     "week": 14,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "34054",
+      "name": "Brian Robinson Jr.",
+      "position": "RB"
+     },
+     "bid": 1,
+     "date": 1796809723000,
+     "drop": {
+      "id": "41907",
+      "name": "Dylan Sampson"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 12,
+     "type": "WAIVER",
+     "week": 14,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100018",
+      "name": "Saints",
+      "position": "DEF"
+     },
+     "bid": 7,
+     "date": 1796809723000,
+     "drop": {
+      "id": "100009",
+      "name": "Packers"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 12,
+     "type": "WAIVER",
+     "week": 14,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "41860",
+      "name": "Pat Bryant",
+      "position": "WR"
+     },
+     "bid": 7,
+     "date": 1796809723000,
+     "drop": {
+      "id": "33973",
+      "name": "Treylon Burks"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 9,
+     "type": "WAIVER",
+     "week": 14,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100026",
+      "name": "Seahawks",
+      "position": "DEF"
+     },
+     "bid": 9,
+     "date": 1796809723000,
+     "drop": {
+      "id": "100030",
+      "name": "Jaguars"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 11,
+     "type": "WAIVER",
+     "week": 14,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "41907",
+      "name": "Dylan Sampson",
+      "position": "RB"
+     },
+     "bid": 20,
+     "date": 1797065038000,
+     "drop": {
+      "id": "33538",
+      "name": "Kenny Gainwell"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 3,
+     "type": "WAIVER",
+     "week": 14,
+     "won": true
     }
    ],
-   "complete_history": false,
+   "complete_history": true,
    "faab": true,
-   "faab_pages_seen": 1,
    "free_agent_adds": [
     {
      "add": {
@@ -930,7 +1817,7 @@
       "name": "Jalen McMillan",
       "position": "WR"
      },
-     "date": 1788910740000,
+     "date": 1788914364000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -944,7 +1831,7 @@
       "name": "Tank Dell",
       "position": "WR"
      },
-     "date": 1788956820000,
+     "date": 1788960455000,
      "drop": {
       "id": "30182",
       "name": "Cooper Kupp"
@@ -961,7 +1848,7 @@
       "name": "Malik Washington",
       "position": "WR"
      },
-     "date": 1788956880000,
+     "date": 1788960488000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -975,7 +1862,7 @@
       "name": "Lions",
       "position": "DEF"
      },
-     "date": 1788968280000,
+     "date": 1788971892000,
      "drop": {
       "id": "31833",
       "name": "Kyler Murray"
@@ -992,7 +1879,7 @@
       "name": "Caleb Douglas",
       "position": "WR"
      },
-     "date": 1789583460000,
+     "date": 1789587103000,
      "drop": {
       "id": "32887",
       "name": "Jauan Jennings"
@@ -1009,7 +1896,7 @@
       "name": "Ravens",
       "position": "DEF"
      },
-     "date": 1789583760000,
+     "date": 1789587366000,
      "drop": {
       "id": "30180",
       "name": "Alvin Kamara"
@@ -1026,7 +1913,7 @@
       "name": "Cairo Santos",
       "position": "K"
      },
-     "date": 1789684680000,
+     "date": 1789688316000,
      "drop": {
       "id": "40835",
       "name": "Jake Bates"
@@ -1043,7 +1930,7 @@
       "name": "Packers",
       "position": "DEF"
      },
-     "date": 1789687500000,
+     "date": 1789691149000,
      "drop": {
       "id": "100024",
       "name": "Chargers"
@@ -1060,7 +1947,7 @@
       "name": "Bears",
       "position": "DEF"
      },
-     "date": 1789738680000,
+     "date": 1789742281000,
      "drop": {
       "id": "100008",
       "name": "Lions"
@@ -1077,7 +1964,7 @@
       "name": "Mack Hollins",
       "position": "WR"
      },
-     "date": 1789738860000,
+     "date": 1789742468000,
      "drop": {
       "id": "41865",
       "name": "Isaac TeSlaa"
@@ -1094,7 +1981,7 @@
       "name": "Antonio Williams",
       "position": "WR"
      },
-     "date": 1789777320000,
+     "date": 1789780957000,
      "drop": {
       "id": "42652",
       "name": "Omar Cooper Jr."
@@ -1111,7 +1998,7 @@
       "name": "Ja'Kobi Lane",
       "position": "WR"
      },
-     "date": 1789853640000,
+     "date": 1789857265000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -1125,7 +2012,7 @@
       "name": "Jonah Coleman",
       "position": "RB"
      },
-     "date": 1789912500000,
+     "date": 1789916146000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -1139,7 +2026,7 @@
       "name": "Emanuel Wilson",
       "position": "RB"
      },
-     "date": 1790156880000,
+     "date": 1790160519000,
      "drop": {
       "id": "99001",
       "name": "Travis Hunter"
@@ -1156,7 +2043,7 @@
       "name": "C.J. Stroud",
       "position": "QB"
      },
-     "date": 1790168700000,
+     "date": 1790172348000,
      "drop": {
       "id": "40063",
       "name": "Jayden Reed"
@@ -1173,7 +2060,7 @@
       "name": "Sam Darnold",
       "position": "QB"
      },
-     "date": 1790171820000,
+     "date": 1790175470000,
      "drop": {
       "id": "33998",
       "name": "Wan'Dale Robinson"
@@ -1190,7 +2077,7 @@
       "name": "Deshaun Watson",
       "position": "QB"
      },
-     "date": 1790171880000,
+     "date": 1790175495000,
      "drop": {
       "id": "34042",
       "name": "Malik Willis"
@@ -1207,7 +2094,7 @@
       "name": "Kyler Murray",
       "position": "QB"
      },
-     "date": 1790201640000,
+     "date": 1790205285000,
      "drop": {
       "id": "41810",
       "name": "Jaxson Dart"
@@ -1224,7 +2111,7 @@
       "name": "Darren Waller",
       "position": "TE"
      },
-     "date": 1790217360000,
+     "date": 1790221002000,
      "drop": {
       "id": "40971",
       "name": "MarShawn Lloyd"
@@ -1241,7 +2128,7 @@
       "name": "Bengals",
       "position": "DEF"
      },
-     "date": 1790217480000,
+     "date": 1790221110000,
      "drop": {
       "id": "100021",
       "name": "Eagles"
@@ -1258,7 +2145,7 @@
       "name": "Alvin Kamara",
       "position": "RB"
      },
-     "date": 1790356620000,
+     "date": 1790360223000,
      "drop": {
       "id": "40980",
       "name": "Ray Davis"
@@ -1275,7 +2162,7 @@
       "name": "Eagles",
       "position": "DEF"
      },
-     "date": 1790457180000,
+     "date": 1790460781000,
      "drop": {
       "id": "100029",
       "name": "Panthers"
@@ -1292,7 +2179,7 @@
       "name": "Saints",
       "position": "DEF"
      },
-     "date": 1790520360000,
+     "date": 1790523989000,
      "drop": {
       "id": "100003",
       "name": "Bears"
@@ -1309,7 +2196,7 @@
       "name": "MarShawn Lloyd",
       "position": "RB"
      },
-     "date": 1790756520000,
+     "date": 1790760133000,
      "drop": {
       "id": "40926",
       "name": "Jonathon Brooks"
@@ -1326,7 +2213,7 @@
       "name": "Will Reichard",
       "position": "K"
      },
-     "date": 1790756580000,
+     "date": 1790760202000,
      "drop": {
       "id": "41062",
       "name": "Cam Little"
@@ -1343,7 +2230,7 @@
       "name": "Bears",
       "position": "DEF"
      },
-     "date": 1790779440000,
+     "date": 1790783067000,
      "drop": {
       "id": "100017",
       "name": "Patriots"
@@ -1360,7 +2247,7 @@
       "name": "Jaylen Wright",
       "position": "RB"
      },
-     "date": 1790783040000,
+     "date": 1790786647000,
      "drop": {
       "id": "40097",
       "name": "Tank Dell"
@@ -1377,7 +2264,7 @@
       "name": "Kendre Miller",
       "position": "RB"
      },
-     "date": 1790892120000,
+     "date": 1790895761000,
      "drop": {
       "id": "33415",
       "name": "Rashod Bateman"
@@ -1394,7 +2281,7 @@
       "name": "Jauan Jennings",
       "position": "WR"
      },
-     "date": 1791038340000,
+     "date": 1791041969000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -1408,7 +2295,7 @@
       "name": "Mike Washington Jr.",
       "position": "RB"
      },
-     "date": 1791057600000,
+     "date": 1791061217000,
      "drop": {
       "id": "34107",
       "name": "Tyler Allgeier"
@@ -1425,7 +2312,7 @@
       "name": "George Holani",
       "position": "RB"
      },
-     "date": 1791069960000,
+     "date": 1791073606000,
      "drop": {
       "id": "42702",
       "name": "Ja'Kobi Lane"
@@ -1442,7 +2329,7 @@
       "name": "Kayshon Boutte",
       "position": "WR"
      },
-     "date": 1791121680000,
+     "date": 1791125286000,
      "drop": {
       "id": "30125",
       "name": "Deshaun Watson"
@@ -1459,7 +2346,7 @@
       "name": "Rashod Bateman",
       "position": "WR"
      },
-     "date": 1791126420000,
+     "date": 1791130061000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -1470,13 +2357,13 @@
     {
      "add": {
       "id": "100006",
-      "name": "Dallas",
+      "name": "Cowboys",
       "position": "DEF"
      },
-     "date": 1791364980000,
+     "date": 1791368581000,
      "drop": {
       "id": "100002",
-      "name": "Buffalo"
+      "name": "Bills"
      },
      "season": 2026,
      "source": "yahoo",
@@ -1490,7 +2377,7 @@
       "name": "Khalil Shakir",
       "position": "WR"
      },
-     "date": 1791451200000,
+     "date": 1791454856000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -1504,7 +2391,7 @@
       "name": "Cam Little",
       "position": "K"
      },
-     "date": 1791479400000,
+     "date": 1791483013000,
      "drop": {
       "id": "30346",
       "name": "Harrison Butker"
@@ -1521,7 +2408,7 @@
       "name": "Will Shipley",
       "position": "RB"
      },
-     "date": 1791479760000,
+     "date": 1791483370000,
      "drop": {
       "id": "34147",
       "name": "Jalen Nailor"
@@ -1538,7 +2425,7 @@
       "name": "Aaron Rodgers",
       "position": "QB"
      },
-     "date": 1791485760000,
+     "date": 1791489386000,
      "drop": {
       "id": "33415",
       "name": "Rashod Bateman"
@@ -1555,7 +2442,7 @@
       "name": "Mike Gesicki",
       "position": "TE"
      },
-     "date": 1791499920000,
+     "date": 1791503549000,
      "drop": {
       "id": "41831",
       "name": "Terrance Ferguson"
@@ -1572,7 +2459,7 @@
       "name": "Roschon Johnson",
       "position": "RB"
      },
-     "date": 1791501300000,
+     "date": 1791504957000,
      "drop": {
       "id": "41881",
       "name": "Kaleb Johnson"
@@ -1589,7 +2476,7 @@
       "name": "Roman Wilson",
       "position": "WR"
      },
-     "date": 1791584340000,
+     "date": 1791587957000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -1603,10 +2490,10 @@
       "name": "Tre' Harris",
       "position": "WR"
      },
-     "date": 1791727440000,
+     "date": 1791731077000,
      "drop": {
       "id": "100033",
-      "name": "Baltimore"
+      "name": "Ravens"
      },
      "season": 2026,
      "source": "yahoo",
@@ -1620,7 +2507,7 @@
       "name": "Wan'Dale Robinson",
       "position": "WR"
      },
-     "date": 1791732360000,
+     "date": 1791735996000,
      "drop": {
       "id": "40051",
       "name": "Quentin Johnston"
@@ -1634,13 +2521,13 @@
     {
      "add": {
       "id": "100001",
-      "name": "Atlanta",
+      "name": "Falcons",
       "position": "DEF"
      },
-     "date": 1791733440000,
+     "date": 1791737062000,
      "drop": {
       "id": "100018",
-      "name": "New Orleans"
+      "name": "Saints"
      },
      "season": 2026,
      "source": "yahoo",
@@ -1650,14 +2537,14 @@
     },
     {
      "add": {
-      "id": "100033",
-      "name": "Ravens",
-      "position": "DEF"
+      "id": "31977",
+      "name": "Matt Gay",
+      "position": "K"
      },
-     "date": 1791965880000,
+     "date": 1791969492000,
      "drop": {
-      "id": "100006",
-      "name": "Cowboys"
+      "id": "41093",
+      "name": "Will Reichard"
      },
      "season": 2026,
      "source": "yahoo",
@@ -1667,14 +2554,14 @@
     },
     {
      "add": {
-      "id": "31977",
-      "name": "Matt Gay",
-      "position": "K"
+      "id": "100033",
+      "name": "Ravens",
+      "position": "DEF"
      },
-     "date": 1791965880000,
+     "date": 1791969516000,
      "drop": {
-      "id": "41093",
-      "name": "Will Reichard"
+      "id": "100006",
+      "name": "Cowboys"
      },
      "season": 2026,
      "source": "yahoo",
@@ -1688,7 +2575,7 @@
       "name": "Colts",
       "position": "DEF"
      },
-     "date": 1791969840000,
+     "date": 1791973442000,
      "drop": {
       "id": "30971",
       "name": "Baker Mayfield"
@@ -1705,7 +2592,7 @@
       "name": "Ryan Flournoy",
       "position": "WR"
      },
-     "date": 1791969900000,
+     "date": 1791973559000,
      "drop": {
       "id": "42616",
       "name": "Dohnte Meyers"
@@ -1722,7 +2609,7 @@
       "name": "Pat Freiermuth",
       "position": "TE"
      },
-     "date": 1791988920000,
+     "date": 1791992524000,
      "drop": {
       "id": "7200",
       "name": "Aaron Rodgers"
@@ -1739,7 +2626,7 @@
       "name": "Nick Folk",
       "position": "K"
      },
-     "date": 1792103340000,
+     "date": 1792106956000,
      "drop": {
       "id": "31482",
       "name": "Eddy Pineiro"
@@ -1756,7 +2643,7 @@
       "name": "Keenan Allen",
       "position": "WR"
      },
-     "date": 1792103580000,
+     "date": 1792107181000,
      "drop": {
       "id": "28592",
       "name": "Darren Waller"
@@ -1773,7 +2660,7 @@
       "name": "Brenton Strange",
       "position": "TE"
      },
-     "date": 1792151880000,
+     "date": 1792155488000,
      "drop": {
       "id": "42655",
       "name": "De'Zhaun Stribling"
@@ -1790,7 +2677,7 @@
       "name": "Tyler Huntley",
       "position": "QB"
      },
-     "date": 1792170720000,
+     "date": 1792174373000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -1804,7 +2691,7 @@
       "name": "Dameon Pierce",
       "position": "RB"
      },
-     "date": 1792197180000,
+     "date": 1792200819000,
      "drop": {
       "id": "40078",
       "name": "Brenton Strange"
@@ -1821,7 +2708,7 @@
       "name": "Cairo Santos",
       "position": "K"
      },
-     "date": 1792232040000,
+     "date": 1792235670000,
      "drop": {
       "id": "31977",
       "name": "Matt Gay"
@@ -1838,7 +2725,7 @@
       "name": "Aaron Rodgers",
       "position": "QB"
      },
-     "date": 1792328340000,
+     "date": 1792331942000,
      "drop": {
       "id": "30197",
       "name": "Chris Godwin Jr."
@@ -1855,7 +2742,7 @@
       "name": "Deshaun Watson",
       "position": "QB"
      },
-     "date": 1792332840000,
+     "date": 1792336450000,
      "drop": {
       "id": "32685",
       "name": "Jerry Jeudy"
@@ -1872,7 +2759,7 @@
       "name": "Jaleel McLaughlin",
       "position": "RB"
      },
-     "date": 1792337400000,
+     "date": 1792341052000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -1886,7 +2773,7 @@
       "name": "Panthers",
       "position": "DEF"
      },
-     "date": 1792338060000,
+     "date": 1792341678000,
      "drop": {
       "id": "100001",
       "name": "Falcons"
@@ -1903,7 +2790,7 @@
       "name": "Quentin Johnston",
       "position": "WR"
      },
-     "date": 1792339620000,
+     "date": 1792343248000,
      "drop": {
       "id": "29325",
       "name": "Jacoby Brissett"
@@ -1920,7 +2807,7 @@
       "name": "Tyler Higbee",
       "position": "TE"
      },
-     "date": 1792569600000,
+     "date": 1792573246000,
      "drop": {
       "id": "31056",
       "name": "Mark Andrews"
@@ -1937,7 +2824,7 @@
       "name": "Evan McPherson",
       "position": "K"
      },
-     "date": 1792570800000,
+     "date": 1792574412000,
      "drop": {
       "id": "28227",
       "name": "Cairo Santos"
@@ -1954,7 +2841,7 @@
       "name": "Titans",
       "position": "DEF"
      },
-     "date": 1792587600000,
+     "date": 1792591253000,
      "drop": {
       "id": "100017",
       "name": "Patriots"
@@ -1971,7 +2858,7 @@
       "name": "Matt Gay",
       "position": "K"
      },
-     "date": 1792588680000,
+     "date": 1792592293000,
      "drop": {
       "id": "41062",
       "name": "Cam Little"
@@ -1988,7 +2875,7 @@
       "name": "Jaylin Noel",
       "position": "WR"
      },
-     "date": 1792626180000,
+     "date": 1792629806000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -2002,7 +2889,7 @@
       "name": "Roschon Johnson",
       "position": "RB"
      },
-     "date": 1792682340000,
+     "date": 1792685961000,
      "drop": {
       "id": "34063",
       "name": "Dameon Pierce"
@@ -2019,7 +2906,7 @@
       "name": "Trey Smack",
       "position": "K"
      },
-     "date": 1792682880000,
+     "date": 1792686494000,
      "drop": {
       "id": "34104",
       "name": "Khalil Shakir"
@@ -2036,7 +2923,7 @@
       "name": "Tank Dell",
       "position": "WR"
      },
-     "date": 1792689720000,
+     "date": 1792693344000,
      "drop": {
       "id": "31012",
       "name": "Mike Gesicki"
@@ -2053,7 +2940,7 @@
       "name": "Kyler Murray",
       "position": "QB"
      },
-     "date": 1792797240000,
+     "date": 1792800897000,
      "drop": {
       "id": "33412",
       "name": "Najee Harris"
@@ -2070,7 +2957,7 @@
       "name": "Tyler Huntley",
       "position": "QB"
      },
-     "date": 1792894740000,
+     "date": 1792898366000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -2084,7 +2971,7 @@
       "name": "Ted Hurst III",
       "position": "WR"
      },
-     "date": 1792942860000,
+     "date": 1792946488000,
      "drop": {
       "id": "40051",
       "name": "Quentin Johnston"
@@ -2094,51 +2981,1368 @@
      "team_id": 7,
      "type": "FREEAGENT",
      "week": 7
+    },
+    {
+     "add": {
+      "id": "100004",
+      "name": "Bengals",
+      "position": "DEF"
+     },
+     "date": 1793197523000,
+     "drop": {
+      "id": "100010",
+      "name": "Titans"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "34104",
+      "name": "Khalil Shakir",
+      "position": "WR"
+     },
+     "date": 1793221762000,
+     "drop": {
+      "id": "41885",
+      "name": "Jaylin Noel"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 6,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "41062",
+      "name": "Cam Little",
+      "position": "K"
+     },
+     "date": 1793221836000,
+     "drop": {
+      "id": "40119",
+      "name": "Tyjae Spears"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 6,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "32417",
+      "name": "Chase McLaughlin",
+      "position": "K"
+     },
+     "date": 1793280449000,
+     "drop": {
+      "id": "30346",
+      "name": "Harrison Butker"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 11,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "100028",
+      "name": "Commanders",
+      "position": "DEF"
+     },
+     "date": 1793284040000,
+     "drop": {
+      "id": "100029",
+      "name": "Panthers"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 2,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "31840",
+      "name": "T.J. Hockenson",
+      "position": "TE"
+     },
+     "date": 1793307223000,
+     "drop": {
+      "id": "32993",
+      "name": "Tyler Huntley"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "41935",
+      "name": "Jaydon Blue",
+      "position": "RB"
+     },
+     "date": 1793313526000,
+     "drop": {
+      "id": "34063",
+      "name": "Dameon Pierce"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "100003",
+      "name": "Bears",
+      "position": "DEF"
+     },
+     "date": 1793314123000,
+     "drop": {
+      "id": "29344",
+      "name": "Tyler Higbee"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "100001",
+      "name": "Falcons",
+      "position": "DEF"
+     },
+     "date": 1793321380000,
+     "drop": {
+      "id": "100025",
+      "name": "49ers"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 3,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "42702",
+      "name": "Ja'Kobi Lane",
+      "position": "WR"
+     },
+     "date": 1793405282000,
+     "drop": {
+      "id": "40162",
+      "name": "Roschon Johnson"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 11,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "42693",
+      "name": "Antonio Williams",
+      "position": "WR"
+     },
+     "date": 1793537732000,
+     "drop": {
+      "id": "40971",
+      "name": "MarShawn Lloyd"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 9,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "30182",
+      "name": "Cooper Kupp",
+      "position": "WR"
+     },
+     "date": 1793542378000,
+     "drop": {
+      "id": "30973",
+      "name": "Sam Darnold"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 2,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "41864",
+      "name": "Kyle Williams",
+      "position": "WR"
+     },
+     "date": 1793546269000,
+     "drop": {
+      "id": "34659",
+      "name": "Rashid Shaheed"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 6,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "100021",
+      "name": "Eagles",
+      "position": "DEF"
+     },
+     "date": 1793556601000,
+     "drop": {
+      "id": "100034",
+      "name": "Texans"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 7,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "42744",
+      "name": "Mike Washington Jr.",
+      "position": "RB"
+     },
+     "date": 1793785038000,
+     "drop": {
+      "id": "41935",
+      "name": "Jaydon Blue"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 9
+    },
+    {
+     "add": {
+      "id": "31906",
+      "name": "Devin Singletary",
+      "position": "RB"
+     },
+     "date": 1793788167000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 6,
+     "type": "FREEAGENT",
+     "week": 9
+    },
+    {
+     "add": {
+      "id": "100018",
+      "name": "Saints",
+      "position": "DEF"
+     },
+     "date": 1793801839000,
+     "drop": {
+      "id": "100004",
+      "name": "Bengals"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 9
+    },
+    {
+     "add": {
+      "id": "25812",
+      "name": "Kirk Cousins",
+      "position": "QB"
+     },
+     "date": 1793801968000,
+     "drop": {
+      "id": "31840",
+      "name": "T.J. Hockenson"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 9
+    },
+    {
+     "add": {
+      "id": "100008",
+      "name": "Lions",
+      "position": "DEF"
+     },
+     "date": 1793903143000,
+     "drop": {
+      "id": "31482",
+      "name": "Eddy Pineiro"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 5,
+     "type": "FREEAGENT",
+     "week": 9
+    },
+    {
+     "add": {
+      "id": "34042",
+      "name": "Malik Willis",
+      "position": "QB"
+     },
+     "date": 1793999580000,
+     "drop": {
+      "id": "30125",
+      "name": "Deshaun Watson"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 6,
+     "type": "FREEAGENT",
+     "week": 9
+    },
+    {
+     "add": {
+      "id": "29360",
+      "name": "Demarcus Robinson",
+      "position": "WR"
+     },
+     "date": 1794159149000,
+     "drop": {
+      "id": "40696",
+      "name": "Jaleel McLaughlin"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 5,
+     "type": "FREEAGENT",
+     "week": 9
+    },
+    {
+     "add": {
+      "id": "43171",
+      "name": "Dominic Zvada",
+      "position": "K"
+     },
+     "date": 1794388357000,
+     "drop": {
+      "id": "28378",
+      "name": "Jason Myers"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "30227",
+      "name": "Samaje Perine",
+      "position": "RB"
+     },
+     "date": 1794398373000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 12,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "40078",
+      "name": "Brenton Strange",
+      "position": "TE"
+     },
+     "date": 1794404241000,
+     "drop": {
+      "id": "42702",
+      "name": "Ja'Kobi Lane"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 11,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "29344",
+      "name": "Tyler Higbee",
+      "position": "TE"
+     },
+     "date": 1794406101000,
+     "drop": {
+      "id": "40078",
+      "name": "Brenton Strange"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 11,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "33445",
+      "name": "Tutu Atwell",
+      "position": "WR"
+     },
+     "date": 1794406386000,
+     "drop": {
+      "id": "28227",
+      "name": "Cairo Santos"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "7200",
+      "name": "Aaron Rodgers",
+      "position": "QB"
+     },
+     "date": 1794406514000,
+     "drop": {
+      "id": "31833",
+      "name": "Kyler Murray"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "100004",
+      "name": "Bengals",
+      "position": "DEF"
+     },
+     "date": 1794494628000,
+     "drop": {
+      "id": "100001",
+      "name": "Falcons"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 3,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "30125",
+      "name": "Deshaun Watson",
+      "position": "QB"
+     },
+     "date": 1794494741000,
+     "drop": {
+      "id": "34042",
+      "name": "Malik Willis"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 6,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "100011",
+      "name": "Colts",
+      "position": "DEF"
+     },
+     "date": 1794494857000,
+     "drop": {
+      "id": "41864",
+      "name": "Kyle Williams"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 6,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "100002",
+      "name": "Bills",
+      "position": "DEF"
+     },
+     "date": 1794494865000,
+     "drop": {
+      "id": "100018",
+      "name": "Saints"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "31874",
+      "name": "Drew Lock",
+      "position": "QB"
+     },
+     "date": 1794498899000,
+     "drop": {
+      "id": "40224",
+      "name": "Kayshon Boutte"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 2,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "100033",
+      "name": "Ravens",
+      "position": "DEF"
+     },
+     "date": 1794529675000,
+     "drop": {
+      "id": "100021",
+      "name": "Eagles"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 7,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "31482",
+      "name": "Eddy Pineiro",
+      "position": "K"
+     },
+     "date": 1794529689000,
+     "drop": {
+      "id": "41988",
+      "name": "Tyler Loop"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 7,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "42035",
+      "name": "Konata Mumpfield",
+      "position": "WR"
+     },
+     "date": 1794529721000,
+     "drop": {
+      "id": "42706",
+      "name": "Ted Hurst III"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 7,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "100027",
+      "name": "Buccaneers",
+      "position": "DEF"
+     },
+     "date": 1794530000000,
+     "drop": {
+      "id": "31019",
+      "name": "Dallas Goedert"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 8,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "40051",
+      "name": "Quentin Johnston",
+      "position": "WR"
+     },
+     "date": 1794786077000,
+     "drop": {
+      "id": "40095",
+      "name": "Tank Bigsby"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 2,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "31019",
+      "name": "Dallas Goedert",
+      "position": "TE"
+     },
+     "date": 1794998298000,
+     "drop": {
+      "id": "100003",
+      "name": "Bears"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "41904",
+      "name": "Elic Ayomanor",
+      "position": "WR"
+     },
+     "date": 1795011828000,
+     "drop": {
+      "id": "33445",
+      "name": "Tutu Atwell"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "25812",
+      "name": "Kirk Cousins",
+      "position": "QB"
+     },
+     "date": 1795030430000,
+     "drop": {
+      "id": "41010",
+      "name": "Jaylen Wright"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 3,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "41786",
+      "name": "Cam Ward",
+      "position": "QB"
+     },
+     "date": 1795097449000,
+     "drop": {
+      "id": "40707",
+      "name": "Emanuel Wilson"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 6,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "100024",
+      "name": "Chargers",
+      "position": "DEF"
+     },
+     "date": 1795110015000,
+     "drop": {
+      "id": "100009",
+      "name": "Packers"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 10,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "41840",
+      "name": "Tre' Harris",
+      "position": "WR"
+     },
+     "date": 1795124956000,
+     "drop": {
+      "id": "29344",
+      "name": "Tyler Higbee"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 11,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "100006",
+      "name": "Cowboys",
+      "position": "DEF"
+     },
+     "date": 1795127740000,
+     "drop": {
+      "id": "100028",
+      "name": "Commanders"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 2,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "31840",
+      "name": "T.J. Hockenson",
+      "position": "TE"
+     },
+     "date": 1795310746000,
+     "drop": {
+      "id": "40048",
+      "name": "Dalton Kincaid"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "34099",
+      "name": "Chig Okonkwo",
+      "position": "TE"
+     },
+     "date": 1795375648000,
+     "drop": {
+      "id": "40222",
+      "name": "DeMario Douglas"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "40065",
+      "name": "Michael Mayer",
+      "position": "TE"
+     },
+     "date": 1795375662000,
+     "drop": {
+      "id": "34099",
+      "name": "Chig Okonkwo"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "34099",
+      "name": "Chig Okonkwo",
+      "position": "TE"
+     },
+     "date": 1795377354000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "32695",
+      "name": "Brandon Aiyuk",
+      "position": "WR"
+     },
+     "date": 1795631205000,
+     "drop": {
+      "id": "34099",
+      "name": "Chig Okonkwo"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 12
+    },
+    {
+     "add": {
+      "id": "41907",
+      "name": "Dylan Sampson",
+      "position": "RB"
+     },
+     "date": 1795784077000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 12,
+     "type": "FREEAGENT",
+     "week": 12
+    },
+    {
+     "add": {
+      "id": "100019",
+      "name": "Giants",
+      "position": "DEF"
+     },
+     "date": 1795962215000,
+     "drop": {
+      "id": "100034",
+      "name": "Texans"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 9,
+     "type": "FREEAGENT",
+     "week": 12
+    },
+    {
+     "add": {
+      "id": "28592",
+      "name": "Darren Waller",
+      "position": "TE"
+     },
+     "date": 1795996187000,
+     "drop": {
+      "id": "31874",
+      "name": "Drew Lock"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 2,
+     "type": "FREEAGENT",
+     "week": 12
+    },
+    {
+     "add": {
+      "id": "33973",
+      "name": "Treylon Burks",
+      "position": "WR"
+     },
+     "date": 1796206692000,
+     "drop": {
+      "id": "34047",
+      "name": "Rachaad White"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 9,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "41060",
+      "name": "Joe Milton",
+      "position": "QB"
+     },
+     "date": 1796222521000,
+     "drop": {
+      "id": "40097",
+      "name": "Tank Dell"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 8,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "43370",
+      "name": "Drew Stevens",
+      "position": "K"
+     },
+     "date": 1796223285000,
+     "drop": {
+      "id": "31977",
+      "name": "Matt Gay"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 3,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "41930",
+      "name": "Shedeur Sanders",
+      "position": "QB"
+     },
+     "date": 1796223421000,
+     "drop": {
+      "id": "41058",
+      "name": "Malik Washington"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 3,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "40835",
+      "name": "Jake Bates",
+      "position": "K"
+     },
+     "date": 1796226793000,
+     "drop": {
+      "id": "31199",
+      "name": "Jason Sanders"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 11,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "100021",
+      "name": "Eagles",
+      "position": "DEF"
+     },
+     "date": 1796228044000,
+     "drop": {
+      "id": "100017",
+      "name": "Patriots"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 5,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "100034",
+      "name": "Texans",
+      "position": "DEF"
+     },
+     "date": 1796239512000,
+     "drop": {
+      "id": "100033",
+      "name": "Ravens"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 7,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "30423",
+      "name": "Austin Ekeler",
+      "position": "RB"
+     },
+     "date": 1796239538000,
+     "drop": {
+      "id": "34054",
+      "name": "Brian Robinson Jr."
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 7,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "28378",
+      "name": "Jason Myers",
+      "position": "K"
+     },
+     "date": 1796339005000,
+     "drop": {
+      "id": "43171",
+      "name": "Dominic Zvada"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 12,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "26534",
+      "name": "Justin Tucker",
+      "position": "K"
+     },
+     "date": 1796346519000,
+     "drop": {
+      "id": "42838",
+      "name": "Trey Smack"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 10,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "32725",
+      "name": "J.K. Dobbins",
+      "position": "RB"
+     },
+     "date": 1796418867000,
+     "drop": {
+      "id": "100026",
+      "name": "Seahawks"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 8,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "100033",
+      "name": "Ravens",
+      "position": "DEF"
+     },
+     "date": 1796502209000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 12,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "34088",
+      "name": "Romeo Doubs",
+      "position": "WR"
+     },
+     "date": 1796529340000,
+     "drop": {
+      "id": "41903",
+      "name": "Chimere Dike"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "100028",
+      "name": "Commanders",
+      "position": "DEF"
+     },
+     "date": 1796563621000,
+     "drop": {
+      "id": "100006",
+      "name": "Cowboys"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 2,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "28442",
+      "name": "Ameer Abdullah",
+      "position": "RB"
+     },
+     "date": 1796578642000,
+     "drop": {
+      "id": "31012",
+      "name": "Mike Gesicki"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 8,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "34659",
+      "name": "Rashid Shaheed",
+      "position": "WR"
+     },
+     "date": 1796579467000,
+     "drop": {
+      "id": "33443",
+      "name": "Pat Freiermuth"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 5,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "100005",
+      "name": "Browns",
+      "position": "DEF"
+     },
+     "date": 1796811938000,
+     "drop": {
+      "id": "100025",
+      "name": "49ers"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 9,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "41087",
+      "name": "Ryan Flournoy",
+      "position": "WR"
+     },
+     "date": 1796812052000,
+     "drop": {
+      "id": "42693",
+      "name": "Antonio Williams"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 9,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "40040",
+      "name": "Anthony Richardson Sr.",
+      "position": "QB"
+     },
+     "date": 1796816590000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 12,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "29344",
+      "name": "Tyler Higbee",
+      "position": "TE"
+     },
+     "date": 1796818699000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 6,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "100013",
+      "name": "Raiders",
+      "position": "DEF"
+     },
+     "date": 1796864144000,
+     "drop": {
+      "id": "41060",
+      "name": "Joe Milton"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 8,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "31977",
+      "name": "Matt Gay",
+      "position": "K"
+     },
+     "date": 1796924040000,
+     "drop": {
+      "id": "34085",
+      "name": "Jake Ferguson"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 2,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "100029",
+      "name": "Panthers",
+      "position": "DEF"
+     },
+     "date": 1796960918000,
+     "drop": {
+      "id": "100034",
+      "name": "Texans"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 7,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "41019",
+      "name": "Audric Estime",
+      "position": "RB"
+     },
+     "date": 1796960935000,
+     "drop": {
+      "id": "33998",
+      "name": "Wan'Dale Robinson"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 7,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "33443",
+      "name": "Pat Freiermuth",
+      "position": "TE"
+     },
+     "date": 1797003700000,
+     "drop": {
+      "id": "34099",
+      "name": "Chig Okonkwo"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 11,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "41006",
+      "name": "Sione Vaki",
+      "position": "RB"
+     },
+     "date": 1797179878000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "42139",
+      "name": "Raheim Sanders",
+      "position": "RB"
+     },
+     "date": 1797183331000,
+     "drop": {
+      "id": "28442",
+      "name": "Ameer Abdullah"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 8,
+     "type": "FREEAGENT",
+     "week": 14
     }
    ],
-   "newest": "2026-10-28T03:54:00-04:00",
-   "oldest": "2026-09-08T19:39:00-04:00",
-   "pages": 5,
+   "newest": "2026-12-15T17:56:48-05:00",
+   "oldest": "2026-09-08T20:39:24-04:00",
    "platform": "yahoo",
    "priorBudget": 100,
-   "rows_seen": 124,
-   "rows_unparsed": 2,
-   "source": "yahoo transactions page (winning bids only)",
+   "rows_seen": 261,
+   "source": "yahoo fantasy api transactions (winning bids only)",
    "teams": {
     "1": {
-     "acquisitions": 12,
-     "faab_spent": 6,
+     "acquisitions": 27,
+     "faab_spent": 53,
      "manager": null,
      "team_id": 1,
      "team_name": "Football Guy's Guy",
      "waiver_rank": null
     },
     "10": {
-     "acquisitions": 5,
+     "acquisitions": 7,
      "faab_spent": 0,
      "manager": null,
      "team_id": 10,
-     "team_name": "Shaq List",
+     "team_name": "The Chargers",
      "waiver_rank": null
     },
     "11": {
-     "acquisitions": 13,
-     "faab_spent": 23,
+     "acquisitions": 27,
+     "faab_spent": 62,
      "manager": null,
      "team_id": 11,
      "team_name": "The Herdsmen",
      "waiver_rank": null
     },
     "12": {
-     "acquisitions": 15,
-     "faab_spent": 29,
+     "acquisitions": 29,
+     "faab_spent": 49,
      "manager": null,
      "team_id": 12,
      "team_name": "The Pickups",
      "waiver_rank": null
     },
     "2": {
-     "acquisitions": 9,
+     "acquisitions": 17,
      "faab_spent": 0,
      "manager": null,
      "team_id": 2,
@@ -2146,31 +4350,31 @@
      "waiver_rank": null
     },
     "3": {
-     "acquisitions": 8,
-     "faab_spent": 32,
+     "acquisitions": 16,
+     "faab_spent": 78,
      "manager": null,
      "team_id": 3,
      "team_name": "Burrito",
      "waiver_rank": null
     },
     "4": {
-     "acquisitions": 10,
-     "faab_spent": 65,
+     "acquisitions": 26,
+     "faab_spent": 71,
      "manager": null,
      "team_id": 4,
      "team_name": "Dad\u2019s To The Bone",
      "waiver_rank": null
     },
     "5": {
-     "acquisitions": 7,
-     "faab_spent": 15,
+     "acquisitions": 13,
+     "faab_spent": 33,
      "manager": null,
      "team_id": 5,
      "team_name": "Denim Like A DeJean",
      "waiver_rank": null
     },
     "6": {
-     "acquisitions": 3,
+     "acquisitions": 12,
      "faab_spent": 0,
      "manager": null,
      "team_id": 6,
@@ -2178,24 +4382,24 @@
      "waiver_rank": null
     },
     "7": {
-     "acquisitions": 6,
-     "faab_spent": 21,
+     "acquisitions": 15,
+     "faab_spent": 34,
      "manager": null,
      "team_id": 7,
      "team_name": "Orson Welles",
      "waiver_rank": null
     },
     "8": {
-     "acquisitions": 10,
-     "faab_spent": 31,
+     "acquisitions": 21,
+     "faab_spent": 81,
      "manager": null,
      "team_id": 8,
      "team_name": "Phony Grossi",
      "waiver_rank": null
     },
     "9": {
-     "acquisitions": 19,
-     "faab_spent": 23,
+     "acquisitions": 31,
+     "faab_spent": 49,
      "manager": null,
      "team_id": 9,
      "team_name": "Ranus The Hiddeer",
@@ -2214,7 +4418,7 @@
       "position": "DEF"
      },
      "bid": 0,
-     "date": 1789542540000,
+     "date": 1789546172000,
      "drop": {
       "id": "31833",
       "name": "Kyler Murray"
@@ -2234,7 +4438,7 @@
       "position": "DEF"
      },
      "bid": 0,
-     "date": 1789542540000,
+     "date": 1789546172000,
      "drop": {
       "id": "100030",
       "name": "Jaguars"
@@ -2254,7 +4458,7 @@
       "position": "TE"
      },
      "bid": 6,
-     "date": 1789542540000,
+     "date": 1789546172000,
      "drop": {
       "id": "100013",
       "name": "Raiders"
@@ -2274,7 +4478,7 @@
       "position": "RB"
      },
      "bid": 0,
-     "date": 1790147700000,
+     "date": 1790151324000,
      "drop": {
       "id": "42744",
       "name": "Mike Washington Jr."
@@ -2294,7 +4498,7 @@
       "position": "DEF"
      },
      "bid": 2,
-     "date": 1790147700000,
+     "date": 1790151324000,
      "drop": {
       "id": "100024",
       "name": "Chargers"
@@ -2314,7 +4518,7 @@
       "position": "WR"
      },
      "bid": 3,
-     "date": 1790147700000,
+     "date": 1790151324000,
      "drop": {
       "id": "33392",
       "name": "Kyle Pitts Sr."
@@ -2334,7 +4538,7 @@
       "position": "RB"
      },
      "bid": 5,
-     "date": 1790147700000,
+     "date": 1790151324000,
      "drop": {
       "id": "31019",
       "name": "Dallas Goedert"
@@ -2354,7 +4558,7 @@
       "position": "QB"
      },
      "bid": 6,
-     "date": 1790147700000,
+     "date": 1790151324000,
      "drop": {
       "id": "32676",
       "name": "Justin Herbert"
@@ -2374,7 +4578,7 @@
       "position": "QB"
      },
      "bid": 10,
-     "date": 1790147700000,
+     "date": 1790151324000,
      "drop": {
       "id": "33538",
       "name": "Kenny Gainwell"
@@ -2394,7 +4598,7 @@
       "position": "WR"
      },
      "bid": 3,
-     "date": 1790751480000,
+     "date": 1790755126000,
      "drop": {
       "id": "40051",
       "name": "Quentin Johnston"
@@ -2414,7 +4618,7 @@
       "position": "DEF"
      },
      "bid": 6,
-     "date": 1790751480000,
+     "date": 1790755126000,
      "drop": {
       "id": "33113",
       "name": "Juwan Johnson"
@@ -2434,7 +4638,7 @@
       "position": "WR"
      },
      "bid": 8,
-     "date": 1790751480000,
+     "date": 1790755126000,
      "drop": {
       "id": "32704",
       "name": "Michael Pittman Jr."
@@ -2454,7 +4658,7 @@
       "position": "RB"
      },
      "bid": 11,
-     "date": 1790751480000,
+     "date": 1790755126000,
      "drop": {
       "id": "29369",
       "name": "Dak Prescott"
@@ -2474,7 +4678,7 @@
       "position": "TE"
      },
      "bid": 13,
-     "date": 1790751480000,
+     "date": 1790755126000,
      "drop": {
       "id": "40893",
       "name": "Marvin Harrison Jr."
@@ -2494,7 +4698,7 @@
       "position": "DEF"
      },
      "bid": 0,
-     "date": 1791009120000,
+     "date": 1791012735000,
      "drop": {
       "id": "100021",
       "name": "Eagles"
@@ -2514,7 +4718,7 @@
       "position": "DEF"
      },
      "bid": 0,
-     "date": 1791356220000,
+     "date": 1791359855000,
      "drop": {
       "id": "100009",
       "name": "Packers"
@@ -2534,7 +4738,7 @@
       "position": "WR"
      },
      "bid": 2,
-     "date": 1791356220000,
+     "date": 1791359855000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -2551,7 +4755,7 @@
       "position": "RB"
      },
      "bid": 3,
-     "date": 1791356220000,
+     "date": 1791359855000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -2568,7 +4772,7 @@
       "position": "DEF"
      },
      "bid": 4,
-     "date": 1791356220000,
+     "date": 1791359855000,
      "drop": {
       "id": "100003",
       "name": "Bears"
@@ -2588,7 +4792,7 @@
       "position": "WR"
      },
      "bid": 7,
-     "date": 1791356220000,
+     "date": 1791359855000,
      "drop": {
       "id": "40201",
       "name": "Dontayvion Wicks"
@@ -2608,7 +4812,7 @@
       "position": "QB"
      },
      "bid": 2,
-     "date": 1791960960000,
+     "date": 1791964569000,
      "drop": {
       "id": "32231",
       "name": "Jakobi Meyers"
@@ -2628,7 +4832,7 @@
       "position": "QB"
      },
      "bid": 3,
-     "date": 1791960960000,
+     "date": 1791964569000,
      "drop": {
       "id": "33113",
       "name": "Juwan Johnson"
@@ -2648,7 +4852,7 @@
       "position": "RB"
      },
      "bid": 7,
-     "date": 1791960960000,
+     "date": 1791964569000,
      "drop": {
       "id": "41845",
       "name": "RJ Harvey"
@@ -2668,7 +4872,7 @@
       "position": "WR"
      },
      "bid": 0,
-     "date": 1792566120000,
+     "date": 1792569744000,
      "drop": {
       "id": "29369",
       "name": "Dak Prescott"
@@ -2688,7 +4892,7 @@
       "position": "DEF"
      },
      "bid": 4,
-     "date": 1792566120000,
+     "date": 1792569744000,
      "drop": {
       "id": "100033",
       "name": "Ravens"
@@ -2708,7 +4912,7 @@
       "position": "TE"
      },
      "bid": 5,
-     "date": 1792566120000,
+     "date": 1792569744000,
      "drop": {
       "id": "40048",
       "name": "Dalton Kincaid"
@@ -2728,7 +4932,7 @@
       "position": "WR"
      },
      "bid": 11,
-     "date": 1792566120000,
+     "date": 1792569744000,
      "drop": {
       "id": "40877",
       "name": "Xavier Worthy"
@@ -2748,7 +4952,7 @@
       "position": "WR"
      },
      "bid": 0,
-     "date": 1793171220000,
+     "date": 1793174857000,
      "drop": {
       "id": "41097",
       "name": "Devaughn Vele"
@@ -2768,7 +4972,7 @@
       "position": "WR"
      },
      "bid": 3,
-     "date": 1793171220000,
+     "date": 1793174857000,
      "drop": {
       "id": "40901",
       "name": "Rome Odunze"
@@ -2788,7 +4992,7 @@
       "position": "DEF"
      },
      "bid": 4,
-     "date": 1793171220000,
+     "date": 1793174857000,
      "drop": {
       "id": "100034",
       "name": "Texans"
@@ -2808,7 +5012,7 @@
       "position": "DEF"
      },
      "bid": 5,
-     "date": 1793171220000,
+     "date": 1793174857000,
      "drop": {
       "id": "100020",
       "name": "Jets"
@@ -2828,7 +5032,7 @@
       "position": "QB"
      },
      "bid": 8,
-     "date": 1793171220000,
+     "date": 1793174857000,
      "drop": {
       "id": "42654",
       "name": "Jadarian Price"
@@ -2848,7 +5052,7 @@
       "position": "RB"
      },
      "bid": 31,
-     "date": 1793171220000,
+     "date": 1793174857000,
      "drop": {
       "id": "32725",
       "name": "J.K. Dobbins"
@@ -2860,11 +5064,355 @@
      "type": "WAIVER",
      "week": 8,
      "won": true
+    },
+    {
+     "add": {
+      "id": "42654",
+      "name": "Jadarian Price",
+      "position": "RB"
+     },
+     "bid": 0,
+     "date": 1793783556000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 1,
+     "type": "WAIVER",
+     "week": 9,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100027",
+      "name": "Buccaneers",
+      "position": "DEF"
+     },
+     "bid": 0,
+     "date": 1794388768000,
+     "drop": {
+      "id": "42669",
+      "name": "Germie Bernard"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 4,
+     "type": "WAIVER",
+     "week": 10,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "32696",
+      "name": "Jordan Love",
+      "position": "QB"
+     },
+     "bid": 4,
+     "date": 1794388768000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 3,
+     "type": "WAIVER",
+     "week": 10,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "42386",
+      "name": "Corey Kiner",
+      "position": "RB"
+     },
+     "bid": 7,
+     "date": 1794388768000,
+     "drop": {
+      "id": "40883",
+      "name": "Brian Thomas Jr."
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 3,
+     "type": "WAIVER",
+     "week": 10,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "33538",
+      "name": "Kenny Gainwell",
+      "position": "RB"
+     },
+     "bid": 0,
+     "date": 1794993786000,
+     "drop": {
+      "id": "41881",
+      "name": "Kaleb Johnson"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 1,
+     "type": "WAIVER",
+     "week": 11,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100024",
+      "name": "Chargers",
+      "position": "DEF"
+     },
+     "bid": 1,
+     "date": 1794993786000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 4,
+     "type": "WAIVER",
+     "week": 11,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100002",
+      "name": "Bills",
+      "position": "DEF"
+     },
+     "bid": 5,
+     "date": 1794993786000,
+     "drop": {
+      "id": "100009",
+      "name": "Packers"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 1,
+     "type": "WAIVER",
+     "week": 11,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "40048",
+      "name": "Dalton Kincaid",
+      "position": "TE"
+     },
+     "bid": 9,
+     "date": 1794993786000,
+     "drop": {
+      "id": "29235",
+      "name": "Jared Goff"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 7,
+     "type": "WAIVER",
+     "week": 11,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "40908",
+      "name": "Ladd McConkey",
+      "position": "WR"
+     },
+     "bid": 10,
+     "date": 1795598059000,
+     "drop": {
+      "id": "40915",
+      "name": "Adonai Mitchell"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 1,
+     "type": "WAIVER",
+     "week": 12,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "42010",
+      "name": "Jacory Croskey-Merritt",
+      "position": "RB"
+     },
+     "bid": 15,
+     "date": 1795598059000,
+     "drop": {
+      "id": "33538",
+      "name": "Kenny Gainwell"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 1,
+     "type": "WAIVER",
+     "week": 12,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "41060",
+      "name": "Joe Milton",
+      "position": "QB"
+     },
+     "bid": 1,
+     "date": 1796203354000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 3,
+     "type": "WAIVER",
+     "week": 13,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "33392",
+      "name": "Kyle Pitts Sr.",
+      "position": "TE"
+     },
+     "bid": 2,
+     "date": 1796203354000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 3,
+     "type": "WAIVER",
+     "week": 13,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "40048",
+      "name": "Dalton Kincaid",
+      "position": "TE"
+     },
+     "bid": 3,
+     "date": 1796203354000,
+     "drop": {
+      "id": "31056",
+      "name": "Mark Andrews"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 7,
+     "type": "WAIVER",
+     "week": 13,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "42035",
+      "name": "Konata Mumpfield",
+      "position": "WR"
+     },
+     "bid": 4,
+     "date": 1796203354000,
+     "drop": {
+      "id": "41087",
+      "name": "Ryan Flournoy"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 5,
+     "type": "WAIVER",
+     "week": 13,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "42654",
+      "name": "Jadarian Price",
+      "position": "RB"
+     },
+     "bid": 5,
+     "date": 1796203354000,
+     "drop": {
+      "id": "41902",
+      "name": "Woody Marks"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 7,
+     "type": "WAIVER",
+     "week": 13,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100004",
+      "name": "Bengals",
+      "position": "DEF"
+     },
+     "bid": 5,
+     "date": 1796203354000,
+     "drop": {
+      "id": "100030",
+      "name": "Jaguars"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 7,
+     "type": "WAIVER",
+     "week": 13,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100030",
+      "name": "Jaguars",
+      "position": "DEF"
+     },
+     "bid": 1,
+     "date": 1796807711000,
+     "drop": {
+      "id": "100004",
+      "name": "Bengals"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 7,
+     "type": "WAIVER",
+     "week": 14,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "31883",
+      "name": "A.J. Brown",
+      "position": "WR"
+     },
+     "bid": 2,
+     "date": 1796807711000,
+     "drop": {
+      "id": "100001",
+      "name": "Falcons"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 4,
+     "type": "WAIVER",
+     "week": 14,
+     "won": true
     }
    ],
    "complete_history": true,
    "faab": true,
-   "faab_pages_seen": 1,
    "free_agent_adds": [
     {
      "add": {
@@ -2872,7 +5420,7 @@
       "name": "Raiders",
       "position": "DEF"
      },
-     "date": 1788399600000,
+     "date": 1788403201000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -2886,7 +5434,7 @@
       "name": "George Holani",
       "position": "RB"
      },
-     "date": 1788898800000,
+     "date": 1788902426000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -2900,7 +5448,7 @@
       "name": "Kaelon Black",
       "position": "RB"
      },
-     "date": 1789045800000,
+     "date": 1789049413000,
      "drop": {
       "id": "41344",
       "name": "George Holani"
@@ -2917,7 +5465,7 @@
       "name": "Dallas Goedert",
       "position": "TE"
      },
-     "date": 1789066380000,
+     "date": 1789070038000,
      "drop": {
       "id": "42642",
       "name": "Makai Lemon"
@@ -2934,7 +5482,7 @@
       "name": "Buccaneers",
       "position": "DEF"
      },
-     "date": 1789290840000,
+     "date": 1789294494000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -2948,7 +5496,7 @@
       "name": "Devaughn Vele",
       "position": "WR"
      },
-     "date": 1789574820000,
+     "date": 1789578468000,
      "drop": {
       "id": "40926",
       "name": "Jonathon Brooks"
@@ -2965,7 +5513,7 @@
       "name": "Emmett Johnson",
       "position": "RB"
      },
-     "date": 1789575180000,
+     "date": 1789578819000,
      "drop": {
       "id": "40075",
       "name": "Zach Charbonnet"
@@ -2982,7 +5530,7 @@
       "name": "Woody Marks",
       "position": "RB"
      },
-     "date": 1789582200000,
+     "date": 1789585805000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -2996,7 +5544,7 @@
       "name": "Ravens",
       "position": "DEF"
      },
-     "date": 1789739700000,
+     "date": 1789743357000,
      "drop": {
       "id": "100016",
       "name": "Vikings"
@@ -3013,7 +5561,7 @@
       "name": "Deebo Samuel Sr.",
       "position": "WR"
      },
-     "date": 1789739820000,
+     "date": 1789743459000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -3027,7 +5575,7 @@
       "name": "Jared Goff",
       "position": "QB"
      },
-     "date": 1790154720000,
+     "date": 1790158378000,
      "drop": {
       "id": "40121",
       "name": "Michael Wilson"
@@ -3044,7 +5592,7 @@
       "name": "Tyler Shough",
       "position": "QB"
      },
-     "date": 1790172240000,
+     "date": 1790175861000,
      "drop": {
       "id": "41810",
       "name": "Jaxson Dart"
@@ -3061,7 +5609,7 @@
       "name": "Romeo Doubs",
       "position": "WR"
      },
-     "date": 1790172360000,
+     "date": 1790175999000,
      "drop": {
       "id": "34008",
       "name": "Alec Pierce"
@@ -3078,7 +5626,7 @@
       "name": "Tre Tucker",
       "position": "WR"
      },
-     "date": 1790172420000,
+     "date": 1790176056000,
      "drop": {
       "id": "41824",
       "name": "Luther Burden III"
@@ -3095,7 +5643,7 @@
       "name": "Juwan Johnson",
       "position": "TE"
      },
-     "date": 1790296740000,
+     "date": 1790300369000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -3109,7 +5657,7 @@
       "name": "Trevor Lawrence",
       "position": "QB"
      },
-     "date": 1790457300000,
+     "date": 1790460956000,
      "drop": {
       "id": "41845",
       "name": "RJ Harvey"
@@ -3126,7 +5674,7 @@
       "name": "Michael Wilson",
       "position": "WR"
      },
-     "date": 1790472780000,
+     "date": 1790476425000,
      "drop": {
       "id": "42730",
       "name": "Jonah Coleman"
@@ -3143,7 +5691,7 @@
       "name": "Packers",
       "position": "DEF"
      },
-     "date": 1790756820000,
+     "date": 1790760433000,
      "drop": {
       "id": "100025",
       "name": "49ers"
@@ -3160,7 +5708,7 @@
       "name": "Bears",
       "position": "DEF"
      },
-     "date": 1790771880000,
+     "date": 1790775532000,
      "drop": {
       "id": "100004",
       "name": "Bengals"
@@ -3177,7 +5725,7 @@
       "name": "Rachaad White",
       "position": "RB"
      },
-     "date": 1790787900000,
+     "date": 1790791554000,
      "drop": {
       "id": "40971",
       "name": "MarShawn Lloyd"
@@ -3194,7 +5742,7 @@
       "name": "Ollie Gordon II",
       "position": "RB"
      },
-     "date": 1790788080000,
+     "date": 1790791715000,
      "drop": {
       "id": "34088",
       "name": "Romeo Doubs"
@@ -3211,7 +5759,7 @@
       "name": "Emanuel Wilson",
       "position": "RB"
      },
-     "date": 1791070080000,
+     "date": 1791073731000,
      "drop": {
       "id": "41902",
       "name": "Woody Marks"
@@ -3228,7 +5776,7 @@
       "name": "Juwan Johnson",
       "position": "TE"
      },
-     "date": 1791134340000,
+     "date": 1791137978000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -3242,7 +5790,7 @@
       "name": "Matthew Stafford",
       "position": "QB"
      },
-     "date": 1791365160000,
+     "date": 1791368766000,
      "drop": {
       "id": "40881",
       "name": "Drake Maye"
@@ -3259,7 +5807,7 @@
       "name": "RJ Harvey",
       "position": "RB"
      },
-     "date": 1791365220000,
+     "date": 1791368869000,
      "drop": {
       "id": "40883",
       "name": "Brian Thomas Jr."
@@ -3276,7 +5824,7 @@
       "name": "Juwan Johnson",
       "position": "TE"
      },
-     "date": 1791425520000,
+     "date": 1791429143000,
      "drop": {
       "id": "42655",
       "name": "De'Zhaun Stribling"
@@ -3293,7 +5841,7 @@
       "name": "Dak Prescott",
       "position": "QB"
      },
-     "date": 1791463680000,
+     "date": 1791467289000,
      "drop": {
       "id": "28534",
       "name": "Stefon Diggs"
@@ -3310,7 +5858,7 @@
       "name": "Marvin Harrison Jr.",
       "position": "WR"
      },
-     "date": 1791641760000,
+     "date": 1791645417000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -3324,7 +5872,7 @@
       "name": "Bears",
       "position": "DEF"
      },
-     "date": 1791727080000,
+     "date": 1791730712000,
      "drop": {
       "id": "40114",
       "name": "Tre Tucker"
@@ -3341,7 +5889,7 @@
       "name": "Jacoby Brissett",
       "position": "QB"
      },
-     "date": 1791729780000,
+     "date": 1791733389000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -3355,7 +5903,7 @@
       "name": "Falcons",
       "position": "DEF"
      },
-     "date": 1791748080000,
+     "date": 1791751688000,
      "drop": {
       "id": "100033",
       "name": "Ravens"
@@ -3372,7 +5920,7 @@
       "name": "Patriots",
       "position": "DEF"
      },
-     "date": 1791966060000,
+     "date": 1791969689000,
      "drop": {
       "id": "100004",
       "name": "Bengals"
@@ -3389,7 +5937,7 @@
       "name": "MarShawn Lloyd",
       "position": "RB"
      },
-     "date": 1791979320000,
+     "date": 1791982966000,
      "drop": {
       "id": "33100",
       "name": "Rico Dowdle"
@@ -3406,7 +5954,7 @@
       "name": "Dameon Pierce",
       "position": "RB"
      },
-     "date": 1791982500000,
+     "date": 1791986133000,
      "drop": {
       "id": "29235",
       "name": "Jared Goff"
@@ -3423,7 +5971,7 @@
       "name": "Ravens",
       "position": "DEF"
      },
-     "date": 1792070700000,
+     "date": 1792074345000,
      "drop": {
       "id": "100020",
       "name": "Jets"
@@ -3440,7 +5988,7 @@
       "name": "Kirk Cousins",
       "position": "QB"
      },
-     "date": 1792321680000,
+     "date": 1792325332000,
      "drop": {
       "id": "40042",
       "name": "Jordan Addison"
@@ -3457,7 +6005,7 @@
       "name": "Jared Goff",
       "position": "QB"
      },
-     "date": 1792570920000,
+     "date": 1792574521000,
      "drop": {
       "id": "9265",
       "name": "Matthew Stafford"
@@ -3474,7 +6022,7 @@
       "name": "Jets",
       "position": "DEF"
      },
-     "date": 1792570980000,
+     "date": 1792574634000,
      "drop": {
       "id": "100017",
       "name": "Patriots"
@@ -3491,7 +6039,7 @@
       "name": "Brian Thomas Jr.",
       "position": "WR"
      },
-     "date": 1792692000000,
+     "date": 1792695641000,
      "drop": {
       "id": "40971",
       "name": "MarShawn Lloyd"
@@ -3508,7 +6056,7 @@
       "name": "Tyler Allgeier",
       "position": "RB"
      },
-     "date": 1792707660000,
+     "date": 1792711285000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
@@ -3522,7 +6070,7 @@
       "name": "DeMario Douglas",
       "position": "WR"
      },
-     "date": 1792708020000,
+     "date": 1792711643000,
      "drop": {
       "id": "31908",
       "name": "Terry McLaurin"
@@ -3539,7 +6087,7 @@
       "name": "Titans",
       "position": "DEF"
      },
-     "date": 1792717740000,
+     "date": 1792721374000,
      "drop": {
       "id": "100001",
       "name": "Falcons"
@@ -3556,7 +6104,7 @@
       "name": "C.J. Stroud",
       "position": "QB"
      },
-     "date": 1792873440000,
+     "date": 1792877075000,
      "drop": {
       "id": "31868",
       "name": "Deebo Samuel Sr."
@@ -3573,34 +6121,885 @@
       "name": "Matthew Stafford",
       "position": "QB"
      },
-     "date": 1792886880000,
+     "date": 1792890485000,
      "drop": null,
      "season": 2026,
      "source": "yahoo",
      "team_id": 3,
      "type": "FREEAGENT",
      "week": 7
+    },
+    {
+     "add": {
+      "id": "31833",
+      "name": "Kyler Murray",
+      "position": "QB"
+     },
+     "date": 1793190043000,
+     "drop": {
+      "id": "40893",
+      "name": "Marvin Harrison Jr."
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "42730",
+      "name": "Jonah Coleman",
+      "position": "RB"
+     },
+     "date": 1793190209000,
+     "drop": {
+      "id": "9265",
+      "name": "Matthew Stafford"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 3,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "100017",
+      "name": "Patriots",
+      "position": "DEF"
+     },
+     "date": 1793314681000,
+     "drop": {
+      "id": "100010",
+      "name": "Titans"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 8,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "28534",
+      "name": "Stefon Diggs",
+      "position": "WR"
+     },
+     "date": 1793389376000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 3,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "40901",
+      "name": "Rome Odunze",
+      "position": "WR"
+     },
+     "date": 1793537966000,
+     "drop": {
+      "id": "34088",
+      "name": "Romeo Doubs"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 7,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "42646",
+      "name": "KC Concepcion Jr.",
+      "position": "WR"
+     },
+     "date": 1793551844000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "100034",
+      "name": "Texans",
+      "position": "DEF"
+     },
+     "date": 1793585981000,
+     "drop": {
+      "id": "34054",
+      "name": "Brian Robinson Jr."
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 3,
+     "type": "FREEAGENT",
+     "week": 8
+    },
+    {
+     "add": {
+      "id": "31868",
+      "name": "Deebo Samuel Sr.",
+      "position": "WR"
+     },
+     "date": 1793798762000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 6,
+     "type": "FREEAGENT",
+     "week": 9
+    },
+    {
+     "add": {
+      "id": "42744",
+      "name": "Mike Washington Jr.",
+      "position": "RB"
+     },
+     "date": 1793819462000,
+     "drop": {
+      "id": "40707",
+      "name": "Emanuel Wilson"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 5,
+     "type": "FREEAGENT",
+     "week": 9
+    },
+    {
+     "add": {
+      "id": "33392",
+      "name": "Kyle Pitts Sr.",
+      "position": "TE"
+     },
+     "date": 1793966332000,
+     "drop": {
+      "id": "40114",
+      "name": "Tre Tucker"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 9
+    },
+    {
+     "add": {
+      "id": "40893",
+      "name": "Marvin Harrison Jr.",
+      "position": "WR"
+     },
+     "date": 1793983716000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 9
+    },
+    {
+     "add": {
+      "id": "31906",
+      "name": "Devin Singletary",
+      "position": "RB"
+     },
+     "date": 1794146256000,
+     "drop": {
+      "id": "34063",
+      "name": "Dameon Pierce"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 6,
+     "type": "FREEAGENT",
+     "week": 9
+    },
+    {
+     "add": {
+      "id": "100018",
+      "name": "Saints",
+      "position": "DEF"
+     },
+     "date": 1794154170000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 8,
+     "type": "FREEAGENT",
+     "week": 9
+    },
+    {
+     "add": {
+      "id": "100009",
+      "name": "Packers",
+      "position": "DEF"
+     },
+     "date": 1794406143000,
+     "drop": {
+      "id": "42638",
+      "name": "Kenyon Sadiq"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "33100",
+      "name": "Rico Dowdle",
+      "position": "RB"
+     },
+     "date": 1794448347000,
+     "drop": {
+      "id": "30197",
+      "name": "Chris Godwin Jr."
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 2,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "41881",
+      "name": "Kaleb Johnson",
+      "position": "RB"
+     },
+     "date": 1794505299000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "40029",
+      "name": "Bryce Young",
+      "position": "QB"
+     },
+     "date": 1794522207000,
+     "drop": {
+      "id": "40231",
+      "name": "Chris Rodriguez Jr."
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 6,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "100011",
+      "name": "Colts",
+      "position": "DEF"
+     },
+     "date": 1794529266000,
+     "drop": {
+      "id": "100017",
+      "name": "Patriots"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 8,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "40042",
+      "name": "Jordan Addison",
+      "position": "WR"
+     },
+     "date": 1794750574000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 10
+    },
+    {
+     "add": {
+      "id": "31019",
+      "name": "Dallas Goedert",
+      "position": "TE"
+     },
+     "date": 1795004277000,
+     "drop": {
+      "id": "100004",
+      "name": "Bengals"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "100008",
+      "name": "Lions",
+      "position": "DEF"
+     },
+     "date": 1795017379000,
+     "drop": {
+      "id": "100018",
+      "name": "Saints"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 8,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "30123",
+      "name": "Patrick Mahomes",
+      "position": "QB"
+     },
+     "date": 1795017461000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 8,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "41087",
+      "name": "Ryan Flournoy",
+      "position": "WR"
+     },
+     "date": 1795030974000,
+     "drop": {
+      "id": "40222",
+      "name": "DeMario Douglas"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 5,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "40915",
+      "name": "Adonai Mitchell",
+      "position": "WR"
+     },
+     "date": 1795198055000,
+     "drop": {
+      "id": "42654",
+      "name": "Jadarian Price"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "34099",
+      "name": "Chig Okonkwo",
+      "position": "TE"
+     },
+     "date": 1795204873000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 2,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "31840",
+      "name": "T.J. Hockenson",
+      "position": "TE"
+     },
+     "date": 1795266828000,
+     "drop": {
+      "id": "31019",
+      "name": "Dallas Goedert"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "40231",
+      "name": "Chris Rodriguez Jr.",
+      "position": "RB"
+     },
+     "date": 1795266949000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "100025",
+      "name": "49ers",
+      "position": "DEF"
+     },
+     "date": 1795306124000,
+     "drop": {
+      "id": "40908",
+      "name": "Ladd McConkey"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 6,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "31056",
+      "name": "Mark Andrews",
+      "position": "TE"
+     },
+     "date": 1795344660000,
+     "drop": {
+      "id": "40048",
+      "name": "Dalton Kincaid"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 7,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "34104",
+      "name": "Khalil Shakir",
+      "position": "WR"
+     },
+     "date": 1795363019000,
+     "drop": {
+      "id": "31883",
+      "name": "A.J. Brown"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "33113",
+      "name": "Juwan Johnson",
+      "position": "TE"
+     },
+     "date": 1795363437000,
+     "drop": {
+      "id": "100023",
+      "name": "Steelers"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 3,
+     "type": "FREEAGENT",
+     "week": 11
+    },
+    {
+     "add": {
+      "id": "42693",
+      "name": "Antonio Williams",
+      "position": "WR"
+     },
+     "date": 1795625036000,
+     "drop": {
+      "id": "34104",
+      "name": "Khalil Shakir"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 12
+    },
+    {
+     "add": {
+      "id": "100006",
+      "name": "Cowboys",
+      "position": "DEF"
+     },
+     "date": 1795644971000,
+     "drop": {
+      "id": "100008",
+      "name": "Lions"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 8,
+     "type": "FREEAGENT",
+     "week": 12
+    },
+    {
+     "add": {
+      "id": "40078",
+      "name": "Brenton Strange",
+      "position": "TE"
+     },
+     "date": 1795662610000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 3,
+     "type": "FREEAGENT",
+     "week": 12
+    },
+    {
+     "add": {
+      "id": "41903",
+      "name": "Chimere Dike",
+      "position": "WR"
+     },
+     "date": 1795700889000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 12
+    },
+    {
+     "add": {
+      "id": "100019",
+      "name": "Giants",
+      "position": "DEF"
+     },
+     "date": 1795700960000,
+     "drop": {
+      "id": "100024",
+      "name": "Chargers"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 12
+    },
+    {
+     "add": {
+      "id": "32231",
+      "name": "Jakobi Meyers",
+      "position": "WR"
+     },
+     "date": 1795807117000,
+     "drop": {
+      "id": "25812",
+      "name": "Kirk Cousins"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 2,
+     "type": "FREEAGENT",
+     "week": 12
+    },
+    {
+     "add": {
+      "id": "41786",
+      "name": "Cam Ward",
+      "position": "QB"
+     },
+     "date": 1795822447000,
+     "drop": {
+      "id": "42652",
+      "name": "Omar Cooper Jr."
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 12
+    },
+    {
+     "add": {
+      "id": "30227",
+      "name": "Samaje Perine",
+      "position": "RB"
+     },
+     "date": 1795959234000,
+     "drop": {
+      "id": "42744",
+      "name": "Mike Washington Jr."
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 5,
+     "type": "FREEAGENT",
+     "week": 12
+    },
+    {
+     "add": {
+      "id": "28592",
+      "name": "Darren Waller",
+      "position": "TE"
+     },
+     "date": 1795962022000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 3,
+     "type": "FREEAGENT",
+     "week": 12
+    },
+    {
+     "add": {
+      "id": "100001",
+      "name": "Falcons",
+      "position": "DEF"
+     },
+     "date": 1796212880000,
+     "drop": {
+      "id": "100019",
+      "name": "Giants"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "100009",
+      "name": "Packers",
+      "position": "DEF"
+     },
+     "date": 1796242536000,
+     "drop": {
+      "id": "100034",
+      "name": "Texans"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 3,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "41001",
+      "name": "AJ Barner",
+      "position": "TE"
+     },
+     "date": 1796306220000,
+     "drop": {
+      "id": "42693",
+      "name": "Antonio Williams"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 1,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "32695",
+      "name": "Brandon Aiyuk",
+      "position": "WR"
+     },
+     "date": 1796489892000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 3,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "29235",
+      "name": "Jared Goff",
+      "position": "QB"
+     },
+     "date": 1796564434000,
+     "drop": {
+      "id": "42654",
+      "name": "Jadarian Price"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 7,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "100021",
+      "name": "Eagles",
+      "position": "DEF"
+     },
+     "date": 1796589851000,
+     "drop": {
+      "id": "100011",
+      "name": "Colts"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 8,
+     "type": "FREEAGENT",
+     "week": 13
+    },
+    {
+     "add": {
+      "id": "41006",
+      "name": "Sione Vaki",
+      "position": "RB"
+     },
+     "date": 1796816821000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "41930",
+      "name": "Shedeur Sanders",
+      "position": "QB"
+     },
+     "date": 1796829890000,
+     "drop": {
+      "id": "41825",
+      "name": "Tyler Shough"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 5,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "41804",
+      "name": "Emeka Egbuka",
+      "position": "WR"
+     },
+     "date": 1796829979000,
+     "drop": {
+      "id": "34047",
+      "name": "Rachaad White"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 5,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "41845",
+      "name": "RJ Harvey",
+      "position": "RB"
+     },
+     "date": 1796830021000,
+     "drop": {
+      "id": "100012",
+      "name": "Chiefs"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 5,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "41902",
+      "name": "Woody Marks",
+      "position": "RB"
+     },
+     "date": 1796907762000,
+     "drop": {
+      "id": "33392",
+      "name": "Kyle Pitts Sr."
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 3,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "41907",
+      "name": "Dylan Sampson",
+      "position": "RB"
+     },
+     "date": 1797090547000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 8,
+     "type": "FREEAGENT",
+     "week": 14
+    },
+    {
+     "add": {
+      "id": "42623",
+      "name": "Fernando Mendoza",
+      "position": "QB"
+     },
+     "date": 1797184705000,
+     "drop": {
+      "id": "41060",
+      "name": "Joe Milton"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 3,
+     "type": "FREEAGENT",
+     "week": 14
     }
    ],
-   "newest": "2026-10-28T03:07:00-04:00",
-   "oldest": "2026-09-02T21:40:00-04:00",
-   "pages": 4,
+   "newest": "2026-12-15T17:08:05-05:00",
+   "oldest": "2026-09-02T22:40:01-04:00",
    "platform": "yahoo",
    "priorBudget": 100,
-   "rows_seen": 88,
-   "rows_unparsed": 2,
-   "source": "yahoo transactions page (winning bids only)",
+   "rows_seen": 178,
+   "source": "yahoo fantasy api transactions (winning bids only)",
    "teams": {
     "1": {
-     "acquisitions": 13,
-     "faab_spent": 60,
+     "acquisitions": 26,
+     "faab_spent": 90,
      "manager": null,
      "team_id": 1,
      "team_name": "MakeMyTeamGreatAgain",
      "waiver_rank": null
     },
     "2": {
-     "acquisitions": 1,
+     "acquisitions": 4,
      "faab_spent": 0,
      "manager": null,
      "team_id": 2,
@@ -3608,31 +7007,31 @@
      "waiver_rank": null
     },
     "3": {
-     "acquisitions": 14,
-     "faab_spent": 24,
+     "acquisitions": 28,
+     "faab_spent": 38,
      "manager": null,
      "team_id": 3,
      "team_name": "Fogle\u2019s Moguls",
      "waiver_rank": null
     },
     "4": {
-     "acquisitions": 15,
-     "faab_spent": 52,
+     "acquisitions": 29,
+     "faab_spent": 55,
      "manager": null,
      "team_id": 4,
      "team_name": "Hannah Lee's Revenge",
      "waiver_rank": null
     },
     "5": {
-     "acquisitions": 12,
-     "faab_spent": 8,
+     "acquisitions": 19,
+     "faab_spent": 12,
      "manager": null,
      "team_id": 5,
      "team_name": "Ya Boi",
      "waiver_rank": null
     },
     "6": {
-     "acquisitions": 2,
+     "acquisitions": 6,
      "faab_spent": 0,
      "manager": null,
      "team_id": 6,
@@ -3640,15 +7039,15 @@
      "waiver_rank": null
     },
     "7": {
-     "acquisitions": 13,
-     "faab_spent": 17,
+     "acquisitions": 21,
+     "faab_spent": 40,
      "manager": null,
      "team_id": 7,
      "team_name": "Michael Scott's Team",
      "waiver_rank": null
     },
     "8": {
-     "acquisitions": 7,
+     "acquisitions": 15,
      "faab_spent": 11,
      "manager": null,
      "team_id": 8,
