@@ -1,28 +1,28 @@
 {
  "year": 2026,
- "generated": "2026-12-16T06:16:26.596233+00:00",
+ "generated": "2026-12-22T19:46:54.743418+00:00",
  "leagues": {
   "zimmer": {
    "platform": "espn",
    "faab": true,
    "budget": 100,
-   "currentWeek": 15,
+   "currentWeek": 16,
    "teams": {
     "1": {
      "team_id": 1,
      "team_name": "EVIL EMPIRE",
      "manager": "Zach Zimmer",
-     "faab_spent": 70,
-     "waiver_rank": 7,
-     "acquisitions": 33
+     "faab_spent": 100,
+     "waiver_rank": 8,
+     "acquisitions": 34
     },
     "5": {
      "team_id": 5,
      "team_name": "Letter of the Day is \"TD\"",
      "manager": "Jim Young",
-     "faab_spent": 75,
-     "waiver_rank": 11,
-     "acquisitions": 27
+     "faab_spent": 79,
+     "waiver_rank": 10,
+     "acquisitions": 30
     },
     "6": {
      "team_id": 6,
@@ -53,8 +53,8 @@
      "team_name": "Bake N' Shake",
      "manager": "Dan Beringer",
      "faab_spent": 100,
-     "waiver_rank": 12,
-     "acquisitions": 41
+     "waiver_rank": 11,
+     "acquisitions": 44
     },
     "14": {
      "team_id": 14,
@@ -76,16 +76,16 @@
      "team_id": 16,
      "team_name": "TEXAS CHUPACABRAS",
      "manager": "Pablo De Luna",
-     "faab_spent": 45,
-     "waiver_rank": 8,
-     "acquisitions": 14
+     "faab_spent": 75,
+     "waiver_rank": 9,
+     "acquisitions": 17
     },
     "18": {
      "team_id": 18,
      "team_name": "Elements of  Intrigue",
      "manager": "sean mullins",
      "faab_spent": 100,
-     "waiver_rank": 10,
+     "waiver_rank": 7,
      "acquisitions": 35
     },
     "19": {
@@ -93,7 +93,7 @@
      "team_name": "Maryland Menace",
      "manager": "Matt McKenna",
      "faab_spent": 22,
-     "waiver_rank": 9,
+     "waiver_rank": 6,
      "acquisitions": 21
     },
     "20": {
@@ -101,8 +101,8 @@
      "team_name": "Dangerous  Nights Crew",
      "manager": "Sean Wilkinson",
      "faab_spent": 17,
-     "waiver_rank": 6,
-     "acquisitions": 10
+     "waiver_rank": 12,
+     "acquisitions": 11
     }
    },
    "priorBudget": 100,
@@ -4838,6 +4838,152 @@
       "id": -16023,
       "name": "Steelers D/ST"
      }
+    },
+    {
+     "season": 2026,
+     "week": 15,
+     "date": 1797496621450,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 20,
+     "bid": 0,
+     "add": {
+      "id": 3116389,
+      "name": "Samaje Perine",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 4040761,
+      "name": "Devin Singletary"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 15,
+     "date": 1797412591729,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 16,
+     "bid": 15,
+     "add": {
+      "id": 4372780,
+      "name": "Tommy Tremble",
+      "position": "TE"
+     },
+     "drop": {
+      "id": -16003,
+      "name": "Bears D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 15,
+     "date": 1797412591730,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 16,
+     "bid": 15,
+     "add": {
+      "id": 5220680,
+      "name": "Ted Hurst III",
+      "position": "WR"
+     },
+     "drop": {
+      "id": 4432773,
+      "name": "Brian Thomas Jr."
+     }
+    },
+    {
+     "season": 2026,
+     "week": 15,
+     "date": 1797412591730,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 11,
+     "bid": 0,
+     "add": {
+      "id": 3052587,
+      "name": "Baker Mayfield",
+      "position": "QB"
+     },
+     "drop": {
+      "id": 4426338,
+      "name": "Bo Nix"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 15,
+     "date": 1797412591730,
+     "type": "WAIVER",
+     "status": "FAILED_INVALIDPLAYERSOURCE",
+     "won": false,
+     "team_id": 5,
+     "bid": 3,
+     "add": {
+      "id": 5220680,
+      "name": "Ted Hurst III",
+      "position": "WR"
+     },
+     "drop": null
+    },
+    {
+     "season": 2026,
+     "week": 15,
+     "date": 1797412591729,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 1,
+     "bid": 30,
+     "add": {
+      "id": 4430871,
+      "name": "Sean Tucker",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 3116389,
+      "name": "Samaje Perine"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 15,
+     "date": 1797412591730,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 11,
+     "bid": 0,
+     "add": {
+      "id": -16009,
+      "name": "Packers D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": -16008,
+      "name": "Lions D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 15,
+     "date": 1797412591730,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 5,
+     "bid": 4,
+     "add": {
+      "id": 4678008,
+      "name": "Jonathon Brooks",
+      "position": "RB"
+     },
+     "drop": null
     },
     {
      "season": 2025,
@@ -11768,7 +11914,7 @@
    "platform": "espn",
    "faab": false,
    "budget": 100,
-   "currentWeek": 15,
+   "currentWeek": 16,
    "teams": {
     "1": {
      "team_id": 1,
@@ -11784,7 +11930,7 @@
      "manager": "Dayton Paul",
      "faab_spent": 0,
      "waiver_rank": 11,
-     "acquisitions": 19
+     "acquisitions": 20
     },
     "3": {
      "team_id": 3,
@@ -11800,7 +11946,7 @@
      "manager": "Keith Quiring",
      "faab_spent": 0,
      "waiver_rank": 9,
-     "acquisitions": 17
+     "acquisitions": 19
     },
     "5": {
      "team_id": 5,
@@ -11840,7 +11986,7 @@
      "manager": "Jordan Miller",
      "faab_spent": 0,
      "waiver_rank": 12,
-     "acquisitions": 21
+     "acquisitions": 23
     },
     "10": {
      "team_id": 10,
@@ -11864,7 +12010,7 @@
      "manager": "Nate Stephenson",
      "faab_spent": 0,
      "waiver_rank": 7,
-     "acquisitions": 12
+     "acquisitions": 15
     }
    },
    "priorBudget": null,
@@ -15309,6 +15455,82 @@
      "drop": {
       "id": 5081335,
       "name": "Drew Stevens"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 15,
+     "date": 1797410819027,
+     "type": "WAIVER",
+     "status": "FAILED_INVALIDPLAYERSOURCE",
+     "won": false,
+     "team_id": 12,
+     "bid": 0,
+     "add": {
+      "id": -16020,
+      "name": "Jets D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": -16029,
+      "name": "Panthers D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 15,
+     "date": 1797410819027,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 4,
+     "bid": 0,
+     "add": {
+      "id": -16020,
+      "name": "Jets D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": -16024,
+      "name": "Chargers D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 15,
+     "date": 1797410819026,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 12,
+     "bid": 0,
+     "add": {
+      "id": 4887558,
+      "name": "Emanuel Wilson",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 4685512,
+      "name": "Jadarian Price"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 15,
+     "date": 1797410819027,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 9,
+     "bid": 0,
+     "add": {
+      "id": 3124679,
+      "name": "Jason Sanders",
+      "position": "K"
+     },
+     "drop": {
+      "id": 4571557,
+      "name": "Spencer Shrader"
      }
     }
    ]
