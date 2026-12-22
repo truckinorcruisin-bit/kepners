@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T06:52:52.389760+00:00",
+ "generated": "2026-12-22T20:08:02.392761+00:00",
  "leagues": {
   "kepners": {
    "budget": 100,
@@ -1805,6 +1805,143 @@
      "team_id": 3,
      "type": "WAIVER",
      "week": 14,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100025",
+      "name": "49ers",
+      "position": "DEF"
+     },
+     "bid": 0,
+     "date": 1797412834000,
+     "drop": {
+      "id": "42642",
+      "name": "Makai Lemon"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 12,
+     "type": "WAIVER",
+     "week": 15,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "33537",
+      "name": "Evan McPherson",
+      "position": "K"
+     },
+     "bid": 0,
+     "date": 1797412834000,
+     "drop": {
+      "id": "28227",
+      "name": "Cairo Santos"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 9,
+     "type": "WAIVER",
+     "week": 15,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "32676",
+      "name": "Justin Herbert",
+      "position": "QB"
+     },
+     "bid": 3,
+     "date": 1797412834000,
+     "drop": {
+      "id": "100013",
+      "name": "Raiders"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 8,
+     "type": "WAIVER",
+     "week": 15,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "42706",
+      "name": "Ted Hurst III",
+      "position": "WR"
+     },
+     "bid": 5,
+     "date": 1797412834000,
+     "drop": {
+      "id": "41019",
+      "name": "Audric Estime"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 7,
+     "type": "WAIVER",
+     "week": 15,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "40078",
+      "name": "Brenton Strange",
+      "position": "TE"
+     },
+     "bid": 13,
+     "date": 1797412834000,
+     "drop": {
+      "id": "40102",
+      "name": "Tucker Kraft"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 9,
+     "type": "WAIVER",
+     "week": 15,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "40742",
+      "name": "Sean Tucker",
+      "position": "RB"
+     },
+     "bid": 51,
+     "date": 1797412834000,
+     "drop": null,
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 12,
+     "type": "WAIVER",
+     "week": 15,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100009",
+      "name": "Packers",
+      "position": "DEF"
+     },
+     "bid": 60,
+     "date": 1797412834000,
+     "drop": {
+      "id": "100029",
+      "name": "Panthers"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 7,
+     "type": "WAIVER",
+     "week": 15,
      "won": true
     }
    ],
@@ -4300,13 +4437,115 @@
      "team_id": 8,
      "type": "FREEAGENT",
      "week": 14
+    },
+    {
+     "add": {
+      "id": "30971",
+      "name": "Baker Mayfield",
+      "position": "QB"
+     },
+     "date": 1797422855000,
+     "drop": {
+      "id": "33113",
+      "name": "Juwan Johnson"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 7,
+     "type": "FREEAGENT",
+     "week": 15
+    },
+    {
+     "add": {
+      "id": "33538",
+      "name": "Kenny Gainwell",
+      "position": "RB"
+     },
+     "date": 1797424710000,
+     "drop": {
+      "id": "30423",
+      "name": "Austin Ekeler"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 7,
+     "type": "FREEAGENT",
+     "week": 15
+    },
+    {
+     "add": {
+      "id": "100012",
+      "name": "Chiefs",
+      "position": "DEF"
+     },
+     "date": 1797435932000,
+     "drop": {
+      "id": "31883",
+      "name": "A.J. Brown"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 2,
+     "type": "FREEAGENT",
+     "week": 15
+    },
+    {
+     "add": {
+      "id": "42979",
+      "name": "Harrison Wallace III",
+      "position": "WR"
+     },
+     "date": 1797547456000,
+     "drop": {
+      "id": "32695",
+      "name": "Brandon Aiyuk"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 4,
+     "type": "FREEAGENT",
+     "week": 15
+    },
+    {
+     "add": {
+      "id": "34207",
+      "name": "Isiah Pacheco",
+      "position": "RB"
+     },
+     "date": 1797611186000,
+     "drop": {
+      "id": "42813",
+      "name": "Josh Cameron"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 12,
+     "type": "FREEAGENT",
+     "week": 15
+    },
+    {
+     "add": {
+      "id": "42642",
+      "name": "Makai Lemon",
+      "position": "WR"
+     },
+     "date": 1797685219000,
+     "drop": {
+      "id": "42669",
+      "name": "Germie Bernard"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 9,
+     "type": "FREEAGENT",
+     "week": 15
     }
    ],
-   "newest": "2026-12-15T17:56:48-05:00",
+   "newest": "2026-12-19T08:00:19-05:00",
    "oldest": "2026-09-08T20:39:24-04:00",
    "platform": "yahoo",
    "priorBudget": 100,
-   "rows_seen": 261,
+   "rows_seen": 274,
    "source": "yahoo fantasy api transactions (winning bids only)",
    "teams": {
     "1": {
@@ -4334,15 +4573,15 @@
      "waiver_rank": null
     },
     "12": {
-     "acquisitions": 29,
-     "faab_spent": 49,
+     "acquisitions": 32,
+     "faab_spent": 100,
      "manager": null,
      "team_id": 12,
      "team_name": "The Pickups",
      "waiver_rank": null
     },
     "2": {
-     "acquisitions": 17,
+     "acquisitions": 18,
      "faab_spent": 0,
      "manager": null,
      "team_id": 2,
@@ -4358,7 +4597,7 @@
      "waiver_rank": null
     },
     "4": {
-     "acquisitions": 26,
+     "acquisitions": 27,
      "faab_spent": 71,
      "manager": null,
      "team_id": 4,
@@ -4382,24 +4621,24 @@
      "waiver_rank": null
     },
     "7": {
-     "acquisitions": 15,
-     "faab_spent": 34,
+     "acquisitions": 19,
+     "faab_spent": 99,
      "manager": null,
      "team_id": 7,
      "team_name": "Orson Welles",
      "waiver_rank": null
     },
     "8": {
-     "acquisitions": 21,
-     "faab_spent": 81,
+     "acquisitions": 22,
+     "faab_spent": 84,
      "manager": null,
      "team_id": 8,
      "team_name": "Phony Grossi",
      "waiver_rank": null
     },
     "9": {
-     "acquisitions": 31,
-     "faab_spent": 49,
+     "acquisitions": 34,
+     "faab_spent": 62,
      "manager": null,
      "team_id": 9,
      "team_name": "Ranus The Hiddeer",
@@ -5408,6 +5647,146 @@
      "team_id": 4,
      "type": "WAIVER",
      "week": 14,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "31945",
+      "name": "Justice Hill",
+      "position": "RB"
+     },
+     "bid": 0,
+     "date": 1797410822000,
+     "drop": {
+      "id": "40102",
+      "name": "Tucker Kraft"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 7,
+     "type": "WAIVER",
+     "week": 15,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "100012",
+      "name": "Chiefs",
+      "position": "DEF"
+     },
+     "bid": 3,
+     "date": 1797410822000,
+     "drop": {
+      "id": "100030",
+      "name": "Jaguars"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 7,
+     "type": "WAIVER",
+     "week": 15,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "40040",
+      "name": "Anthony Richardson Sr.",
+      "position": "QB"
+     },
+     "bid": 11,
+     "date": 1797410822000,
+     "drop": {
+      "id": "32695",
+      "name": "Brandon Aiyuk"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 3,
+     "type": "WAIVER",
+     "week": 15,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "41860",
+      "name": "Pat Bryant",
+      "position": "WR"
+     },
+     "bid": 11,
+     "date": 1797410822000,
+     "drop": {
+      "id": "41006",
+      "name": "Sione Vaki"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 4,
+     "type": "WAIVER",
+     "week": 15,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "32696",
+      "name": "Jordan Love",
+      "position": "QB"
+     },
+     "bid": 11,
+     "date": 1797410822000,
+     "drop": {
+      "id": "33389",
+      "name": "Trevor Lawrence"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 7,
+     "type": "WAIVER",
+     "week": 15,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "40742",
+      "name": "Sean Tucker",
+      "position": "RB"
+     },
+     "bid": 13,
+     "date": 1797410822000,
+     "drop": {
+      "id": "40231",
+      "name": "Chris Rodriguez Jr."
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 4,
+     "type": "WAIVER",
+     "week": 15,
+     "won": true
+    },
+    {
+     "add": {
+      "id": "33389",
+      "name": "Trevor Lawrence",
+      "position": "QB"
+     },
+     "bid": 0,
+     "date": 1797669044000,
+     "drop": {
+      "id": "34099",
+      "name": "Chig Okonkwo"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "status": "EXECUTED",
+     "team_id": 2,
+     "type": "WAIVER",
+     "week": 15,
      "won": true
     }
    ],
@@ -6981,13 +7360,64 @@
      "team_id": 3,
      "type": "FREEAGENT",
      "week": 14
+    },
+    {
+     "add": {
+      "id": "100023",
+      "name": "Steelers",
+      "position": "DEF"
+     },
+     "date": 1797544029000,
+     "drop": {
+      "id": "42035",
+      "name": "Konata Mumpfield"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 5,
+     "type": "FREEAGENT",
+     "week": 15
+    },
+    {
+     "add": {
+      "id": "100020",
+      "name": "Jets",
+      "position": "DEF"
+     },
+     "date": 1797566530000,
+     "drop": {
+      "id": "100021",
+      "name": "Eagles"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 8,
+     "type": "FREEAGENT",
+     "week": 15
+    },
+    {
+     "add": {
+      "id": "32725",
+      "name": "J.K. Dobbins",
+      "position": "RB"
+     },
+     "date": 1797685876000,
+     "drop": {
+      "id": "31905",
+      "name": "David Montgomery"
+     },
+     "season": 2026,
+     "source": "yahoo",
+     "team_id": 7,
+     "type": "FREEAGENT",
+     "week": 15
     }
    ],
-   "newest": "2026-12-15T17:08:05-05:00",
+   "newest": "2026-12-21T23:01:05-05:00",
    "oldest": "2026-09-02T22:40:01-04:00",
    "platform": "yahoo",
    "priorBudget": 100,
-   "rows_seen": 178,
+   "rows_seen": 189,
    "source": "yahoo fantasy api transactions (winning bids only)",
    "teams": {
     "1": {
@@ -6999,7 +7429,7 @@
      "waiver_rank": null
     },
     "2": {
-     "acquisitions": 4,
+     "acquisitions": 5,
      "faab_spent": 0,
      "manager": null,
      "team_id": 2,
@@ -7007,23 +7437,23 @@
      "waiver_rank": null
     },
     "3": {
-     "acquisitions": 28,
-     "faab_spent": 38,
+     "acquisitions": 29,
+     "faab_spent": 49,
      "manager": null,
      "team_id": 3,
      "team_name": "Fogle\u2019s Moguls",
      "waiver_rank": null
     },
     "4": {
-     "acquisitions": 29,
-     "faab_spent": 55,
+     "acquisitions": 31,
+     "faab_spent": 79,
      "manager": null,
      "team_id": 4,
      "team_name": "Hannah Lee's Revenge",
      "waiver_rank": null
     },
     "5": {
-     "acquisitions": 19,
+     "acquisitions": 20,
      "faab_spent": 12,
      "manager": null,
      "team_id": 5,
@@ -7039,15 +7469,15 @@
      "waiver_rank": null
     },
     "7": {
-     "acquisitions": 21,
-     "faab_spent": 40,
+     "acquisitions": 25,
+     "faab_spent": 54,
      "manager": null,
      "team_id": 7,
      "team_name": "Michael Scott's Team",
      "waiver_rank": null
     },
     "8": {
-     "acquisitions": 15,
+     "acquisitions": 16,
      "faab_spent": 11,
      "manager": null,
      "team_id": 8,
