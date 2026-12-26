@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "generated": "2026-12-22T19:46:54.743418+00:00",
+ "generated": "2026-12-26T14:08:20.863882+00:00",
  "leagues": {
   "zimmer": {
    "platform": "espn",
@@ -13,16 +13,16 @@
      "team_name": "EVIL EMPIRE",
      "manager": "Zach Zimmer",
      "faab_spent": 100,
-     "waiver_rank": 8,
-     "acquisitions": 34
+     "waiver_rank": 11,
+     "acquisitions": 36
     },
     "5": {
      "team_id": 5,
      "team_name": "Letter of the Day is \"TD\"",
      "manager": "Jim Young",
-     "faab_spent": 79,
-     "waiver_rank": 10,
-     "acquisitions": 30
+     "faab_spent": 100,
+     "waiver_rank": 8,
+     "acquisitions": 31
     },
     "6": {
      "team_id": 6,
@@ -53,7 +53,7 @@
      "team_name": "Bake N' Shake",
      "manager": "Dan Beringer",
      "faab_spent": 100,
-     "waiver_rank": 11,
+     "waiver_rank": 6,
      "acquisitions": 44
     },
     "14": {
@@ -76,32 +76,32 @@
      "team_id": 16,
      "team_name": "TEXAS CHUPACABRAS",
      "manager": "Pablo De Luna",
-     "faab_spent": 75,
-     "waiver_rank": 9,
-     "acquisitions": 17
+     "faab_spent": 91,
+     "waiver_rank": 10,
+     "acquisitions": 19
     },
     "18": {
      "team_id": 18,
      "team_name": "Elements of  Intrigue",
      "manager": "sean mullins",
      "faab_spent": 100,
-     "waiver_rank": 7,
-     "acquisitions": 35
+     "waiver_rank": 12,
+     "acquisitions": 37
     },
     "19": {
      "team_id": 19,
      "team_name": "Maryland Menace",
      "manager": "Matt McKenna",
-     "faab_spent": 22,
-     "waiver_rank": 6,
-     "acquisitions": 21
+     "faab_spent": 27,
+     "waiver_rank": 9,
+     "acquisitions": 22
     },
     "20": {
      "team_id": 20,
      "team_name": "Dangerous  Nights Crew",
      "manager": "Sean Wilkinson",
      "faab_spent": 17,
-     "waiver_rank": 12,
+     "waiver_rank": 7,
      "acquisitions": 11
     }
    },
@@ -4984,6 +4984,231 @@
       "position": "RB"
      },
      "drop": null
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798013524654,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 16,
+     "bid": 11,
+     "add": {
+      "id": 4569682,
+      "name": "Audric Estime",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 4372016,
+      "name": "Jaylen Waddle"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798074792287,
+     "type": "WAIVER",
+     "status": "PENDING",
+     "won": false,
+     "team_id": 18,
+     "bid": 0,
+     "add": {
+      "id": 4688380,
+      "name": "Cam Ward",
+      "position": "QB"
+     },
+     "drop": {
+      "id": 4426348,
+      "name": "Jayden Daniels"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798013524657,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 1,
+     "bid": 0,
+     "add": {
+      "id": 4429013,
+      "name": "Tank Bigsby",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 4688380,
+      "name": "Cam Ward"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798013524655,
+     "type": "WAIVER",
+     "status": "FAILED_INVALIDPLAYERSOURCE",
+     "won": false,
+     "team_id": 1,
+     "bid": 0,
+     "add": {
+      "id": 4883647,
+      "name": "Elic Ayomanor",
+      "position": "WR"
+     },
+     "drop": {
+      "id": 4688380,
+      "name": "Cam Ward"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798013524655,
+     "type": "WAIVER",
+     "status": "FAILED_PLAYERALREADYDROPPED",
+     "won": false,
+     "team_id": 16,
+     "bid": 2,
+     "add": {
+      "id": -16024,
+      "name": "Chargers D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": -16028,
+      "name": "Commanders D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798100487973,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 18,
+     "bid": 0,
+     "add": {
+      "id": 4688380,
+      "name": "Cam Ward",
+      "position": "QB"
+     },
+     "drop": {
+      "id": 4426348,
+      "name": "Jayden Daniels"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798013524653,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 5,
+     "bid": 21,
+     "add": {
+      "id": 4883647,
+      "name": "Elic Ayomanor",
+      "position": "WR"
+     },
+     "drop": null
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798013524655,
+     "type": "WAIVER",
+     "status": "FAILED_INVALIDPLAYERSOURCE",
+     "won": false,
+     "team_id": 16,
+     "bid": 3,
+     "add": {
+      "id": 4699354,
+      "name": "Harrison Wallace III",
+      "position": "WR"
+     },
+     "drop": {
+      "id": 4427095,
+      "name": "DeMario Douglas"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798013524654,
+     "type": "WAIVER",
+     "status": "FAILED_INVALIDPLAYERSOURCE",
+     "won": false,
+     "team_id": 16,
+     "bid": 5,
+     "add": {
+      "id": 4699354,
+      "name": "Harrison Wallace III",
+      "position": "WR"
+     },
+     "drop": {
+      "id": 4372016,
+      "name": "Jaylen Waddle"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798013524654,
+     "type": "WAIVER",
+     "status": "FAILED_INVALIDPLAYERSOURCE",
+     "won": false,
+     "team_id": 19,
+     "bid": 5,
+     "add": {
+      "id": 4883647,
+      "name": "Elic Ayomanor",
+      "position": "WR"
+     },
+     "drop": {
+      "id": 11252,
+      "name": "Joe Flacco"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798013524654,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 19,
+     "bid": 5,
+     "add": {
+      "id": 4699354,
+      "name": "Harrison Wallace III",
+      "position": "WR"
+     },
+     "drop": {
+      "id": -16012,
+      "name": "Chiefs D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798013524655,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 16,
+     "bid": 5,
+     "add": {
+      "id": -16018,
+      "name": "Saints D/ST",
+      "position": "D/ST"
+     },
+     "drop": {
+      "id": -16028,
+      "name": "Commanders D/ST"
+     }
     },
     {
      "season": 2025,
@@ -11922,7 +12147,7 @@
      "manager": "Michael Dendinger",
      "faab_spent": 0,
      "waiver_rank": 10,
-     "acquisitions": 7
+     "acquisitions": 8
     },
     "2": {
      "team_id": 2,
