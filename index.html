@@ -866,6 +866,11 @@
   .po-chips{display:flex;gap:6px;margin:2px 0 8px;}
   .po-chip{background:var(--panel);color:var(--dim);border:1px solid var(--line-2);font:inherit;font-size:10px;padding:5px 12px;cursor:pointer;}
   .po-chip.on{color:var(--amber);border-color:var(--amber);}
+  .ka-hit td.po-l{border-left:2px solid var(--green);padding-left:6px;}
+  .ka-sub{display:block;font-size:9px;color:var(--dim);white-space:normal;line-height:1.5;margin-top:2px;}
+  .ka-sub b{color:var(--green);font-weight:600;}
+  .ka-tbl th,.ka-tbl td.po-l{white-space:normal;}
+  .ka-tbl th{vertical-align:bottom;}
 
   /* power rankings over time */
   .mgr-ph-chart{width:100%;height:auto;display:block;margin:4px 0 8px;}
@@ -3422,6 +3427,52 @@ function renderTradeBuilder(el){
 }
 
 
+// ===== Keeper adds (Kepners, Miami) ========================================================
+// Players on nobody's roster who could be worth keeping next season. All the maths is in keeper_targets.py
+// (leagues.<key>.keeperTargets); this only draws it. Leagues without keepers get no section at all.
+function mgrKeeperAddsHtml(key, lg){
+  if(!lg.keeperRule) return '';
+  const lbl = '<div class="mgr-section-lbl">Keeper adds on waivers</div>';
+  const kt = lg.keeperTargets;
+  if(!kt) return `${lbl}<div class="mgr-empty">No keeper data in the last pull yet. Run "Update In-Season Data" to fill this in.</div>`;
+  const pct = v => v>0.95 ? '95%+' : `${Math.round(v*100)}%`;
+  const last = 16;   // past the last round = he'd go undrafted
+  const rng = r => r.early>last ? 'Undrafted' : r.late>last ? `R${r.early} or later` : r.early===r.late ? `R${r.early}` : `R${r.early}\u2013${r.late}`;
+  const cls = c => c>=0.5 ? 'po-smash' : c>=0.3 ? 'po-favorable' : '';
+  const row = (r, mine)=>{
+    const bits = [r.udfa ? 'Undrafted' : `Drafted R${r.draft_round}`];
+    if(r.games) bits.push(`${r.ppg!=null?r.ppg.toFixed(1):'0.0'} pts/gm in ${r.games_est?'~':''}${r.games} gm`);
+    if(!mine && r.percent_owned!=null) bits.push(`${Math.round(r.percent_owned)}% owned`);
+    if(r.uncertain) bits.push('few games, so a wide guess');
+    const up = r.beats_mine ? `<br><b>\u25b2 ${r.replaces ? `Better than ${escapeHtml(r.replaces)}` : 'Would make your best keeper set'}</b>` : '';
+    return `<tr class="${r.beats_mine?'ka-hit':''}">
+      <td class="po-l po-pl">${escapeHtml(r.name)}${mgrInjuryBadgeHtml(r)}<small>${escapeHtml(r.position)} \u00b7 ${escapeHtml(r.pro_team||'')}</small>
+        <span class="ka-sub">${bits.join(' \u00b7 ')}${up}</span></td>
+      <td>R${r.cost}</td><td>${rng(r)}</td>
+      <td class="${cls(r.chance)}"><span class="po-v">${pct(r.chance)}</span></td><td>${r.value.toFixed(1)}</td></tr>`;
+  };
+  const grp = t => `<tr class="po-grp"><td colspan="5" class="po-l">${t}</td></tr>`;
+  const hits = kt.players.filter(r=>r.beats_mine);
+  const sum = hits.length
+    ? `<b class="g">${hits.length} upgrade${hits.length>1?'s':''}</b> over your current best keepers: ${hits.map(r=>escapeHtml(r.name)).join(', ')}.`
+      + (hits.filter(r=>r.udfa).length>1 && lg.keeperRule.udfa_max===1 ? ' You can only keep one undrafted player, so pick one of them.' : '')
+    : kt.players.length ? 'Nobody on waivers beats your current best keepers. The list below is depth.'
+    : 'Nobody on waivers is likely to be worth his keeper price.';
+  const body = (kt.players.length ? grp('On waivers') + kt.players.map(r=>row(r,false)).join('') : '')
+    + (kt.mine.length ? grp('Your best keepers now') + kt.mine.map(r=>row(r,true)).join('') : '');
+  const pricey = (kt.pricey||[]).length
+    ? `<div class="po-note"><b>Available, but over-priced to keep:</b> ${kt.pricey.map(r=>
+        `${escapeHtml(r.name)} (costs R${r.cost}, likely ${rng(r)})`).join(', ')}.</div>` : '';
+  const m = kt.model||{};
+  return `${lbl}<div class="po-sum">${sum}</div>
+    <div class="po-wrap"><table class="po-tbl ka-tbl"><thead><tr><th class="po-l">Player</th><th>Cost</th><th>Likely ${kt.for_season} round</th><th>Pays off</th><th>Value</th></tr></thead>
+    <tbody>${body}</tbody></table></div>${pricey}
+    <div class="po-note">${escapeHtml(mgrKeeperRuleText(key))} <b>Pays off</b> = chance he goes in an earlier round next year than he costs you.
+      <b>Value</b> = average worth of the draft pick you'd save, counting a bust as 0; the list is sorted by it. Prices are predicted from this
+      year's ADP and production, using how the market moved from 2025 to 2026${m.avg_miss_rounds?` (average miss ${m.avg_miss_rounds} rounds in testing)`:''}.
+      Age, trades and off-season news aren't included. Check he's still free in Yahoo before you drop anyone.</div>`;
+}
+
 // ===== Playoff outlook =====================================================================
 // Opponent + the position-specific matchup bump for each playoff week. Starters are shown in lineup
 // order (the site's assumed best lineup, same one the strength bars use), then the bench grouped by
@@ -3887,6 +3938,8 @@ function renderManagerLeagueDetail(el, key){
       a flex-eligible bench player has to beat to be worth starting. The right-hand number is
       how far above or below that bar he is, per week.</div>
     ${benchRows || '<div class="mgr-empty">No bench players with projections.</div>'}
+
+    ${mgrKeeperAddsHtml(key, lg)}
 
     <div class="mgr-section-lbl">Playoff outlook</div>
     ${mgrPlayoffOutlookHtml(key, lg, me)}

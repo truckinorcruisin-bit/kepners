@@ -922,6 +922,12 @@ def main():
         attach_keeper_info(leagues, rules, drafts)
     except Exception as e:
         print(f"  ::warning::keeper info failed ({e}) -- build itself is fine.")
+    # Waiver players worth adding as next season's keepers (Kepners, Miami). Wrapped for the same reason.
+    try:
+        from keeper_targets import attach_keeper_targets
+        attach_keeper_targets(leagues, drafts, ros, bigboard, YEAR, join_key, normalize_name, inj)
+    except Exception as e:
+        print(f"  ::warning::keeper adds failed ({e}) -- build itself is fine.")
     # The home-page "Returning from IR" list. Wrapped: a problem here must never cost the rest of the build.
     try:
         out["irReturns"] = build_ir_returns(leagues, inj, ros_index, drafts=drafts)

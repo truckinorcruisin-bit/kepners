@@ -426,6 +426,8 @@ espn_player_values.py, espn_season_stats.py, espn_weekly_stats.py, espn_live_dra
 
 ## Known limitations
 
+- **Keeper adds** (Kepners, Miami league pages): next year's price is a prediction from this year's ADP and production, off by about 2 rounds on average and about 4 for players who missed most of the year. It doesn't know age, trades or off-season news. The maths is in `keeper_targets.py`; `keeper_model.json` is refitted once a year with `keeper_model_fit.py`. Games marked `~` are estimates: run Update Season Stats, then Update Weekly Stats (year = this season), then Update In-Season Data to fix them.
+
 - **Yahoo API is still blocked.** Every authenticated call returns 403; a documented bug report to Yahoo support was in progress. If it's ever provisioned: run the **Yahoo OAuth Token Exchange** workflow (or `yahoo_setup.py`) to create `YAHOO_REFRESH_TOKEN`, and the builder will automatically prefer API data over the phone bridge for any league the API covers. Until then, `Update Kepners Draft History` is expected to fail.
 - **Yahoo leagues have derived free-agent pools**, no record or standings, and no FAAB claim history (so no FAAB bid numbers).
 - **Snake Draft Log is session-only.** A reload mid-draft loses it.
