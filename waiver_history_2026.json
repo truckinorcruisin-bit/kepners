@@ -1,12 +1,12 @@
 {
  "year": 2026,
- "generated": "2026-12-26T14:08:20.863882+00:00",
+ "generated": "2026-12-29T20:35:10.969046+00:00",
  "leagues": {
   "zimmer": {
    "platform": "espn",
    "faab": true,
    "budget": 100,
-   "currentWeek": 16,
+   "currentWeek": 17,
    "teams": {
     "1": {
      "team_id": 1,
@@ -5026,44 +5026,6 @@
     {
      "season": 2026,
      "week": 16,
-     "date": 1798013524657,
-     "type": "WAIVER",
-     "status": "EXECUTED",
-     "won": true,
-     "team_id": 1,
-     "bid": 0,
-     "add": {
-      "id": 4429013,
-      "name": "Tank Bigsby",
-      "position": "RB"
-     },
-     "drop": {
-      "id": 4688380,
-      "name": "Cam Ward"
-     }
-    },
-    {
-     "season": 2026,
-     "week": 16,
-     "date": 1798013524655,
-     "type": "WAIVER",
-     "status": "FAILED_INVALIDPLAYERSOURCE",
-     "won": false,
-     "team_id": 1,
-     "bid": 0,
-     "add": {
-      "id": 4883647,
-      "name": "Elic Ayomanor",
-      "position": "WR"
-     },
-     "drop": {
-      "id": 4688380,
-      "name": "Cam Ward"
-     }
-    },
-    {
-     "season": 2026,
-     "week": 16,
      "date": 1798013524655,
      "type": "WAIVER",
      "status": "FAILED_PLAYERALREADYDROPPED",
@@ -5097,6 +5059,82 @@
      "drop": {
       "id": 4426348,
       "name": "Jayden Daniels"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798013524654,
+     "type": "WAIVER",
+     "status": "FAILED_INVALIDPLAYERSOURCE",
+     "won": false,
+     "team_id": 19,
+     "bid": 5,
+     "add": {
+      "id": 4883647,
+      "name": "Elic Ayomanor",
+      "position": "WR"
+     },
+     "drop": {
+      "id": 11252,
+      "name": "Joe Flacco"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798013524654,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 19,
+     "bid": 5,
+     "add": {
+      "id": 4699354,
+      "name": "Harrison Wallace III",
+      "position": "WR"
+     },
+     "drop": {
+      "id": -16012,
+      "name": "Chiefs D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798013524657,
+     "type": "WAIVER",
+     "status": "EXECUTED",
+     "won": true,
+     "team_id": 1,
+     "bid": 0,
+     "add": {
+      "id": 4429013,
+      "name": "Tank Bigsby",
+      "position": "RB"
+     },
+     "drop": {
+      "id": 4688380,
+      "name": "Cam Ward"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 16,
+     "date": 1798013524655,
+     "type": "WAIVER",
+     "status": "FAILED_INVALIDPLAYERSOURCE",
+     "won": false,
+     "team_id": 1,
+     "bid": 0,
+     "add": {
+      "id": 4883647,
+      "name": "Elic Ayomanor",
+      "position": "WR"
+     },
+     "drop": {
+      "id": 4688380,
+      "name": "Cam Ward"
      }
     },
     {
@@ -5156,44 +5194,6 @@
     {
      "season": 2026,
      "week": 16,
-     "date": 1798013524654,
-     "type": "WAIVER",
-     "status": "FAILED_INVALIDPLAYERSOURCE",
-     "won": false,
-     "team_id": 19,
-     "bid": 5,
-     "add": {
-      "id": 4883647,
-      "name": "Elic Ayomanor",
-      "position": "WR"
-     },
-     "drop": {
-      "id": 11252,
-      "name": "Joe Flacco"
-     }
-    },
-    {
-     "season": 2026,
-     "week": 16,
-     "date": 1798013524654,
-     "type": "WAIVER",
-     "status": "EXECUTED",
-     "won": true,
-     "team_id": 19,
-     "bid": 5,
-     "add": {
-      "id": 4699354,
-      "name": "Harrison Wallace III",
-      "position": "WR"
-     },
-     "drop": {
-      "id": -16012,
-      "name": "Chiefs D/ST"
-     }
-    },
-    {
-     "season": 2026,
-     "week": 16,
      "date": 1798013524655,
      "type": "WAIVER",
      "status": "EXECUTED",
@@ -5208,6 +5208,25 @@
      "drop": {
       "id": -16028,
       "name": "Commanders D/ST"
+     }
+    },
+    {
+     "season": 2026,
+     "week": 17,
+     "date": 1798550956408,
+     "type": "WAIVER",
+     "status": "PENDING",
+     "won": false,
+     "team_id": 18,
+     "bid": 0,
+     "add": {
+      "id": 4426338,
+      "name": "Bo Nix",
+      "position": "QB"
+     },
+     "drop": {
+      "id": 4360438,
+      "name": "Brandon Aiyuk"
      }
     },
     {
@@ -12139,7 +12158,7 @@
    "platform": "espn",
    "faab": false,
    "budget": 100,
-   "currentWeek": 16,
+   "currentWeek": 17,
    "teams": {
     "1": {
      "team_id": 1,
@@ -12155,7 +12174,7 @@
      "manager": "Dayton Paul",
      "faab_spent": 0,
      "waiver_rank": 11,
-     "acquisitions": 20
+     "acquisitions": 21
     },
     "3": {
      "team_id": 3,
@@ -12163,7 +12182,7 @@
      "manager": "Kevin Zugschwert",
      "faab_spent": 0,
      "waiver_rank": 2,
-     "acquisitions": 16
+     "acquisitions": 17
     },
     "4": {
      "team_id": 4,
